@@ -1,13 +1,13 @@
 # Multiplicative-Composition — STATUS
-Last Updated: 2026-11-18
-Last Recorded: wo-20261112-5e0c58d1 — MC: rho (CES/Kmenta) tests on public datasets
+Last Updated: 2026-11-28
+Last Recorded: wo-20261128-15d15b7b — Prototype for a pitch: Check your agent-run audits against the Claude Code sabotage study
 
 <!-- work-orders:begin (generated from portfolio.orders by the record step; edits inside this block are overwritten) -->
 ## Work orders
 
-_Generated 2026-11-18T20:29:04.910Z from the work-order store. Done means verified and recorded; the live view is GregLite._
+_Generated 2026-11-28T23:42:35.340Z from the work-order store. Done means verified and recorded; the live view is GregLite._
 
-**Project:** multiplicative-composition (Multiplicative Composition, parked)
+**Project:** multiplicative-composition (Multiplicative Composition, research)
 
 ### Waiting on David
 
@@ -15,7 +15,10 @@ Nothing.
 
 ### In flight
 
-Nothing in flight.
+| Order | Project | State | Title | Updated |
+|---|---|---|---|---|
+| `wo-20261128-292aa34c` | multiplicative-composition | drafted | Intention: HIRM additive audit COMPLETE. 94,182 epochs: multiplicative beats additive 82.9% vs 80.1%. | 2026-11-28 |
+| `wo-20261128-98216eec` | multiplicative-composition | drafted | Intention: Submit MC paper to arXiv econ.TH (blocked on endorsement code 4EWXUO). Submit MOIRÉ to cs. | 2026-11-28 |
 
 ### Receipts
 
@@ -27,10 +30,11 @@ None.
 
 ### Recently recorded (last 30 days)
 
+- 2026-11-28 `wo-20261128-15d15b7b` **Prototype for a pitch: Check your agent-run audits against the Claude Code sabotage study** (multiplicative-composition) — [duke-of-beans/multiplicative-composition#5](https://github.com/duke-of-beans/multiplicative-composition/pull/5) · merged, checks green
 - 2026-11-18 `wo-20261112-3f1beed8` **MC: unit-invariance theorem note + machine checks** (multiplicative-composition) — [duke-of-beans/multiplicative-composition#1](https://github.com/duke-of-beans/multiplicative-composition/pull/1) · merged, checks green
 - 2026-11-18 `wo-20261112-5e0c58d1` **MC: rho (CES/Kmenta) tests on public datasets** (multiplicative-composition) — [duke-of-beans/multiplicative-composition#2](https://github.com/duke-of-beans/multiplicative-composition/pull/2) · merged, checks green
 
-<!-- work-orders:recorded wo-20261112-3f1beed8 wo-20261112-5e0c58d1 -->
+<!-- work-orders:recorded wo-20261112-3f1beed8 wo-20261112-5e0c58d1 wo-20261128-15d15b7b -->
 <!-- work-orders:end -->
 
 ## Current State
