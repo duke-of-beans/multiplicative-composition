@@ -4,6 +4,10 @@ __gitstatus.txt
 _gitstatus.txt
 *.tmp
 
+# python
+__pycache__/
+*.pyc
+
 # large raw datasets (documented in appendix; sources cited in paper)
 data/datasets/
 

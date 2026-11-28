@@ -1,0 +1,22 @@
+{
+  "source": "BACKLOG.md lines 104-107 (HIRM x MC integration, 2026-07-07); audit report at HIRM/Empirical/Results/MC_Additive_Audit/ADDITIVE_AUDIT_REPORT.md",
+  "n_epochs": 94182,
+  "multiplicative_accuracy_pct": 82.9,
+  "additive_accuracy_pct": 80.1,
+  "cohens_d_r": -0.020,
+  "optimal_exponents": {
+    "phi": 2.0,
+    "r": 0.0,
+    "d": 0.2
+  },
+  "phi_d_pearson_r": 0.822,
+  "tolerances": {
+    "n_epochs": 0,
+    "multiplicative_accuracy_pct": 1.0,
+    "additive_accuracy_pct": 1.0,
+    "cohens_d_r": 0.05,
+    "exponent_r_normalized": 0.15,
+    "exponent_d_over_phi": 0.15,
+    "phi_d_pearson_r": 0.02
+  }
+}
