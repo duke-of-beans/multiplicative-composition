@@ -12,6 +12,7 @@ Source: research/UNIT_INVARIANCE_THEOREM.md
 - [ ] Read and verify theorem statements: Luce 1959, Aczel-Roberts-Rosenbaum 1986, Ebert-Welsch 2004, Tsui-Weymark 1997, Bergson 1936
 - [ ] Full proof or checked citation for Theorem 2 (ordinal form) and Proposition 3 (CES classification)
 - [ ] Revise Paper 1 v2 per the 8 changes in section 7 of the note (axioms, "no third option", CES paragraph, genealogy, rho table, marginal inversion, bounded-index boundary)
+  - 2026-11-29: changes 1-4 and 7 done in paper_v2.tex (unit-invariance axiom, theorem/corollary, CES/ordinal/bounded sections, rho table, marginal ratio); remaining: source verification, docx regeneration, David review
 - [ ] rho on the World Bank datasets (agriculture, infrastructure, child survival, HDI components) — raw files not in repo
 - [ ] rho on Clinical EEG and Network Sync — files on G7
 - [ ] Concrete: decide dimension set (ratios / pooled binder) and state how zero-valued ingredients are handled
