@@ -1,17 +1,106 @@
 {
- "n_files": 17,
- "n_epochs": 94182,
- "stage_counts": {"Sleep stage W": 65130, "Sleep stage R": 5872, "Sleep stage 1": 3100, "Sleep stage 2": 15050, "Sleep stage 3": 2852, "Sleep stage 4": 2178},
- "n_conscious": 71002,
- "n_unconscious": 20080,
- "majority_baseline_pct": 77.9539,
- "raw_C": {"accuracy_pct": 84.6995, "sensitivity_pct": 95.4269, "specificity_pct": 46.7679, "balanced_accuracy_pct": 71.0974},
- "multiplicative_norm": {"accuracy_pct": 82.8858, "sensitivity_pct": 96.3691, "specificity_pct": 35.2092, "balanced_accuracy_pct": 65.7891},
- "additive_norm": {"accuracy_pct": 80.0652, "sensitivity_pct": 93.6748, "specificity_pct": 31.9422, "balanced_accuracy_pct": 62.8085},
- "phi_alone": {"accuracy_pct": 86.6263, "sensitivity_pct": 94.1438, "specificity_pct": 60.0448, "balanced_accuracy_pct": 77.0943},
- "cohens_d_conscious_vs_unconscious": {"Phi": 1.877, "D_eff": 0.9678, "R_obs": -0.0202},
- "R_obs": {"mean_conscious": 0.9903, "mean_unconscious": 0.9908, "min": 0.7315, "max": 1.0, "cv_pct": 2.2019, "share_at_clip_1.0_pct": 70.3967},
- "pearson": {"Phi_D": 0.822, "R_Phi": 0.2996, "R_D": 0.4773},
- "spearman_vs_stage_level_full_data": {"Phi": 0.6848, "D_eff": 0.3452, "R_theory": -0.0964, "Phi_R_D_unit": 0.6176, "Phi2_D0.2": 0.6783},
- "spearman_500_per_stage_20_draws": {"Phi_mean": 0.8137, "Phi_sd": 0.0045, "unit_mean": 0.788, "Phi2_D0.2_mean": 0.8111}
+  "n_files": 17,
+  "n_epochs": 94182,
+  "stage_counts": {
+    "Sleep stage W": 65130,
+    "Sleep stage R": 5872,
+    "Sleep stage 1": 3100,
+    "Sleep stage 2": 15050,
+    "Sleep stage 3": 2852,
+    "Sleep stage 4": 2178
+  },
+  "n_conscious": 71002,
+  "n_unconscious": 20080,
+  "majority_baseline_pct": 77.95393162205485,
+  "raw_C": {
+    "accuracy_pct": 84.6995015480556,
+    "sensitivity_pct": 95.42688938339765,
+    "specificity_pct": 46.76792828685259,
+    "balanced_accuracy_pct": 71.09740883512512
+  },
+  "multiplicative_norm": {
+    "accuracy_pct": 82.88575130102545,
+    "sensitivity_pct": 96.36911636291936,
+    "specificity_pct": 35.20916334661354,
+    "balanced_accuracy_pct": 65.78913985476645
+  },
+  "additive_norm": {
+    "accuracy_pct": 80.06521595924552,
+    "sensitivity_pct": 93.67482606123771,
+    "specificity_pct": 31.94223107569721,
+    "balanced_accuracy_pct": 62.80852856846746
+  },
+  "phi_alone": {
+    "accuracy_pct": 86.62633670758217,
+    "sensitivity_pct": 94.14382693445255,
+    "specificity_pct": 60.04482071713147,
+    "balanced_accuracy_pct": 77.09432382579202
+  },
+  "multiplicative_rank_norm": {
+    "accuracy_pct": 80.04435563558113,
+    "sensitivity_pct": 97.85076476718966,
+    "specificity_pct": 17.08167330677291,
+    "balanced_accuracy_pct": 57.46621903698128
+  },
+  "additive_rank_norm": {
+    "accuracy_pct": 80.09046792999715,
+    "sensitivity_pct": 98.82820202247824,
+    "specificity_pct": 13.834661354581673,
+    "balanced_accuracy_pct": 56.33143168852995
+  },
+  "multiplicative_rank_norm_phi_d": {
+    "accuracy_pct": 83.89253639577522,
+    "sensitivity_pct": 97.30570969831835,
+    "specificity_pct": 36.46414342629482,
+    "balanced_accuracy_pct": 66.88492656230659
+  },
+  "additive_rank_norm_phi_d": {
+    "accuracy_pct": 84.10113963241915,
+    "sensitivity_pct": 96.97191628404833,
+    "specificity_pct": 38.5906374501992,
+    "balanced_accuracy_pct": 67.78127686712376
+  },
+  "multiplicative_norm_phi_d": {
+    "accuracy_pct": 84.1955600447948,
+    "sensitivity_pct": 96.6902340779133,
+    "specificity_pct": 40.014940239043824,
+    "balanced_accuracy_pct": 68.35258715847856
+  },
+  "additive_norm_phi_d": {
+    "accuracy_pct": 83.70808721811115,
+    "sensitivity_pct": 97.44373397932452,
+    "specificity_pct": 35.1394422310757,
+    "balanced_accuracy_pct": 66.2915881052001
+  },
+  "cohens_d_conscious_vs_unconscious": {
+    "Phi": 1.876972492227606,
+    "D_eff": 0.9677925205254271,
+    "R_obs": -0.020194371784725173
+  },
+  "R_obs": {
+    "mean_conscious": 0.9903211142281347,
+    "mean_unconscious": 0.990763258205181,
+    "min": 0.7314505502663006,
+    "max": 1.0,
+    "cv_pct": 2.2018878874704653,
+    "share_at_clip_1.0_pct": 70.3966787708904
+  },
+  "pearson": {
+    "Phi_D": 0.8220018509456386,
+    "R_Phi": 0.29955294752864486,
+    "R_D": 0.47732372138907914
+  },
+  "spearman_vs_stage_level_full_data": {
+    "Phi": 0.6848429616728776,
+    "D_eff": 0.34524826485896665,
+    "R_theory": -0.09642554663429642,
+    "Phi_R_D_unit": 0.6175623633051928,
+    "Phi2_D0.2": 0.6783164703852752
+  },
+  "spearman_500_per_stage_20_draws": {
+    "Phi_mean": 0.8137255221395888,
+    "Phi_sd": 0.004535727664465898,
+    "unit_mean": 0.7879688740787854,
+    "Phi2_D0.2_mean": 0.8111433994362336
+  }
 }

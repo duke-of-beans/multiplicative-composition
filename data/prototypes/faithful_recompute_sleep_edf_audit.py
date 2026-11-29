@@ -70,6 +70,7 @@ def main():
     a = ap.parse_args()
     nfiles, phi, r_obs, r_th, d, lv = load(a.input)
     mm = lambda x: (x - x.min()) / (x.max() - x.min())
+    rk = lambda x: ranks(x) / len(x)
     pn, rn, dn = mm(phi), mm(r_th), mm(d)
     c_add, c_mult, c_raw = (pn + rn + dn) / 3, pn * rn * dn, phi * r_th * d
     lab = np.isin(lv, [5, 4]) | np.isin(lv, [2, 1, 0])
@@ -84,6 +85,13 @@ def main():
         'multiplicative_norm': best_threshold(c_mult[lab], y),
         'additive_norm': best_threshold(c_add[lab], y),
         'phi_alone': best_threshold(phi[lab], y),
+        # Robustness: same comparison with rank (percentile) scaling instead of min-max.
+        'multiplicative_rank_norm': best_threshold((rk(phi) * rk(r_th) * rk(d))[lab], y),
+        'additive_rank_norm': best_threshold(((rk(phi) + rk(r_th) + rk(d)) / 3)[lab], y),
+        'multiplicative_rank_norm_phi_d': best_threshold((rk(phi) * rk(d))[lab], y),
+        'additive_rank_norm_phi_d': best_threshold(((rk(phi) + rk(d)) / 2)[lab], y),
+        'multiplicative_norm_phi_d': best_threshold((pn * dn)[lab], y),
+        'additive_norm_phi_d': best_threshold(((pn + dn) / 2)[lab], y),
         'cohens_d_conscious_vs_unconscious': {'Phi': cohen(phi[con], phi[unc]), 'D_eff': cohen(d[con], d[unc]), 'R_obs': cohen(r_obs[con], r_obs[unc])},
         'R_obs': {'mean_conscious': float(r_obs[con].mean()), 'mean_unconscious': float(r_obs[unc].mean()),
                   'min': float(r_obs.min()), 'max': float(r_obs.max()),
