@@ -1,0 +1,17 @@
+{
+ "n_files": 17,
+ "n_epochs": 94182,
+ "stage_counts": {"Sleep stage W": 65130, "Sleep stage R": 5872, "Sleep stage 1": 3100, "Sleep stage 2": 15050, "Sleep stage 3": 2852, "Sleep stage 4": 2178},
+ "n_conscious": 71002,
+ "n_unconscious": 20080,
+ "majority_baseline_pct": 77.9539,
+ "raw_C": {"accuracy_pct": 84.6995, "sensitivity_pct": 95.4269, "specificity_pct": 46.7679, "balanced_accuracy_pct": 71.0974},
+ "multiplicative_norm": {"accuracy_pct": 82.8858, "sensitivity_pct": 96.3691, "specificity_pct": 35.2092, "balanced_accuracy_pct": 65.7891},
+ "additive_norm": {"accuracy_pct": 80.0652, "sensitivity_pct": 93.6748, "specificity_pct": 31.9422, "balanced_accuracy_pct": 62.8085},
+ "phi_alone": {"accuracy_pct": 86.6263, "sensitivity_pct": 94.1438, "specificity_pct": 60.0448, "balanced_accuracy_pct": 77.0943},
+ "cohens_d_conscious_vs_unconscious": {"Phi": 1.877, "D_eff": 0.9678, "R_obs": -0.0202},
+ "R_obs": {"mean_conscious": 0.9903, "mean_unconscious": 0.9908, "min": 0.7315, "max": 1.0, "cv_pct": 2.2019, "share_at_clip_1.0_pct": 70.3967},
+ "pearson": {"Phi_D": 0.822, "R_Phi": 0.2996, "R_D": 0.4773},
+ "spearman_vs_stage_level_full_data": {"Phi": 0.6848, "D_eff": 0.3452, "R_theory": -0.0964, "Phi_R_D_unit": 0.6176, "Phi2_D0.2": 0.6783},
+ "spearman_500_per_stage_20_draws": {"Phi_mean": 0.8137, "Phi_sd": 0.0045, "unit_mean": 0.788, "Phi2_D0.2_mean": 0.8111}
+}
