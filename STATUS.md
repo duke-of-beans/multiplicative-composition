@@ -1,11 +1,11 @@
 # Multiplicative-Composition — STATUS
 Last Updated: 2026-11-29
-Last Recorded: wo-20261129-30606b64 — Add scaling caveat to Sleep-EDF mult vs add audit report
+Last Recorded: wo-20261128-98216eec — Intention: Submit MC paper to arXiv econ.TH (blocked on endorsement code 4EWXUO). Submit MOIRÉ to cs.
 
 <!-- work-orders:begin (generated from portfolio.orders by the record step; edits inside this block are overwritten) -->
 ## Work orders
 
-_Generated 2026-11-29T10:44:55.875Z from the work-order store. Done means verified and recorded; the live view is GregLite._
+_Generated 2026-11-29T13:40:46.751Z from the work-order store. Done means verified and recorded; the live view is GregLite._
 
 **Project:** multiplicative-composition (Multiplicative Composition, research)
 
@@ -18,7 +18,6 @@ Nothing.
 | Order | Project | State | Title | Updated |
 |---|---|---|---|---|
 | `wo-20261128-292aa34c` | multiplicative-composition | drafted | Intention: HIRM additive audit COMPLETE. 94,182 epochs: multiplicative beats additive 82.9% vs 80.1%. | 2026-11-28 |
-| `wo-20261128-98216eec` | multiplicative-composition | drafted | Intention: Submit MC paper to arXiv econ.TH (blocked on endorsement code 4EWXUO). Submit MOIRÉ to cs. | 2026-11-28 |
 
 ### Receipts
 
@@ -30,13 +29,14 @@ None.
 
 ### Recently recorded (last 30 days)
 
+- 2026-11-29 `wo-20261128-98216eec` **Intention: Submit MC paper to arXiv econ.TH (blocked on endorsement code 4EWXUO). Submit MOIRÉ to cs.** (multiplicative-composition) — [duke-of-beans/multiplicative-composition#11](https://github.com/duke-of-beans/multiplicative-composition/pull/11) · merged, checks green
 - 2026-11-29 `wo-20261129-30606b64` **Add scaling caveat to Sleep-EDF mult vs add audit report** (multiplicative-composition) — [duke-of-beans/multiplicative-composition#9](https://github.com/duke-of-beans/multiplicative-composition/pull/9) · merged, checks green
 - 2026-11-29 `wo-20261129-da824e85` **Run Sleep-EDF audit recompute on real per-epoch data** (multiplicative-composition) — [duke-of-beans/multiplicative-composition#7](https://github.com/duke-of-beans/multiplicative-composition/pull/7) · merged, checks green
 - 2026-11-28 `wo-20261128-15d15b7b` **Prototype for a pitch: Check your agent-run audits against the Claude Code sabotage study** (multiplicative-composition) — [duke-of-beans/multiplicative-composition#5](https://github.com/duke-of-beans/multiplicative-composition/pull/5) · merged, checks green
 - 2026-11-18 `wo-20261112-3f1beed8` **MC: unit-invariance theorem note + machine checks** (multiplicative-composition) — [duke-of-beans/multiplicative-composition#1](https://github.com/duke-of-beans/multiplicative-composition/pull/1) · merged, checks green
 - 2026-11-18 `wo-20261112-5e0c58d1` **MC: rho (CES/Kmenta) tests on public datasets** (multiplicative-composition) — [duke-of-beans/multiplicative-composition#2](https://github.com/duke-of-beans/multiplicative-composition/pull/2) · merged, checks green
 
-<!-- work-orders:recorded wo-20261112-3f1beed8 wo-20261112-5e0c58d1 wo-20261128-15d15b7b wo-20261129-30606b64 wo-20261129-da824e85 -->
+<!-- work-orders:recorded wo-20261112-3f1beed8 wo-20261112-5e0c58d1 wo-20261128-15d15b7b wo-20261128-98216eec wo-20261129-30606b64 wo-20261129-da824e85 -->
 <!-- work-orders:end -->
 
 ## Current State
