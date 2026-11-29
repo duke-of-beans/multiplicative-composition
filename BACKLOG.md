@@ -101,7 +101,7 @@ Source: research/UNIT_INVARIANCE_THEOREM.md
 - [x] Regenerated paper1_v2.docx via pandoc — 2026-07-07
 
 ## P1 — HIRM × MC Integration
-- [x] Run Paper 4 additive audit on Sleep-EDF data — 94,182 epochs, mult beats add 82.9% vs 80.1% — 2026-07-07
+- [x] Run Paper 4 additive audit on Sleep-EDF data — 94,182 epochs, mult beats add 82.9% vs 80.1% — 2026-07-07 (caveat 2026-11-29: with rank scaling it is 80.04% vs 80.09%; the lead depends on min-max scaling — data/prototypes/results/SLEEP_EDF_AUDIT_RECOMPUTE.md)
 - [x] Identify "hidden zero" epochs — 2,023 found (2.1%), concentrated in N2 light sleep — 2026-07-07
 - [x] R independence analysis: Cohen's d = -0.020 (zero), optimal exponent = 0, Φ-D r=0.822 — 2026-07-07
 - [x] Exponent fitting: best Φ^2 × R^0 × D^0.2, unit exponents suboptimal — 2026-07-07

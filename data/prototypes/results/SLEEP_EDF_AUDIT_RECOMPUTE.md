@@ -42,10 +42,37 @@ Details: `sleep_edf_audit_faithful_recompute.json`, script
   self-reference is absent.
 - **rho = 0.807 depends on the 500-per-stage sample.** On all 94,182 epochs,
   Phi's Spearman rho against stage is 0.685 (unit-exponent C: 0.618).
+- **The multiplicative lead depends on the scaling.** With rank instead of
+  min-max scaling it is 80.04% vs 80.09% (see below).
 - **The fitted exponents sit on the grid's edge.** `mc_exponent_fit.js`
   searches Phi in [0.2, 2.0] and D in [0.2, 2.0]; the reported best
   (Phi^2.0 x D^0.2) is the largest Phi and smallest D allowed, i.e. "as close
   to Phi alone as the grid permits".
+
+## The multiplicative win depends on the scaling (added 2026-11-29)
+
+The audit min-max scales each component before multiplying or averaging. With
+rank (percentile) scaling instead, the same 94,182 epochs give:
+
+| Composite | Min-max: mult / add | Rank: mult / add |
+|---|---|---|
+| Phi x R x D (the headline) | 82.9% / 80.1% | 80.04% / 80.09% |
+| Phi x D | 84.2% / 83.7% | 83.9% / 84.1% |
+
+Accuracy, best single threshold, conscious {W, REM} vs unconscious {N2, N3,
+N4}. With rank scaling the 2.8-point multiplicative lead on the headline
+composite disappears (additive is 0.05 ahead; balanced accuracy 57.5% vs
+56.3%), and on Phi x D the order flips. Min-max lets each component's extreme
+tail set where a product puts its mass, so the comparison is sensitive to a few
+outlying epochs. Cite 82.9% vs 80.1% only with this caveat: Sleep-EDF with
+these proxies does not separate the multiplicative from the additive form.
+
+The same flip shows with the structure-sensitive coupling axis tested in the
+HIRM repo (`Empirical/Results/Structure_Proxies/README.md`): Phi x Granger
+coupling, min-max add 84.0% vs mult 81.5%; rank mult 84.5% vs add 83.9%.
+
+Numbers are in `sleep_edf_audit_faithful_recompute.json` (`*_rank_norm` and
+`*_phi_d` keys).
 
 ## Why `recompute_sleep_edf_audit.py` reported DRIFT
 
