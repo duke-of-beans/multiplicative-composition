@@ -59,15 +59,15 @@ Simi Valley, California\\
 % ABSTRACT
 % =====================================================================
 \begin{abstract}
-When independent dimensions combine to produce an emergent property---an output that requires all dimensions and tolerates the absence of none---the composition function is not a matter of modeling preference. We prove it is uniquely determined. Five axioms characterizing emergence (zero-collapse, continuity, monotonicity, scale consistency, and separability) admit exactly one composition function:
+When independent dimensions combine to produce an emergent property---an output that requires all dimensions and tolerates the absence of none---the composition function is not a matter of modeling preference. We prove that, once the dimensions carry independent units, it is uniquely determined. Three axioms---per-dimension unit invariance, continuity and necessity---admit exactly one composition function:
 \[
 f(x_1, \ldots, x_N) = k \prod_{i=1}^{N} x_i^{\alpha_i}, \quad k > 0, \; \alpha_i > 0.
 \]
-This is the power-law (Cobb-Douglas) form. The proof applies Acz\'el's theory of functional equations (1966) to the specific problem of emergence. We validate the result empirically on thirteen real-world datasets spanning fields from materials science to macroeconomics, comprising over 127,000 observations. The multiplicative model achieves higher predictive accuracy than the additive alternative in seven of eight primary tests, with the eighth a statistical tie; three supplementary tests mark the framework's boundary---two additive wins traced to a ceiling effect and misspecified dimensions, and a second tie in a domain whose dimensions are substitutable, exactly where the theory predicts the multiplicative advantage should vanish.
+This is the power-law (Cobb-Douglas) form. The product form, separability and zero-collapse are all derived, not assumed. The proof applies Acz\'el's theory of functional equations (1966) to the specific problem of emergence. The unit-invariance axiom is what separates this result from the wider family of zero-collapsing compositions: the harmonic mean, every CES function with $\rho < 0$, and the minimum also collapse to zero, but all of them require a common unit, and only the power law does not. We validate the result empirically on thirteen real-world datasets spanning fields from materials science to macroeconomics, comprising over 127,000 observations. The multiplicative model achieves higher predictive accuracy than the additive alternative in seven of eight primary tests, with the eighth a statistical tie; three supplementary tests mark the framework's boundary---two additive wins traced to a ceiling effect and misspecified dimensions, and a second tie in a domain whose dimensions are substitutable, exactly where the theory predicts the multiplicative advantage should vanish. Direct estimates of the CES elasticity place one measured dataset on the zero-collapse side of the multiplicative point, one at it, and two on the substitutable side, where the theory predicts no advantage.
 
 This result has been independently derived at least nine times across two centuries: by Sprengel in agriculture (1826), Cobb and Douglas in production economics (1928), reliability engineers in series-system analysis (1950s), Kremer in development theory (1993), pharmaceutical regulators in pharmacokinetic modeling (2003), Pitz and Ferraz in cooperative game theory (2026), and the U.S.\ Department of Defense in operational interface design (2026)---each arriving at multiplicative composition from different starting axioms, in different fields, without knowledge of the others' work. When nine independent research programs converge on the same functional form across two hundred years, the result is not a framework. It is a law that has been repeatedly discovered because it is true, and repeatedly ignored because its implications are inconvenient for the additive default that governs virtually every composite metric, scoring rubric, and policy index in current use.
 
-We derive a policy-relevant consequence: because $\partial f / \partial x_i$ is steepest when $x_i$ is smallest, returns to investment are necessarily highest at the weakest dimension. This inverts Kremer's (1993) O-Ring conclusion and establishes that the compassionate allocation and the efficient allocation are, for emergent properties, mathematically identical.
+We derive a policy-relevant consequence: the ratio of marginal returns, $(\partial f/\partial x_i)/(\partial f/\partial x_j) = (\alpha_i/x_i)/(\alpha_j/x_j)$, is largest for the dimension that is weakest relative to its weight, so at equal unit costs the best investment is always in the binding constraint. This inverts Kremer's (1993) O-Ring conclusion and establishes that the compassionate allocation and the efficient allocation are, for emergent properties, mathematically identical.
 \end{abstract}
 
 \vspace{1em}
@@ -94,7 +94,7 @@ This paper proves that for a specific, important, and common class of outputs, t
 
 The distinction between additive and multiplicative composition is not merely technical. Under additive composition, a zero in one dimension is offset by strength in others---the weighted sum remains positive. Under multiplicative composition, a zero in any dimension annihilates the output entirely. The two frameworks make sharply different predictions about system behavior near the failure boundary, about the optimal allocation of scarce resources, and about which dimension deserves investment at any given moment. Where they diverge, one of them is wrong.
 
-The scope of the claim requires precise statement. Not all composition is multiplicative. Dimensions that are genuinely substitutable---where more of one can compensate for less of another---compose additively, and the additive framework is correct for them. The diagnostic question is structural: does the product depend on each part, and is each part unique in what it contributes? If a dimension can be compensated for by another, add. If it cannot, multiply. The theorem established in this paper applies to the latter case and proves there is no third option.
+The scope of the claim requires precise statement. Not all composition is multiplicative. Dimensions that are genuinely substitutable---where more of one can compensate for less of another---compose additively, and the additive framework is correct for them. The diagnostic question is structural: does the product depend on each part, and is each part unique in what it contributes? If a dimension can be compensated for by another, add. If it cannot, multiply. The theorem established in this paper applies to the latter case, and it adds the second condition that makes the conclusion sharp: the dimensions must also carry independent units. Non-substitutability alone does not single out multiplication---the harmonic mean and the minimum are equally non-substitutable. It is non-substitutability plus the absence of a common unit that does.
 
 \subsection{The persistence of the additive default}
 
@@ -110,11 +110,11 @@ If the multiplicative composition of non-substitutable dimensions were recognize
 
 This paper makes three contributions.
 
-\textit{First}, we state five axioms characterizing emergent composition and prove that they uniquely determine the multiplicative power-law form $f(\mathbf{x}) = k \prod x_i^{\alpha_i}$. The proof applies standard results from functional equation theory \cite{aczel1966} to a new problem---the composition of independent dimensions producing emergence---and differs structurally from the closest prior result in measurement theory \cite{luce1965} in three respects: it requires no concatenation operations, it introduces zero-collapse as a defining axiom, and it generalizes to $N$ dimensions.
+\textit{First}, we state three axioms characterizing emergent composition---per-dimension unit invariance, continuity and necessity---and prove that they uniquely determine the multiplicative power-law form $f(\mathbf{x}) = k \prod x_i^{\alpha_i}$. The proof applies standard results from functional equation theory \cite{aczel1966} to a new problem---the composition of independent dimensions producing emergence---and differs structurally from the closest prior result in measurement theory \cite{luce1965} in three respects: it requires no concatenation operations, it derives the product form and zero-collapse rather than assuming them, and it generalizes to $N$ dimensions.
 
 \textit{Second}, we test the result empirically on thirteen real-world datasets with over 127,000 total observations. The multiplicative model achieves higher accuracy in seven of eight primary tests, with the eighth a statistical tie. We report all results, including two supplementary tests where the additive model outperforms due to specification issues and a third whose substitutable dimensions produce the boundary tie the theory predicts, and analyze each honestly.
 
-\textit{Third}, we derive the marginal return inversion: because $\partial f / \partial x_i = (f / x_i) \cdot \alpha_i$ is a decreasing function of $x_i$, returns to investment are highest at the weakest dimension. This inverts the policy conclusion of Kremer's (1993) O-Ring theory---same mathematics, opposite prescription---and establishes that investing in the weakest dimension is simultaneously the most compassionate and the most efficient allocation. This is not a values argument. It is a derivative.
+\textit{Third}, we derive the marginal return inversion: because the ratio of marginal returns across dimensions is $(\alpha_i/x_i)/(\alpha_j/x_j)$, returns to an additional unit of investment are highest for the dimension that is weakest relative to its weight. This inverts the policy conclusion of Kremer's (1993) O-Ring theory---same mathematics, opposite prescription---and establishes that investing in the weakest dimension is simultaneously the most compassionate and the most efficient allocation. This is not a values argument. It is a derivative.
 
 \subsection{Scope and limitations}
 
@@ -122,7 +122,7 @@ The multiplicative framework applies when two conditions are met: the emergent o
 
 \subsection{Organization}
 
-Section~\ref{sec:axioms} states the five axioms and proves the uniqueness theorem. Section~\ref{sec:priorart} positions the contribution relative to prior work and presents the genealogy of independent derivations. Section~\ref{sec:empirical} presents the empirical validation. Section~\ref{sec:oring} derives the O-Ring inversion. Section~\ref{sec:discussion} discusses limitations. Section~\ref{sec:conclusion} concludes.
+Section~\ref{sec:axioms} states the three axioms and proves the uniqueness theorem. Section~\ref{sec:priorart} positions the contribution relative to prior work and presents the genealogy of independent derivations. Section~\ref{sec:empirical} presents the empirical validation. Section~\ref{sec:oring} derives the O-Ring inversion. Section~\ref{sec:discussion} discusses limitations. Section~\ref{sec:conclusion} concludes.
 
 
 % =====================================================================
@@ -132,22 +132,20 @@ Section~\ref{sec:axioms} states the five axioms and proves the uniqueness theore
 
 \subsection{Setup}
 
-Let $x_1, x_2, \ldots, x_N \in \Rnn$ represent $N$ independent dimensions of a system. We seek a composition function $f: \Rnn^N \to \Rnn$ that maps the dimension values to a scalar measure of the system's emergent output. The following five axioms characterize the properties such a function must satisfy when the output is emergent---that is, when the product depends on each part, and each part is unique in what it contributes.
+Let $x_1, x_2, \ldots, x_N \in \Rnn$ represent $N$ independent dimensions of a system. We seek a composition function $f: \Rp^N \to \Rp$ that maps the dimension values to a scalar measure of the system's emergent output. The following three axioms characterize the properties such a function must satisfy when the output is emergent---that is, when the product depends on each part, and each part is unique in what it contributes.
 
-\subsection{The five axioms}
+\subsection{The three axioms}
 
-\begin{axiom}[Zero-Collapse]\label{ax:zero}
-If any dimension $x_i = 0$, then $f(x_1, \ldots, x_N) = 0$. That is, for all $i \in \{1, \ldots, N\}$,
+\begin{axiom}[Unit invariance]\label{ax:unit}
+For every $\boldsymbol{\lambda} = (\lambda_1, \ldots, \lambda_N)$ with all $\lambda_i > 0$ there exists a number $\phi(\boldsymbol{\lambda}) > 0$ such that for all $\mathbf{x} \in \Rp^N$,
 \[
-f(x_1, \ldots, x_{i-1}, 0, x_{i+1}, \ldots, x_N) = 0.
+f(\lambda_1 x_1, \ldots, \lambda_N x_N) = \phi(\boldsymbol{\lambda}) \, f(x_1, \ldots, x_N).
 \]
 \end{axiom}
 
-\noindent This is the defining property of emergence as we use the term. Emergence requires all dimensions to be present. The absence of any one dimension is not a deficit to be compensated; it is a structural failure.
+\noindent Independent dimensions carry independent units. Cement is measured in kilograms, curing time in days, and nothing fixes an exchange rate between a kilogram and a day. A law that composes such dimensions cannot depend on that exchange rate. Axiom~\ref{ax:unit} is the formal statement: changing the unit of any dimension rescales the output by a factor that depends only on the changes of units, and on nothing else. The invariance is per dimension, not a common rescaling; common-scale homogeneity implicitly assumes that the dimensions already share a unit, which is exactly what independent dimensions do not do.
 
-The zero-collapse property distinguishes emergent composition from additive aggregation at the most fundamental level. Under additive composition, $f(\mathbf{x}) = \sum w_i x_i$, setting one dimension to zero reduces the sum but does not eliminate it---the remaining dimensions compensate. A weighted scoring rubric that averages across criteria will rate a proposal with one catastrophic dimension and nine excellent dimensions as ``above average.'' Under zero-collapse, such a system receives a score of zero. The two frameworks make opposite predictions at the failure boundary, which is precisely where correct diagnosis matters most.
-
-Zero-collapse is not an exotic theoretical property. It is the everyday experience of non-substitutability: zero cement produces zero concrete regardless of aggregate quality. Zero institutional independence produces zero democracy regardless of electoral participation. A drug with zero bioavailability has zero efficacy regardless of receptor affinity. Zero trust in an interbank lending market produces zero lending regardless of capital reserves. In each case, the binding constraint is not a weakness to be averaged away; it is a structural absence that prevents emergence.
+The property that motivates the framework---that the absence of any one dimension is fatal to the output---is a consequence of the theorem rather than a premise. We state it here because it is the everyday experience that the axioms are meant to capture: zero cement produces zero concrete regardless of aggregate quality, zero institutional independence produces zero democracy regardless of electoral participation, a drug with zero bioavailability has zero efficacy regardless of receptor affinity, and zero trust in an interbank lending market produces zero lending regardless of capital reserves. Under additive composition a weighted scoring rubric rates a proposal with one catastrophic dimension and nine excellent ones as ``above average''; under zero-collapse it scores zero. Corollary~\ref{cor:zero} below shows that the power law implied by Axioms~\ref{ax:unit}--\ref{ax:necessity} delivers exactly this behavior.
 
 \begin{axiom}[Continuity]\label{ax:cont}
 $f$ is continuous on $\Rp^N$.
@@ -157,123 +155,106 @@ $f$ is continuous on $\Rp^N$.
 
 Note that continuity is required on the interior $\Rp^N$, not at the boundary. At the boundary---where some $x_i = 0$---the multiplicative form exhibits the characteristic cliff behavior: the output drops discontinuously from a positive value to zero as any dimension crosses the threshold. This discontinuity at the boundary is a feature, not a pathology. It is the mathematical expression of the qualitative observation that emergence collapses abruptly when a precondition fails, rather than degrading smoothly.
 
-\begin{axiom}[Monotonicity]\label{ax:mono}
+\begin{axiom}[Necessity]\label{ax:necessity}
 $f$ is strictly increasing in each $x_i$ on $\Rp^N$. That is, for each $i$ and all $x_j > 0$ ($j \neq i$),
 \[
 x_i < x_i' \implies f(x_1, \ldots, x_i, \ldots, x_N) < f(x_1, \ldots, x_i', \ldots, x_N).
 \]
 \end{axiom}
 
-\noindent More of any dimension, all else equal, improves the emergent output. This axiom restricts the framework to domains where each dimension contributes positively within its operational range, excluding cases where an input becomes harmful at high levels. The restriction is less severe than it initially appears: dimensions that exhibit diminishing returns or toxicity at high levels can be modeled by appropriate transformations. The relevant dimension is not ``water volume'' but ``water adequacy,'' not ``medication dose'' but ``therapeutic coverage.''
+\noindent More of any dimension, all else equal, improves the emergent output. Necessity restricts the framework to domains where each dimension contributes positively within its operational range, excluding cases where an input becomes harmful at high levels. The restriction is less severe than it initially appears: dimensions that exhibit diminishing returns or toxicity at high levels can be modeled by appropriate transformations. The relevant dimension is not ``water volume'' but ``water adequacy,'' not ``medication dose'' but ``therapeutic coverage.''
 
-\begin{axiom}[Scale Consistency (Homogeneity)]\label{ax:scale}
-There exists a constant $\alpha > 0$ such that for all $\lambda > 0$,
-\[
-f(\lambda x_1, \ldots, \lambda x_N) = \lambda^\alpha \, f(x_1, \ldots, x_N).
-\]
-\end{axiom}
-
-\noindent Scaling all inputs uniformly by a factor $\lambda$ scales the output by $\lambda^\alpha$. This axiom asserts that the composition function is unit-free: it depends on the proportional levels of the dimensions, not on the scale in which they are measured.
-
-Homogeneity is the most consequential mathematical assumption in the framework. Many emergent phenomena exhibit threshold effects, phase transitions, or scale-dependent dynamics that violate strict homogeneity. We retain the axiom for two reasons. First, it delivers a sharp uniqueness result: given the other four axioms, homogeneity pins down the functional form exactly. Without it, the composition function is underdetermined and must be estimated from data---specifically, it opens the full constant elasticity of substitution (CES) family, of which the multiplicative form is one member. Second, the empirical evidence in Section~\ref{sec:empirical} suggests that the multiplicative form fits the data as well as or better than its alternatives across a range of domains. The axiom is a useful idealization, not a claim about exact physical reality. We discuss the consequences of relaxing it in Section~\ref{sec:discussion}.
-
-\begin{axiom}[Separability (Independence)]\label{ax:sep}
-The composition function factors into a product of functions, each depending on a single dimension:
-\[
-f(x_1, \ldots, x_N) = \prod_{i=1}^{N} g_i(x_i)
-\]
-for some functions $g_i : \Rp \to \Rp$.
-\end{axiom}
-
-\noindent Separability encodes the independence of the dimensions: the contribution of dimension $x_i$ to the emergent output does not depend on the level of $x_j$ for $j \neq i$. The dimensions operate through separate channels, and the composition function combines their individual contributions multiplicatively.
-
-This axiom will strike some readers as paradoxical. Emergence is often defined as ``more than the sum of its parts,'' implying that interaction effects are constitutive. We draw a distinction that resolves the apparent paradox. Separability asserts independence of the \textit{preconditions} for emergence, not independence of the dynamics that produce it. The preconditions are the structural requirements---each must be above zero---and their contributions to whether emergence occurs are independent. The emergent dynamics that unfold once all preconditions are met may involve rich interactions, feedback loops, and synergies. The framework models the former, not the latter.
-
-\begin{remark}
-Axiom~\ref{ax:zero} is stated for conceptual clarity as the defining property of emergence. As the proof will show, it is in fact implied by Axioms~\ref{ax:mono}--\ref{ax:sep}: the monotonicity condition forces the exponents $\alpha_i$ to be strictly positive, and the resulting power-law form automatically satisfies zero-collapse. We retain it as a separate statement because it is the conceptual starting point---the property that distinguishes emergent composition from additive aggregation---and because it motivates the entire framework.
-\end{remark}
+Separability is not an independent assumption: the theorem shows that the power law implied by Axioms~\ref{ax:unit}--\ref{ax:necessity} factors into a product of one-variable functions, so the contribution of dimension $x_i$ does not depend on the level of $x_j$. The apparent paradox---emergence is ``more than the sum of its parts,'' yet the composition is separable---is resolved by distinguishing the \textit{preconditions} for emergence from the dynamics that produce it. The preconditions are the structural requirements, each of which must be above zero, and their contributions to whether emergence occurs are independent. The emergent dynamics that unfold once all preconditions are met may involve rich interactions, feedback loops and synergies; the framework models the former, not the latter.
 
 \subsection{The uniqueness theorem}
 
-\begin{theorem}[Uniqueness of Multiplicative Composition]\label{thm:main}
-Let $f: \Rnn^N \to \Rnn$ satisfy Axioms~\ref{ax:zero}--\ref{ax:sep}. Then
+\begin{theorem}[Uniqueness of multiplicative composition]\label{thm:main}
+Let $f: \Rp^N \to \Rp$ satisfy Axioms~\ref{ax:unit} and~\ref{ax:cont}. Then
 \[
 f(x_1, \ldots, x_N) = k \prod_{i=1}^{N} x_i^{\alpha_i}
 \]
-for some constants $k > 0$ and $\alpha_i > 0$ with $\sum_{i=1}^{N} \alpha_i = \alpha$, where $\alpha$ is the homogeneity degree from Axiom~\ref{ax:scale}.
+for some $k > 0$ and real exponents $\alpha_1, \ldots, \alpha_N$. If $f$ also satisfies Axiom~\ref{ax:necessity}, then every $\alpha_i > 0$.
 \end{theorem}
 
 \begin{proof}
-We proceed in four steps.
-
-\medskip
-\noindent\textit{Step 1: Factorization.} By Axiom~\ref{ax:sep},
-\begin{equation}\label{eq:factor}
-f(x_1, \ldots, x_N) = \prod_{i=1}^{N} g_i(x_i)
+Put $\mathbf{x} = (1, \ldots, 1)$ in Axiom~\ref{ax:unit}: $f(\boldsymbol{\lambda}) = \phi(\boldsymbol{\lambda}) f(\mathbf{1})$. Hence $\phi = f / f(\mathbf{1})$, and with $F = f / f(\mathbf{1})$,
+\begin{equation}\label{eq:multcauchyN}
+F(\lambda_1 x_1, \ldots, \lambda_N x_N) = F(\boldsymbol{\lambda}) \, F(\mathbf{x}) \quad \text{for all } \boldsymbol{\lambda}, \mathbf{x} \in \Rp^N.
 \end{equation}
-for functions $g_i : \Rp \to \Rp$.
-
-\medskip
-\noindent\textit{Step 2: Deriving the functional equation.} Applying Axiom~\ref{ax:scale} to \eqref{eq:factor}:
+This is the multiplicative Cauchy equation in $N$ variables. Hold all coordinates but the $i$-th at $1$ and write $h_i(t) = F(1, \ldots, t, \ldots, 1)$. Then $h_i(st) = h_i(s) h_i(t)$; $h_i$ is continuous and positive, so $h_i(t) = t^{\alpha_i}$ for some real $\alpha_i$ (Acz\'el \cite[Theorem~1, p.~34]{aczel1966}), the same step as in Appendix~\ref{app:proof}. Writing $\mathbf{x}$ as the coordinate-wise product of $(x_1, 1, \ldots, 1)$, $(1, x_2, 1, \ldots, 1), \ldots$ and applying \eqref{eq:multcauchyN} $N - 1$ times gives
 \[
-\prod_{i=1}^{N} g_i(\lambda x_i) = \lambda^\alpha \prod_{i=1}^{N} g_i(x_i).
+F(\mathbf{x}) = \prod_{i=1}^{N} h_i(x_i) = \prod_{i=1}^{N} x_i^{\alpha_i},
 \]
-Dividing both sides by $\prod g_i(x_i)$:
-\begin{equation}\label{eq:ratio}
-\prod_{i=1}^{N} \frac{g_i(\lambda x_i)}{g_i(x_i)} = \lambda^\alpha.
-\end{equation}
-The right-hand side is independent of $x_1, \ldots, x_N$. Since each factor on the left depends only on its own $x_i$, each factor must individually be independent of $x_i$. (If any factor varied with its $x_i$, we could fix the other $x_j$ values and vary $x_i$ to change the left side while the right side remains fixed, a contradiction.) Therefore, for each $i$, there exists a function $\varphi_i : \Rp \to \Rp$ such that
-\begin{equation}\label{eq:phi}
-\frac{g_i(\lambda x_i)}{g_i(x_i)} = \varphi_i(\lambda) \quad \text{for all } \lambda, x_i > 0,
-\end{equation}
-and
-\begin{equation}\label{eq:phiprod}
-\prod_{i=1}^{N} \varphi_i(\lambda) = \lambda^\alpha.
-\end{equation}
-
-\medskip
-\noindent\textit{Step 3: Solving via the multiplicative Cauchy equation.} Setting $x_i = 1$ in \eqref{eq:phi}: $g_i(\lambda) = \varphi_i(\lambda) \cdot g_i(1)$. Let $k_i = g_i(1) > 0$. Define $h_i(x) = g_i(x)/k_i$, so that $h_i(1) = 1$. Substituting:
-\[
-h_i(\lambda x_i) = h_i(\lambda) \cdot h_i(x_i).
-\]
-This is the \textit{multiplicative Cauchy functional equation}:
-\begin{equation}\label{eq:cauchy}
-h_i(st) = h_i(s) \cdot h_i(t) \quad \text{for all } s, t > 0.
-\end{equation}
-Taking logarithms and writing $H_i = \log \circ \, h_i$, equation~\eqref{eq:cauchy} becomes $H_i(st) = H_i(s) + H_i(t)$, which is the additive Cauchy equation on $\Rp$. By Axiom~\ref{ax:cont}, $H_i$ is continuous. The unique continuous solution is $H_i(x) = \alpha_i \log x$ for some constant $\alpha_i \in \R$ (Acz\'el \cite[Theorem~1, p.~34]{aczel1966}). Therefore,
-\[
-h_i(x) = x^{\alpha_i}, \quad \text{and thus} \quad g_i(x) = k_i \, x^{\alpha_i}.
-\]
-
-\medskip
-\noindent\textit{Step 4: Assembling the result.} Substituting back into \eqref{eq:factor}:
-\[
-f(x_1, \ldots, x_N) = \left(\prod_{i=1}^{N} k_i\right) \prod_{i=1}^{N} x_i^{\alpha_i} = k \prod_{i=1}^{N} x_i^{\alpha_i},
-\]
-where $k = \prod k_i > 0$. From \eqref{eq:phiprod}: $\sum_{i=1}^{N} \alpha_i = \alpha$. By Axiom~\ref{ax:mono}, $\alpha_i > 0$ for each $i$. Zero-collapse (Axiom~\ref{ax:zero}) is automatically satisfied since $\alpha_i > 0$.
+so $f = k \prod_i x_i^{\alpha_i}$ with $k = f(\mathbf{1}) > 0$. Under Axiom~\ref{ax:necessity}, strict increase in each $x_i$ forces $\alpha_i > 0$.
 \end{proof}
+
+\begin{corollary}[Zero-collapse]\label{cor:zero}
+If $f$ satisfies Axioms~\ref{ax:unit}, \ref{ax:cont} and~\ref{ax:necessity}, then $f$ extends continuously to the boundary of $\Rnn^N$ with $f(\mathbf{x}) = 0$ whenever some $x_i = 0$. In particular, the absence of any one dimension annihilates the output.
+\end{corollary}
+
+\begin{proof}
+By Theorem~\ref{thm:main}, $f = k \prod_i x_i^{\alpha_i}$ with $k > 0$ and $\alpha_i > 0$. Letting $x_i \to 0$ in the $i$-th coordinate sends $f \to 0$ whatever the values of the other coordinates. Setting $f = 0$ at every boundary point where some $x_i = 0$ therefore makes the extension continuous and yields the stated property.
+\end{proof}
+
+\subsection{What the theorem derives}
+
+The earlier formulation of this result took the product form, homogeneity and separability as axioms and then showed that each factor of the assumed product is a power function. A reviewer would object, correctly, that the product was assumed. The reformulation answers that objection. Unit invariance is a statement about measurement---changing units changes the output's unit and nothing else---and the product form, with the exponents forced positive by necessity, is derived from it.
+
+\begin{table}[H]
+\centering
+\begin{tabular}{@{}ll@{}}
+\toprule
+Paper 1 v1/v2 & This revision \\
+\midrule
+Five axioms & Three axioms \\
+Product form assumed (Axiom 5) & Product form derived \\
+Zero-collapse stated as axiom & Zero-collapse is a corollary of necessity \\
+Common-scale homogeneity (needs a shared unit) & Per-dimension unit invariance (needs no shared unit) \\
+Harmonic mean, CES with $\rho < 0$, min() satisfy Axioms 1--4 & All three violate unit invariance \\
+Homogeneity of degree $\alpha$ assumed & Derived, with $\alpha = \sum_i \alpha_i$ \\
+Separability assumed & Separability derived from the power law \\
+\bottomrule
+\end{tabular}
+\caption{What changed in the axiomatic foundation.}
+\end{table}
 
 \subsection{Necessity of each axiom}
 
-The uniqueness result depends on all five axioms in the sense that relaxing any one opens the door to alternative functional forms.
+Each axiom is load-bearing.
 
-\textit{Without zero-collapse.} Removing zero-collapse as a desideratum permits the additive class $f(\mathbf{x}) = \sum w_i x_i$, which is the substitutable regime. The choice between additive and multiplicative composition reduces to the empirical question of whether the dimensions are substitutable.
+\textit{Without unit invariance.} The harmonic mean and every CES function with $\rho < 0$ are continuous, strictly increasing and zero-collapsing, so they satisfy the remaining axioms; they are excluded only because they violate Axiom~\ref{ax:unit}. This is the substantive content of the reformulation. Non-substitutability alone does not single out multiplication.
 
 \textit{Without continuity.} The Cauchy equation admits discontinuous, non-measurable solutions requiring the Axiom of Choice. These are mathematically pathological and have no physical interpretation.
 
-\textit{Without monotonicity.} The exponents $\alpha_i$ may be zero or negative, permitting inhibitory or saturating inputs. The form $f = k \prod x_i^{\alpha_i}$ with $\alpha_i < 0$ diverges as $x_i \to 0$, violating the spirit of zero-collapse.
+\textit{Without necessity.} The exponents $\alpha_i$ may be zero or negative, permitting inhibitory or saturating inputs. The form $f = k \prod x_i^{\alpha_i}$ with $\alpha_i < 0$ diverges as $x_i \to 0$, so zero-collapse fails. Negative exponents are not excluded as fitted descriptions---several of the empirical fits in Section~\ref{sec:empirical} contain them---but such a fit is a power law that is not a law of necessary dimensions.
 
-\textit{Without scale consistency.} This is the most consequential relaxation. Dropping homogeneity opens the full CES family:
+\subsection{The family of zero-collapsing compositions}
+
+Zero-collapse does not by itself single out multiplication. If $f$ is continuous, strictly increasing and homothetic, and is additively separable in the general sense $f(\mathbf{x}) = h(\sum_i g_i(x_i))$, a classical representation result places $f$ among the monotone transforms of the CES family
 \begin{equation}\label{eq:ces}
-f(\mathbf{x}) = \left(\sum_{i=1}^{N} a_i \, x_i^{\rho}\right)^{1/\rho}, \quad \rho \leq 1.
+f(\mathbf{x}) = \left(\sum_{i=1}^{N} a_i \, x_i^{\rho}\right)^{1/\rho}, \quad \rho \neq 0, \qquad \text{or} \qquad f(\mathbf{x}) = \prod_{i=1}^{N} x_i^{\alpha_i},
 \end{equation}
-The multiplicative form is the $\rho \to 0$ limit. The additive form is $\rho = 1$. The Leontief (minimum) function is $\rho \to -\infty$. Without homogeneity, the data must decide between these alternatives.
+the second being the limit as $\rho \to 0$ (for the symmetric mean case, Hardy, Littlewood and P\'olya \cite[Theorem~84]{hlp1934}; for the index-theoretic statement, Ebert and Welsch \cite{ebert2004}). Zero-collapse holds exactly when $\rho \leq 0$:
+\begin{itemize}[leftmargin=2em]
+\item $\rho = 1$: additive; perfect substitutes; no zero-collapse.
+\item $0 < \rho < 1$: partly substitutable; no zero-collapse.
+\item $\rho = 0$: multiplicative; zero-collapse; the only unit-free member.
+\item $\rho < 0$: zero-collapse, a tighter bottleneck than the product (the harmonic mean at $\rho = -1$).
+\item $\rho \to -\infty$: the minimum, Liebig's law of the minimum; a pure bottleneck.
+\end{itemize}
+Every member of this line except the product adds its dimensions before it does anything else, and quantities can be added only in a common unit. That is the sense in which Axiom~\ref{ax:unit} selects a single point on the line: not non-substitutability, but non-substitutability together with the absence of a common unit. When the dimensions genuinely share a unit---probabilities, shares of one budget, the same nutrient from different sources---the whole side $\rho \leq 0$ is open, and $\rho$ must be estimated from data.
 
-\textit{Without separability.} Interaction terms of the form $f(\mathbf{x}) = k \prod x_i^{\alpha_i} \cdot \prod_{i < j} (x_i x_j)^{\beta_{ij}}$ become possible, at the cost of $O(N^2)$ additional parameters and sacrificed interpretive clarity.
+\subsection{The ordinal form}
+
+Many composite scores are used only to rank. The weaker requirement is that rankings survive a change of units: $f(\mathbf{x}) \geq f(\mathbf{y})$ if and only if $f(\boldsymbol{\lambda} \mathbf{x}) \geq f(\boldsymbol{\lambda} \mathbf{y})$ for every $\boldsymbol{\lambda} > 0$. A continuous, strictly increasing weak order on $\Rp^N$ that is translation invariant in log coordinates has parallel indifference hyperplanes, so it is represented by a linear functional $\sum_i \alpha_i \log x_i$---that is, by a strictly increasing transform of the weighted geometric mean (Tsui and Weymark \cite{tsui1997}; Ebert and Welsch \cite{ebert2004}). An index built by adding or averaging dimensions with different units produces rankings that depend on the units chosen; the weighted geometric form does not.
+
+\subsection{Boundary: bounded index scores}
+
+V-Dem components and HDI sub-indices live on $[0,1]$ with a fixed top. They are not ratio scales with a free unit, so Axiom~\ref{ax:unit} is not automatically granted for them, and the theorem does not by itself separate the product from the harmonic mean or the minimum. For those domains the case for the product rests on the information-geometric derivation of the companion paper \cite{kirsch2026ig} or on the data; this should be said whenever a bounded index is audited with the framework.
 
 \subsection{Relationship to Acz\'el's functional equation theory}
 
-The mathematical backbone of the proof is the multiplicative Cauchy equation $h(st) = h(s)h(t)$ and its unique continuous solution $h(x) = x^\alpha$, a classical result \cite{aczel1966}. Our contribution is not the solution method but the \textit{problem} to which it is applied: the characterization of emergent composition via the five axioms above. The axioms translate a qualitative concept (emergence requires all dimensions) into formal conditions, and the functional equation machinery determines the unique quantitative form.
+The mathematical backbone of the proof is the multiplicative Cauchy equation $h(st) = h(s)h(t)$ and its unique continuous solution $h(x) = x^\alpha$, a classical result \cite{aczel1966}. Our contribution is not the solution method but the \textit{problem} to which it is applied: the characterization of emergent composition via the three axioms above. The axioms translate a qualitative concept (emergence requires all dimensions) into formal conditions, and the functional equation machinery determines the unique quantitative form.
 
 
 % =====================================================================
@@ -283,11 +264,13 @@ The mathematical backbone of the proof is the multiplicative Cauchy equation $h(
 
 The multiplicative power-law form $f(\mathbf{x}) = k \prod x_i^{\alpha_i}$ has appeared across several fields, each arriving from different motivating questions and axiom sets. We position the present work relative to the most important predecessors, then present the genealogy of independent derivations that motivates the law-status claim.
 
-\subsection{Measurement theory: Luce (1965)}
+\subsection{Measurement theory: Luce (1959, 1965)}
 
-Luce \cite{luce1965} proved that conjoint measurement scales are power functions of extensive measurement scales for physical quantities with concatenation operations. His axioms require that the component quantities possess physical concatenation---the operation of placing masses together, adding lengths, combining velocities.
+The closest antecedent is the ``meaningfulness'' tradition in measurement theory. Luce \cite{luce1959} showed that a law whose inputs and output are ratio scales must be a power function, and Acz\'el, Roberts and Rosenbaum \cite{aczel1986} generalized the result to several variables with independent admissible transformations. Our Axiom~\ref{ax:unit} is that same requirement written for a composition function: each dimension may be re-expressed in its own unit, and only the output's unit may change. The mathematical theorem is therefore not new; the contribution is its application to emergence, the zero-collapse reading, and the identification of the unit condition as the property that separates the power law from the rest of the zero-collapsing family.
 
-The present work differs in three structural ways. First, we require no concatenation operations, which is essential because many emergent properties involve dimensions (institutional trust, ecosystem resilience, information quality) that have no physical concatenation. Second, zero-collapse (Axiom~\ref{ax:zero}) does not appear in Luce's framework, which operates on the positive reals exclusively. Third, Luce's result is for three variables; ours holds for $N$ dimensions. What the two frameworks share is the mathematical backbone: both invoke the multiplicative Cauchy equation from Acz\'el~\cite{aczel1966}.
+Luce \cite{luce1965} separately proved that conjoint measurement scales are power functions of extensive measurement scales for physical quantities with concatenation operations. His axioms require that the component quantities possess physical concatenation---the operation of placing masses together, adding lengths, combining velocities.
+
+The present work differs from these results in three structural ways. First, we require no concatenation operations, which is essential because many emergent properties involve dimensions (institutional trust, ecosystem resilience, information quality) that have no physical concatenation. Second, zero-collapse (Corollary~\ref{cor:zero}) does not appear in the classical framework, which operates on the positive reals exclusively. Third, the 1965 result is for three variables; ours holds for $N$ dimensions. What the frameworks share is the mathematical backbone: the multiplicative Cauchy equation from Acz\'el~\cite{aczel1966}.
 
 \subsection{Development economics: Jones (2011)}
 
@@ -307,7 +290,7 @@ Pitz and Ferraz \cite{pitz2026} independently derived a multiplicative power com
 
 The convergence of independent research programs on the same mathematical structure across two centuries is, we argue, the strongest evidence for law-status. We document nine independent derivations, ordered chronologically.
 
-\textit{1. Sprengel (1826) / Liebig (1840): Agricultural nutrient limitation.} Carl Sprengel first published the Law of the Minimum in 1826 \cite{sprengel1826}, establishing that crop growth is governed by the scarcest nutrient regardless of the abundance of others (see van der Ploeg et al.\ \cite{vanderploeg1999} for the priority question). Liebig popularized the principle in 1840. The Law of the Minimum is the extreme case of multiplicative composition (the Leontief limit, $\rho \to -\infty$ in the CES family), but it encodes the same structural insight: dimensions that are each necessary for the output cannot compensate for each other. Zero of any one means zero output. This is zero-collapse discovered empirically in agricultural soil chemistry, two hundred years before the present proof.
+\textit{1. Sprengel (1826) / Liebig (1840): Agricultural nutrient limitation.} Carl Sprengel first published the Law of the Minimum in 1826 \cite{sprengel1826}, establishing that crop growth is governed by the scarcest nutrient regardless of the abundance of others (see van der Ploeg et al.\ \cite{vanderploeg1999} for the priority question). Liebig popularized the principle in 1840. The Law of the Minimum is the Leontief limit ($\rho \to -\infty$ in the CES family) of the zero-collapsing line. It is not an independent derivation of the product; it is an independent discovery of zero-collapse. Liebig and Sprengel found that dimensions which are each necessary for the output cannot compensate for each other, and that zero of any one means zero output. The product is the special case of that insight that needs no common unit.
 
 \textit{2. Cobb and Douglas (1928): Production economics.} Cobb and Douglas \cite{cobb1928} fitted the production function $Y = A L^\beta K^{1-\beta}$ to U.S.\ manufacturing data, establishing the multiplicative form in economics without axiomatic justification. The function was treated as an empirical model, not a uniqueness result.
 
@@ -411,7 +394,7 @@ Life expectancy and mean years of schooling predict GNI per capita with $\Delta 
 
 \subsubsection{Clinical EEG and the zero-collapse prediction (Neuroscience, $N = 94{,}182$)}\label{sec:eeg}
 
-The zero-collapse axiom generates a distinctive empirical prediction: as any dimension approaches zero, the multiplicative measure should degrade faster than the additive measure---cliff-like rather than proportional.
+The zero-collapse corollary generates a distinctive empirical prediction: as any dimension approaches zero, the multiplicative measure should degrade faster than the additive measure---cliff-like rather than proportional.
 
 We test this using the Sleep-EDF database \cite{goldberger2000}, comprising 94,182 thirty-second epochs of clinical EEG across sleep stages. For each epoch, we compute spectral power in four frequency bands (delta, theta, alpha, beta) representing independent neural dynamics. The product $P = \prod S_b$ degrades 2.2 times faster than the sum $\Sigma = \sum S_b$ across sleep-stage transitions. When a single spectral dimension drops toward zero, the product collapses while the sum barely changes. This asymmetry is precisely what zero-collapse predicts and is inconsistent with additive composition.
 
@@ -437,7 +420,28 @@ These results underscore that the multiplicative model requires correct specific
 
 \subsection{The CES elasticity parameter}\label{sec:ces}
 
-The multiplicative form is the $\rho \to 0$ limit of the CES family~\eqref{eq:ces}. We estimate $\rho$ by nonlinear least squares where convergence is achieved. Point estimates cluster in $\rho \in [-0.3, 0.1]$, consistent with strong complementarity. The CES estimator is numerically unstable near $\rho = 0$, making precise identification difficult. The direct multiplicative-vs.-additive comparison (Table~\ref{tab:results}) is a more stable and informative test.
+Table~\ref{tab:results} compares Spearman correlations, which asks whether a log-space fit outranks a levels-space fit; that comparison mixes the composition question with the error structure. The direct question is the value of $\rho$ in the CES family~\eqref{eq:ces}. We fit $\rho$ by nonlinear least squares in log space with inputs normalised by their geometric means and estimate a bootstrap 95\% interval (200 resamples; clustered by country for the Penn World Table). The $\rho \to 0$ neighbourhood uses the exact series, so the estimator is stable at zero: on synthetic data with true $\rho$ of $-1.0$, $-0.3$, $0.0$ and $0.5$ it returned $-1.007$, $-0.297$, $-0.010$ and $0.497$. Inputs with a negative power-law exponent enter as reciprocals.
+
+\begin{table}[H]
+\centering
+\caption{Distance along the zero-collapsing line. $\hat\rho$ is the CES elasticity estimated with a bootstrap 95\% interval. $\rho = 0$ is the multiplicative form; $\rho < 0$ is zero-collapse with a tighter bottleneck; $\rho > 0$ is substitutable and outside the zero-collapse regime. Sample sizes are those of the complete-case CES fit and can differ from Table~\ref{tab:results}.}\label{tab:rho}
+\smallskip
+\begin{tabular}{@{}llrrl@{}}
+\toprule
+Dataset & Dimensions & $n$ & $\hat\rho$ & 95\% interval \\
+\midrule
+Concrete strength & five always-present ingredients & 1{,}030 & $-0.30$ & $[-0.35, -0.22]$ \\
+Concrete strength & cementitious materials pooled as binder & 1{,}030 & $-0.20$ & $[-0.26, -0.15]$ \\
+Abalone age & shell measurements & 4{,}175 & $-0.015$ & $[-0.023, -0.005]$ \\
+California housing & income, house age, rooms, location & 20{,}433 & $+0.53$ & $[+0.47, +0.58]$ \\
+Penn World Table & capital, labour & 9{,}479 & $+0.43$ & $[+0.24, +0.62]$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Three findings follow. First, replication: the unconstrained power-law fit on the five always-present concrete ingredients gives $\Spearman = 0.885$, the figure in Table~\ref{tab:results}, with the additive fit at $0.770$. Second, the flagship fit has negative exponents---cement $+0.49$, age $+0.29$, water $-2.29$, coarse aggregate $-1.62$, fine aggregate $-1.59$---so it is a power law but not a law of necessary dimensions: it implies that zero water gives unbounded strength. What the data support is a power law in ratios, consistent with Abrams' water-cement law; pooling the cementitious materials into one binder dimension removes most of the problem (only water remains negative, at $-0.12$) and fits better ($\Spearman = 0.907$). Third, slag, fly ash and superplasticiser are zero in many rows where strength is positive, so the log-space fit uses only the five always-present ingredients; a zero-valued ingredient cannot be a necessary dimension of that specification and is handled explicitly rather than by imputation.
+
+Values of $\rho$ are not reported for the agriculture, infrastructure, child-survival and HDI datasets: those come from the World Bank API and the raw files are not in the repository, so the interval cannot be computed here. The two substitutable rows in Table~\ref{tab:rho} are, with the Penn World Table result, the cases the theory predicts: the dimensions substitute, so the zero-collapse branch does not apply. Exact $\rho = 0$ is rejected at these sample sizes by a joint test on pairwise imbalance terms (all $p < 10^{-5}$), as any exact functional form is with thousands of observations; the effect sizes are small, raising log-space $R^2$ by 0.055 for concrete, 0.023 for abalone, 0.041 for housing and 0.003 for the Penn World Table.
 
 
 % =====================================================================
@@ -494,13 +498,13 @@ In organizational design, the binding constraint determines the organization's c
 % =====================================================================
 \section{Discussion}\label{sec:discussion}
 
-\subsection{The homogeneity axiom}\label{sec:homogeneity}
+\subsection{The unit-invariance axiom}\label{sec:unitinv}
 
-Axiom~\ref{ax:scale} is the most consequential assumption. Relaxing it opens the full CES family~\eqref{eq:ces}, where the multiplicative form is one member ($\rho \to 0$). Without homogeneity, the choice between CES members must be made empirically. The empirical results consistently favor the multiplicative end of the spectrum, but they do not prove $\rho = 0$ exactly. The honest summary: homogeneity is a useful idealization that delivers a sharp uniqueness result, and the data are consistent with this idealization.
+Axiom~\ref{ax:unit} is the assumption that carries the result. It is not an assumption about functional form; it is a statement that the dimensions come with separate units and that the composition cannot depend on the arbitrary exchange rate between them. Where that is granted, the power law follows. Where it is not---bounded indices, dimensions already expressed as shares of a common total---the theorem does not select a point on the zero-collapsing line, and $\rho$ must be estimated. The empirical section reports exactly this: the concrete fit is a power law in ratios whose naive dimension set produces negative exponents, while the Penn World Table data sit on the substitutable side. Those are not failures of the theorem; they are cases where its precondition or its scope is being checked. Section~\ref{sec:ces} reports $\rho$ with intervals for the datasets where the line is open.
 
-\subsection{The separability axiom}\label{sec:separability}
+\subsection{Separability is derived}\label{sec:separability}
 
-Separability precludes synergistic interaction effects. We regard it as appropriate for modeling the \textit{preconditions} for emergence---the necessary conditions that must all be above zero---rather than the synergistic dynamics that produce emergence once preconditions are met. A natural extension introduces interaction terms at the cost of $O(N^2)$ additional parameters. We leave this to future work.
+Separability is a consequence of the power law rather than an assumption. What remains an assumption is that the composition concerns the \textit{preconditions} for emergence---the necessary conditions that must all be above zero---rather than the synergistic dynamics that produce emergence once preconditions are met. A natural extension introduces interaction terms at the cost of $O(N^2)$ additional parameters. We leave this to future work.
 
 \subsection{When additive composition is correct}\label{sec:whenadd}
 
@@ -510,7 +514,7 @@ The boundary between regimes is a property of the specific domain and dimensions
 
 \subsection{On the circularity objection}\label{sec:circularity}
 
-A natural objection to the scope condition is that it appears tautological: non-substitutability is defined by zero-collapse, and zero-collapse produces the multiplicative form. The concern is that the law reduces to ``if you assume the conclusion, you get the conclusion.''
+A natural objection to the scope condition is that it appears tautological: the dimensions are assumed non-substitutable, and non-substitutability is what makes the product the right form. The reformulation sharpens the reply. The theorem does not assume the form it delivers. It requires two independently checkable properties---the output must vanish when a precondition fails, and the dimensions must carry no common unit---and the product follows from them. Neither property is a statement about the functional form, and either can fail in a given domain.
 
 This objection, if valid, would apply to every mathematical law with a scope condition. Newton's $F = ma$ holds in inertial reference frames, and an inertial frame is defined as one where Newton's laws hold. Ohm's law $V = IR$ holds for ``ohmic materials''---defined as materials that obey Ohm's law. Hooke's law $F = -kx$ holds ``within the elastic limit''---defined as the range where Hooke's law holds. The second law of thermodynamics applies to ``isolated systems,'' and perfect isolation is an idealization never exactly realized. The law of large numbers requires ``independent, identically distributed'' random variables, and whether real-world data is sufficiently IID requires domain judgment in every application.
 
@@ -535,7 +539,7 @@ The multiplicative framework's predictions depend on correct specification of th
 
 A deeper connection links the multiplicative form to information geometry. On a product statistical manifold $\mathcal{M} = \mathcal{M}_1 \times \cdots \times \mathcal{M}_N$ parameterized by the dimension values, the Fisher information metric is diagonal for independent dimensions. The Riemannian volume density $\sqrt{\det g}$ then factorizes multiplicatively: $\sqrt{\det g(\boldsymbol{\theta})} = \prod \sqrt{g_{ii}(\theta_i)}$. This factorization is a standard result in Riemannian geometry and establishes that informational volume composes multiplicatively for independent dimensions---unconditionally, without assumptions about functional form.
 
-To recover the specific power-law form, we construct a statistical model of $N$ independent observation channels with power-law response functions $\mu_i(\theta_i) = \theta_i^{q_i}$, $q_i > 1$, under which the Fisher information is $g_{ii} = c_i \theta_i^{2(q_i - 1)}$ and the volume density is $\sqrt{\det g} = k \prod \theta_i^{\alpha_i}$ with $\alpha_i = q_i - 1$---recovering the multiplicative composition law exactly. Under this model, all five axioms of the present paper are consequences of the geometry, not independent postulates. A companion paper \cite{kirsch2026ig} develops this derivation in full.
+To recover the specific power-law form, we construct a statistical model of $N$ independent observation channels with power-law response functions $\mu_i(\theta_i) = \theta_i^{q_i}$, $q_i > 1$, under which the Fisher information is $g_{ii} = c_i \theta_i^{2(q_i - 1)}$ and the volume density is $\sqrt{\det g} = k \prod \theta_i^{\alpha_i}$ with $\alpha_i = q_i - 1$---recovering the multiplicative composition law exactly. Under this model, all three axioms of the present paper are consequences of the geometry, not independent postulates. A companion paper \cite{kirsch2026ig} develops this derivation in full.
 
 A suggestive duality emerges: on a product manifold, scalar curvature is additive ($R(M_1 \times M_2) = R(M_1) + R(M_2)$) while volume density is multiplicative. This gives the scope condition geometric content---substitutable dimensions compose through curvature (additive), non-substitutable dimensions compose through volume (multiplicative)---and suggests that the additive-vs-multiplicative distinction is not a modeling choice but a geometric fact about which invariant captures the relevant physical quantity.
 
@@ -545,13 +549,13 @@ A suggestive duality emerges: on a product manifold, scalar curvature is additiv
 % =====================================================================
 \section{Conclusion}\label{sec:conclusion}
 
-This paper has established three results. First, that emergent properties---outputs requiring the joint satisfaction of independent, non-substitutable preconditions---compose multiplicatively, and that this is the unique composition function consistent with five structural axioms. Second, that this result holds empirically across thirteen real-world datasets and over 127,000 observations. Third, that the marginal return inversion directs investment to the weakest dimension, collapsing the supposed trade-off between compassionate and efficient allocation.
+This paper has established three results. First, that emergent properties---outputs requiring the joint satisfaction of independent, non-substitutable preconditions measured in independent units---compose multiplicatively, and that this is the unique composition function consistent with three structural axioms. Second, that this result holds empirically across thirteen real-world datasets and over 127,000 observations. Third, that the marginal return inversion directs investment to the dimension weakest relative to its weight, collapsing the supposed trade-off between compassionate and efficient allocation.
 
-The genealogy of independent derivations spanning two centuries---from Sprengel's agricultural observations in 1826 through Cobb-Douglas production functions, series reliability engineering, O-Ring development theory, FDA pharmacokinetic models, cooperative game theory, and operational military interface design---provides evidence that the multiplicative structure is not an artifact of any particular field's assumptions. These derivations arrived from different starting axioms, in different disciplines, and converged on the same functional form. The present paper contributes the proof that this convergence is not coincidental: the multiplicative form is the only composition function that satisfies the structural constraints of emergence.
+The genealogy of independent derivations spanning two centuries---from Sprengel's agricultural observations in 1826 through Cobb-Douglas production functions, series reliability engineering, O-Ring development theory, FDA pharmacokinetic models, cooperative game theory, and operational military interface design---provides evidence that the multiplicative structure is not an artifact of any particular field's assumptions. These derivations arrived from different starting axioms, in different disciplines, and converged on the same functional form. The present paper contributes the proof that this convergence is not coincidental: the multiplicative form is the only unit-free composition function that satisfies the structural constraints of emergence.
 
 The practical consequence extends beyond the mathematical result. Every composite metric, scoring rubric, and policy index that aggregates non-substitutable dimensions additively is making a systematic error. The error always biases in the same direction: it hides zeros inside averages, making failing systems appear adequate until they collapse. Democracy indices that score authoritarian regimes at 0.77. Risk frameworks that rate systems with catastrophic single-point failures as ``moderate risk.'' Development metrics that assign passing grades to countries with zero institutional quality but high capital investment. In each case, the additive model produces a number. The multiplicative model produces the correct number.
 
-The binding constraint principle---invest where the dimension is lowest---is not a policy recommendation. It is a mathematical theorem. The derivative $\partial f / \partial x_i = (f / x_i) \cdot \alpha_i$ is steepest when $x_i$ is smallest, and this is a structural consequence of the composition function, not a normative choice. The question for policymakers is not whether to invest at the bottom. The question is whether the dimensions they are composing are substitutable. If they are, add. If they are not, multiply. The theorem says there is no third option.
+The binding constraint principle---invest where the dimension is lowest relative to its weight---is not a policy recommendation. It is a mathematical theorem. The ratio of marginal returns, $(\partial f / \partial x_i) / (\partial f / \partial x_j) = (\alpha_i / x_i) / (\alpha_j / x_j)$, is largest for the dimension that is smallest relative to its weight, and this is a structural consequence of the composition function, not a normative choice. The question for policymakers is not whether to invest at the bottom. The question is whether the dimensions they are composing are substitutable and carry independent units. If they are substitutable, add. If they are not, and no common unit exists, multiply.
 
 Three directions for future work merit attention. First, the information-geometric foundation: the companion paper \cite{kirsch2026ig} derives the multiplicative form from the Fisher volume element under power-law response channels; extending the derivation to general response functions remains open. Second, the development of interaction-augmented multiplicative models for domains where cross-dimensional effects are significant. Third, the systematic audit of existing additive indices across policy domains. A companion paper \cite{kirsch2026audit} initiates this program, auditing V-Dem and the HDI and demonstrating a 9.6\% hidden-zero rate in the world's most comprehensive democracy dataset.
 
@@ -632,6 +636,9 @@ The CES function $f(\mathbf{x}) = \left(\sum a_i x_i^\rho\right)^{1/\rho}$ nests
 \bibitem{aczel1966}
 Acz\'el, J. (1966). \textit{Lectures on Functional Equations and Their Applications}. Academic Press, New York.
 
+\bibitem{aczel1986}
+Acz\'el, J., Roberts, F.S., and Rosenbaum, Z. (1986). On scientific laws without dimensional constants. \textit{Journal of Mathematical Analysis and Applications}, 119(1--2):389--416.
+
 \bibitem{agree1957}
 Advisory Group on Reliability of Electronic Equipment (AGREE) (1957). \textit{Reliability of Military Electronic Equipment}. U.S.\ Department of Defense, Washington, D.C.
 
@@ -640,6 +647,9 @@ Cobb, C.W.\ and Douglas, P.H. (1928). A theory of production. \textit{American E
 
 \bibitem{coppedge2018}
 Coppedge, M., Gerring, J., Knutsen, C.H., et al. (2018). Measuring polyarchy across the globe, 1900--2017. \textit{Studies in Comparative International Development}, 53(4):440--468.
+
+\bibitem{ebert2004}
+Ebert, U. and Welsch, H. (2004). Meaningful environmental indices: A social choice approach. \textit{Journal of Environmental Economics and Management}, 47(2):270--283.
 
 \bibitem{easterly2006}
 Easterly, W. (2006). \textit{The White Man's Burden: Why the West's Efforts to Aid the Rest Have Done So Much Ill and So Little Good}. Penguin Press.
@@ -656,6 +666,9 @@ Goldberger, A.L., et al. (2000). PhysioBank, PhysioToolkit, and PhysioNet: Compo
 \bibitem{goldratt1984}
 Goldratt, E.M. (1984). \textit{The Goal: A Process of Ongoing Improvement}. North River Press.
 
+\bibitem{hlp1934}
+Hardy, G.H., Littlewood, J.E., and P\'olya, G. (1934). \textit{Inequalities}. Cambridge University Press.
+
 \bibitem{hirschman1958}
 Hirschman, A.O. (1958). \textit{The Strategy of Economic Development}. Yale University Press.
 
@@ -667,6 +680,9 @@ Kirsch, D. E. (2025). A beautiful mosaic: The algebra of shared flourishing. \te
 
 \bibitem{kremer1993}
 Kremer, M. (1993). The O-Ring theory of economic development. \textit{Quarterly Journal of Economics}, 108(3):551--575.
+
+\bibitem{luce1959}
+Luce, R.D. (1959). On the possible psychophysical laws. \textit{Psychological Review}, 66(2):81--95.
 
 \bibitem{luce1965}
 Luce, R.D. (1965). A ``fundamental'' axiomatization of multiplicative power relations among three variables. \textit{Philosophy of Science}, 32(3/4):301--309.
@@ -682,6 +698,9 @@ Sprengel, C. (1826). Ueber Pflanzenhumus, Humuss\"aure und humussaure Salze. \te
 
 \bibitem{steinijans1993}
 Steinijans, V.W., Hauschke, D., and Jonkman, J.H.G. (1993). International harmonization of regulatory bioequivalence requirements. \textit{Clinical Research and Regulatory Affairs}, 10(4):203--216.
+
+\bibitem{tsui1997}
+Tsui, K.-Y. and Weymark, J.A. (1997). Social welfare orderings for ratio-scale measurable utilities. \textit{Economic Theory}, 10(2):241--256.
 
 \bibitem{vanderploeg1999}
 van der Ploeg, R.R., B\"ohm, W., and Kirkham, M.B. (1999). On the origin of the theory of mineral nutrition of plants and the law of the minimum. \textit{Soil Science Society of America Journal}, 63(5):1055--1062.
