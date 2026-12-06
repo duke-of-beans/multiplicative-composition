@@ -134,8 +134,8 @@ Context: chat of 2026-12-10 on reading the MC scalar as a projection ("shadow") 
 - [x] Analysis written: papers/handoffs/HIRM_IMPLICATIONS_FROM_PAPER4.md — 2026-07-07
 
 ## P2 — HIRM Paper
-- [ ] Adversarial prior art deep-read: Tononi IIT 2004/2008, Dehaene GNW 2011, Friston FEP 2010
-- [ ] Connect to MC framework explicitly (HIRM = MC domain application to consciousness)
+- [ ] Adversarial prior art deep-read: Tononi IIT 2004/2008, Dehaene GNW 2011, Friston FEP 2010 — 2026-12-06: partial. IIT/GNW/FEP read via secondary sources + Friston's formal equation (additive, not multiplicative — good contrast citation); no multiplicative three-factor precursor found in any of the three. Still open: Balduzzi & Tononi 2008 (closest geometric precursor, unread, flagged twice in WHETSTONE_ADVERSARIAL.md) and primary full texts of Dehaene & Changeux 2011 / Friston 2010 (paywalled PDFs fetched but unreadable in this sandbox, no pdftoppm). See research/HIRM_PRIOR_ART_DEEP_READ.md.
+- [ ] Connect to MC framework explicitly (HIRM = MC domain application to consciousness) — 2026-12-06: one-line framing drafted in research/HIRM_PRIOR_ART_DEEP_READ.md synthesis section; not yet moved into an actual HIRM paper draft (HIRM paper is not in this repo).
 - [ ] Target: q-bio.NC
 
 ## P2 — Equations Rework
