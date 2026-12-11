@@ -29,4 +29,8 @@ In plain numbers, among top-half hospitals, 30-day heart-failure death rate in 2
 
 ## Not yet established
 - **Money.** Whether and how much these 62 hospitals were paid under FY2024 HVBP needs the published payment adjustment factors. Medicare suspended normal HVBP payments for some COVID-affected years. Confirm FY2024 before saying money moved.
-- **Replication** in other program years (FY2019 to FY2023 snapshots are in the CMS archive).
+- **Replication.** Pre-registered for FY2021 (addendum, commit 103a431): FY2021 scores (2016-19 mortality) against
+  2019-22 death rates. Only **3** top-half hospitals had zero clinical-outcomes points that year (0.3% of the top
+  half). Same direction (+0.30 SD; heart-failure deaths 13.1% against 11.5%), but not significant (p = 0.24) and
+  far too few cases to count as a replication. The FY2024 result therefore stands as a **single-year finding**,
+  as the addendum said it would. Results: `data/results/hvbp_forward_replication_fy2021.json`.

@@ -1,10 +1,10 @@
 {
- "prereg": "research/HVBP_FORWARD_PREREG.md (commit 477a54b)",
+ "prereg": "research/HVBP_FORWARD_PREREG.md (commit 477a54b; replication addendum 103a431)",
  "generated": "2026-12-10",
- "rule_year": "FY2024 HVBP (archive 2024-01-31)",
+ "rule_year": "FY2024 HVBP (h_2024-01-31.zip)",
  "tps_median": 20.25,
- "hospitals_fy2024": 2037,
- "flagged_fy2024": 62,
+ "hospitals_rule_year": 2037,
+ "flagged_rule_year": 62,
  "flagged_share_of_top_half": 0.0602,
  "outcome_windows": [
   [
@@ -81,9 +81,9 @@
    0.1805,
    0.6314
   ],
-  "reading": "positive = flagged hospitals had higher 2022-25 death rates than same-TPS peers (in SD units)"
+  "reading": "positive = flagged hospitals had higher later death rates than same-TPS peers (in SD units)"
  },
- "secondary_a_with_own_2019_22_mortality": {
+ "secondary_a_with_own_earlier_mortality": {
   "n": 2011,
   "coef_sd": 0.0748,
   "se": 0.0964,
