@@ -22,6 +22,13 @@ Source: research/UNIT_INVARIANCE_THEOREM.md
 - [ ] Carry the corrected marginal statement (alpha_i / x_i) into Paper 3
 - [ ] Carry the ordinal theorem (rankings must survive a change of units) into Paper 4
 
+## P1 — Shadow-lens notes (2026-12-10)
+Context: chat of 2026-12-10 on reading the MC scalar as a projection ("shadow") of a profile / geometry.
+- [ ] Paper 4: report the shadow gap as its own statistic. The gap between the additive and the multiplicative score of one profile measures how lopsided the profile is (it is zero only when all dimensions are equal). Today the audit uses the gap only to flag hidden zeros; report its distribution and test it as a predictor alongside the two scores.
+- [ ] Paper 2: the remaining gap ("power-law Fisher information is assumed", research/PAPER2_STEP3_ANALYSIS.md) is the unit-invariance axiom of research/UNIT_INVARIANCE_THEOREM.md applied to the metric. Checked symbolically 2026-12-10 on seven one-parameter models: sqrt(g) is unit-free exactly when its elasticity is constant (power-law response, scale, Poisson, exponential: yes; Bernoulli, saturating and log response: no). Write up as: product from independence, exponents from unit-freeness.
+- [ ] Paper 2 caveat found by the same check: the textbook unit-free models have NEGATIVE exponents (scale -1, Poisson -1/2, exponential -1). Positive exponents need a response order q > 1. Geometry gives the power law; it does not give the sign.
+- [ ] Nested form: add within a unit (substitutes), multiply across units (non-substitutes). Evidence so far: pooled cement+slag+ash binder in the concrete data (Spearman 0.907 vs 0.885). Decide whether this is Paper 1 scope or a follow-up.
+
 ## P0 — arXiv Submission
 - [ ] Get arXiv endorsement for econ.TH (code 4EWXUO, target Pitz & Ferraz)
   - Pitz: thomas.pitz@hochschule-rhein-waal.de | Ferraz: vinicius@singularity.inc | either alone suffices | hook: coalition feasibility as non-substitutable dimension
