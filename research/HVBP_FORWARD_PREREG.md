@@ -27,3 +27,10 @@ hospitals with the same Total Performance Score?
   (a) the same model adding the hospital's own 2019-22 mortality z (does the flag predict beyond what
       mortality data already showed?);
   (b) flag on Efficiency and Cost Reduction = 0 instead (exploratory; MC makes no prediction about cost).
+
+## Addendum: replication plan (written 2026-12-10 after the FY2024 result, before any FY2021 values were examined)
+Same flag, outcome construction, model and secondary analyses, one program year earlier:
+- Rule year: FY2021 HVBP TPS, CMS archive snapshot 2021-01-27 (scores built on July 2016 - June 2019 mortality).
+- Outcome: 30-day mortality from the Complications and Deaths - Hospital file in archive snapshot 2024-01-31
+  (window July 2019 - June 2022, no overlap).
+- Reported whatever the result. If it does not replicate, the FY2024 finding is reported as a single-year result.
