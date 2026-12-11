@@ -106,6 +106,76 @@ def read_hypnogram(path):
 
 
 # ---------------------------------------------------------------- measures
+def lzc_fast_exact(signal):
+    """Exactly HIRM's ConsciousnessMeasure._lempel_ziv_complexity (same binarisation, same
+    Kaspar-Schuster variant, same normalisation), restructured so each phrase costs one C-level
+    substring search instead of a Python loop over every earlier position.
+
+    In HIRM's variant, a phrase starting at k ends the scan early only if the rest of the string
+    s[k:] already occurs starting at some i < k; otherwise the next phrase starts at
+    k + lcp(s[k-1:], s[k:]) + 1. Equality with the original is checked by verify_lzc()."""
+    median = np.median(signal)
+    s = (np.asarray(signal) > median).astype(np.uint8).tobytes()
+    n = len(s)
+    if n < 2:
+        return 0.0
+    k, c = 1, 1
+    while k + 1 <= n:
+        t = s.find(s[k:])
+        if t != -1 and t < k:
+            break
+        j = 0
+        while k + j < n and s[k - 1 + j] == s[k + j]:
+            j += 1
+        c += 1
+        k += j + 1
+    c += 1
+    return c / (n / np.log2(n))
+
+
+def lzc_original(signal):
+    """Verbatim copy of HIRM's ConsciousnessMeasure._lempel_ziv_complexity, for verification."""
+    median = np.median(signal)
+    binary = ''.join(['1' if x > median else '0' for x in signal])
+    n = len(binary)
+    if n < 2:
+        return 0.0
+    i, k, l = 0, 1, 1
+    c = 1
+    while k + l <= n:
+        if binary[i + l - 1] == binary[k + l - 1]:
+            l += 1
+        else:
+            i += 1
+            if i == k:
+                c += 1
+                k += l
+                i = 0
+                l = 1
+            else:
+                l = 1
+    c += 1
+    norm = n / np.log2(n) if n > 1 else 1.0
+    return c / norm
+
+
+def verify_lzc(trials=300, seed=0):
+    rng = np.random.default_rng(seed)
+    for t in range(trials):
+        n = int(rng.choice([2, 3, 5, 17, 100, 300, 3000]))
+        kind = t % 4
+        x = rng.normal(size=n)
+        if kind == 1:
+            x = np.sin(np.arange(n) / rng.uniform(1, 30)) + 0.05 * rng.normal(size=n)
+        elif kind == 2:
+            x = np.repeat(rng.normal(size=max(1, n // 7)), 7)[:n]
+        elif kind == 3:
+            x = np.cumsum(rng.normal(size=n))
+        if lzc_fast_exact(x) != lzc_original(x):
+            return False, t
+    return True, trials
+
+
 def perm_entropy(x, order=4):
     from math import factorial
     emb = np.column_stack([x[i: len(x) - order + i + 1] for i in range(order)])
@@ -182,7 +252,8 @@ def process(job):
         np.fill_diagonal(conn, 1.0)
         conn += 0.1 * np.eye(3)
         r = dict(file=name, subject=subj, night=night, t=t, stage=lab,
-                 LZC=cm.calculate_Phi(ep, conn), R_obs=cm.calculate_R_obs(ep), SE=cm.calculate_D_eff(ep),
+                 LZC=float(np.mean([lzc_fast_exact(ep[c]) for c in range(3)])) * cm.Phi_scale,
+                 R_obs=cm.calculate_R_obs(ep), SE=cm.calculate_D_eff(ep),
                  PE=float(np.mean([perm_entropy(ep[c]) for c in range(3)])))
         for tau in (4, 8, 16):
             r[f"SMI_{tau}"], r[f"wSMI_{tau}"] = smi_pair(ep[0], ep[1], tau)
@@ -247,6 +318,10 @@ def main(edf_dir, core_dir, out_dir):
                 jobs.append((os.path.join(edf_dir, f), os.path.join(edf_dir, hyp[0])))
     if len(sys.argv) > 4:
         jobs = jobs[: int(sys.argv[4])]
+    ok, n = verify_lzc()
+    print("lzc_fast_exact matches original on", n, "trials:", ok, flush=True)
+    if not ok:
+        raise SystemExit("fast LZC does not match HIRM's original; refusing to run")
     print("nights", len(jobs), flush=True)
     with Pool(max(1, (os.cpu_count() or 2) - 2), initializer=_init, initargs=(core_dir,)) as p:
         parts = []
