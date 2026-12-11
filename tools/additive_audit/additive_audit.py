@@ -35,6 +35,24 @@ import numpy as np
 import pandas as pd
 
 
+def pair_flip_share(a, g, exact_up_to=2500, sample=2_000_000, seed=0):
+    """Share of pairs whose order differs between two scorings. Exact for small tables;
+    for large tables a fixed-seed random sample of pairs (memory stays small)."""
+    n = len(a)
+    if n < 2:
+        return 0.0
+    if n <= exact_up_to:
+        iu = np.triu_indices(n, 1)
+        da = np.sign(a[iu[0]] - a[iu[1]])
+        dg = np.sign(g[iu[0]] - g[iu[1]])
+        return float(((da * dg) < 0).mean())
+    rng = np.random.default_rng(seed)
+    i, j = rng.integers(0, n, sample), rng.integers(0, n, sample)
+    keep = i != j
+    i, j = i[keep], j[keep]
+    return float(((np.sign(a[i] - a[j]) * np.sign(g[i] - g[j])) < 0).mean())
+
+
 def audit(df, parts, weights=None, id_col=None, score=None, zero=0.0, floor=None,
           outcome=None, lower_is_better=False, top=0.5):
     d = df.copy()
@@ -58,9 +76,7 @@ def audit(df, parts, weights=None, id_col=None, score=None, zero=0.0, floor=None
 
     # 1. can it hide zeros?
     a, g = d.additive.to_numpy(), d.multiplicative.to_numpy()
-    da, dg = np.sign(a[:, None] - a[None, :]), np.sign(g[:, None] - g[None, :])
-    iu = np.triu_indices(len(d), 1)
-    flips = float(((da[iu] * dg[iu]) < 0).mean()) if len(iu[0]) else 0.0
+    flips = pair_flip_share(a, g)
     rep["can_hide_zeros"] = dict(
         correlation_average_vs_geometric=round(float(np.corrcoef(a, g)[0, 1]), 4),
         share_of_pairs_whose_order_flips=round(flips, 4),
