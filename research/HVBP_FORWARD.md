@@ -1,0 +1,32 @@
+# Medicare HVBP forward test: result
+
+**Run:** 2026-12-10. Rule fixed beforehand in `research/HVBP_FORWARD_PREREG.md` (commit 477a54b, 19:44 PT).
+**Script:** `data/tests/hvbp_forward.py`. **Results:** `data/results/hvbp_forward_results.json`
+**Verdict: pre-registered prediction supported.**
+
+## Setup
+- FY2024 Hospital Value-Based Purchasing scores, CMS archive snapshot 2024-01-31: 2,037 hospitals, median Total Performance Score (TPS) 20.25.
+- **62 hospitals in the top half by TPS (6.0% of the top half) earned zero points for clinical outcomes** (30-day mortality and complications).
+- Outcome: 30-day death rates for six conditions measured **July 2022 to June 2025**, after the July 2019 to June 2022 window behind the FY2024 scores. 2,011 hospitals matched, 61 of them flagged.
+
+## Result
+
+| | Effect on later death rates (SD units) | 95% interval | p |
+|---|---|---|---|
+| **Primary: zero clinical-outcomes points, same TPS, same state** | **+0.41** | +0.18 to +0.63 | 0.0004 |
+| Secondary (a): also holding the hospital's own 2019-22 death rates fixed | +0.07 | | 0.44 |
+| Secondary (b): zero efficiency/cost points instead (exploratory) | -0.13 | | 0.03 |
+
+In plain numbers, among top-half hospitals, 30-day heart-failure death rate in 2022-25:
+**12.5% at the 61 flagged hospitals against 10.75% at the other 950**, with nearly the same average TPS (29.6 against 28.3).
+
+## What this means
+
+1. **The averaged score hid a mortality problem that persisted.** Hospitals scored in the top half while earning nothing on death rates went on to have markedly higher death rates over the next three years than hospitals with the same score.
+2. **The information was already there.** Secondary (a) shows the flag adds nothing once the hospital's own earlier death rates are known. The zero was visible in the mortality data; the average discarded it. That is exactly what a hidden zero is.
+3. **Not every zero is a failure.** Zero points on cost went with slightly *lower* later death rates. Spending is not a necessary part of keeping patients alive, so it is not a zero-collapse dimension. The audit separates a true hidden zero (outcomes) from a non-dimension (cost), as MC's scope condition says it should.
+4. **Scale:** 62 hospitals in one program year. The result is a clear signal on a small group, not a sweeping claim about all hospitals.
+
+## Not yet established
+- **Money.** Whether and how much these 62 hospitals were paid under FY2024 HVBP needs the published payment adjustment factors. Medicare suspended normal HVBP payments for some COVID-affected years. Confirm FY2024 before saying money moved.
+- **Replication** in other program years (FY2019 to FY2023 snapshots are in the CMS archive).
