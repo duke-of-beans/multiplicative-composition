@@ -16,6 +16,7 @@ MORT = ["MORT_30_AMI", "MORT_30_CABG", "MORT_30_COPD", "MORT_30_HF", "MORT_30_PN
 
 
 def mortality_z(df):
+    df = df.rename(columns={"Measure Start Date": "Start Date", "Measure End Date": "End Date", "Provider ID": "Facility ID"})
     d = df[df["Measure ID"].isin(MORT)].copy()
     d["rate"] = pd.to_numeric(d["Score"], errors="coerce")
     d = d.dropna(subset=["rate"])
@@ -27,7 +28,15 @@ def mortality_z(df):
 
 def main(zpath, cur, out):
     z = zipfile.ZipFile(zpath)
-    t = pd.read_csv(io.TextIOWrapper(z.open("hvbp_tps.csv"), encoding="latin-1"), dtype={"Facility ID": str})
+    names = z.namelist()
+    tps_f = [n for n in names if n.rsplit("/", 1)[-1].lower().startswith("hvbp_tps")][0]
+    cd_f = [n for n in names if n.rsplit("/", 1)[-1].replace("_", " ").replace("-", " ").lower()
+            .startswith("complications and deaths") and "hospital" in n.lower()][0]
+    t = pd.read_csv(io.TextIOWrapper(z.open(tps_f), encoding="latin-1"), dtype=str)
+    # FY2019 and earlier: "Provider Number" for Facility ID, and the clinical domain was named "Clinical Care"
+    # (same content: 30-day mortality and complications), renamed "Clinical Outcomes" from FY2020.
+    t = t.rename(columns={"Provider Number": "Facility ID",
+                          "Unweighted Normalized Clinical Care Domain Score": "Unweighted Normalized Clinical Outcomes Domain Score"})
     ren = {"Unweighted Normalized Clinical Outcomes Domain Score": "clin",
            "Unweighted Person And Community Engagement Domain Score": "pce",
            "Unweighted Normalized Safety Domain Score": "safety",
@@ -43,18 +52,24 @@ def main(zpath, cur, out):
     t["flag_eff"] = ((t.TPS >= med) & (t.eff == 0)).astype(int)
     t["TPS_z"] = (t.TPS - t.TPS.mean()) / t.TPS.std()
 
-    base, base_w = mortality_z(pd.read_csv(io.TextIOWrapper(z.open("Complications_and_Deaths-Hospital.csv"), encoding="latin-1"),
-                                           dtype={"Facility ID": str}))
+    base, base_w = mortality_z(pd.read_csv(io.TextIOWrapper(z.open(cd_f), encoding="latin-1"),
+                                           dtype={"Facility ID": str}, low_memory=False))
     later, later_w = mortality_z(pd.read_csv(cur, dtype={"Facility ID": str}, encoding="latin-1", low_memory=False))
     m = t.merge(later.rename(columns={"mort_z": "y", "mort_n": "y_n"}), on="Facility ID") \
          .merge(base.rename(columns={"mort_z": "base_mort_z", "mort_n": "base_n"}), on="Facility ID", how="left")
-    fy = int(pd.to_numeric(t["Fiscal Year"], errors="coerce").dropna().iloc[0])
+    if "Fiscal Year" in t.columns:
+        fy = int(pd.to_numeric(t["Fiscal Year"], errors="coerce").dropna().iloc[0])
+    else:   # older files have no Fiscal Year column; the program year is given on the command line
+        fy = int(sys.argv[4])
     res = dict(prereg="research/HVBP_FORWARD_PREREG.md (commit 477a54b; replication addendum 103a431)", generated="2026-12-10",
                rule_year=f"FY{fy} HVBP ({zpath.rsplit('/', 1)[-1]})", tps_median=round(float(med), 3),
                hospitals_rule_year=int(len(t)), flagged_rule_year=int(t.flag.sum()),
                flagged_share_of_top_half=round(float(t.flag.sum() / (t.TPS >= med).sum()), 4),
                outcome_windows=[list(w) for w in later_w], baseline_windows=[list(w) for w in base_w],
                matched_hospitals=int(len(m)), matched_flagged=int(m.flag.sum()))
+    if len(sys.argv) > 5:   # optional: save the analysis frame for the pooled estimate
+        m.assign(program_year=fy)[["Facility ID", "State", "program_year", "flag", "TPS_z", "y", "base_mort_z"]] \
+            .to_csv(sys.argv[5], index=False)
     g = pd.factorize(m.State)[0]
     p = smf.ols("y ~ flag + TPS_z + C(State)", data=m).fit(cov_type="cluster", cov_kwds={"groups": g})
     res["primary"] = dict(n=int(p.nobs), coef_sd=round(float(p.params["flag"]), 4), se=round(float(p.bse["flag"]), 4),
@@ -91,4 +106,4 @@ def main(zpath, cur, out):
 
 
 if __name__ == "__main__":
-    main(*sys.argv[1:4])
+    main(*sys.argv[1:4])   # optional 4th: program year (files without a Fiscal Year column); 5th: frame CSV

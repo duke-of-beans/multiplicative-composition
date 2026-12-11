@@ -33,8 +33,19 @@ In plain numbers, among top-half hospitals, 30-day heart-failure death rate in 2
   **57 of the 62 flagged hospitals (92%) received a net bonus** (factor above 1), averaging **+0.81%** of base
   operating DRG payments (largest +3.0%). Other top-half hospitals: 92% net bonus, average +0.69%. Bottom half: none.
   Dollar amounts need each hospital's Medicare base payments, which are not in these files.
-- **Replication.** Pre-registered for FY2021 (addendum, commit 103a431): FY2021 scores (2016-19 mortality) against
-  2019-22 death rates. Only **3** top-half hospitals had zero clinical-outcomes points that year (0.3% of the top
-  half). Same direction (+0.30 SD; heart-failure deaths 13.1% against 11.5%), but not significant (p = 0.24) and
-  far too few cases to count as a replication. The FY2024 result therefore stands as a **single-year finding**,
-  as the addendum said it would. Results: `data/results/hvbp_forward_replication_fy2021.json`.
+- **Replication (pre-registered addenda 103a431 and f138d4b).** Earlier program years had very few flagged hospitals,
+  because zero clinical-outcomes scores were rare before FY2024:
+
+  | Program year | Flagged | Effect (SD) | Heart-failure 30-day deaths, flagged vs other top-half |
+  |---|---|---|---|
+  | FY2019 (2014-17 deaths, outcome 2019-22) | 3 | +0.96 | 13.3% vs 11.75% |
+  | FY2020 (2015-18, outcome 2019-22) | 3 | +1.53 | 12.95% vs 11.75% |
+  | FY2021 (2016-19, outcome 2019-22) | 3 | +0.30 | 13.07% vs 11.53% |
+  | FY2024 (2019-22, outcome 2022-25) | 62 | +0.41 | 12.46% vs 10.75% |
+  | **Pooled** (69 hospitals, hospital-clustered) | 70 | **+0.47** (95% CI +0.28 to +0.66, p = 1e-6) | |
+
+  Same direction in all four years. With 3 hospitals a year, single-year p-values for FY2019-21 are not meaningful;
+  the pooled estimate is, and most of its weight is FY2024. Holding each hospital's own earlier death rates fixed,
+  the pooled effect falls to +0.13 (p = 0.11): the information was already in the mortality data.
+  Files: `data/results/hvbp_forward_replication_fy2019.json`, `..._fy2020.json`, `..._fy2021.json`,
+  `data/results/hvbp_forward_pooled.json`; FY2019 used the domain then named "Clinical Care" (same content).
