@@ -1,12 +1,14 @@
 """
 nh_money_audit.py -- runs research/NH_MONEY_PREREG.md (commit 55cf488, 2026-12-10 19:51 PT).
 
-Usage: python -I nh_money_audit.py <snf dir> <cms dir> <out.json>
+Usage: python -I nh_money_audit.py <snf dir> <cms dir> <out.json> [frame.csv]
+  Other years: set NH_COST_REPORT, NH_STAFF_ZIP, NH_STAFF_FILE (and NH_OWNERS, NH_ENROLL for files elsewhere).
   snf dir: cr23.csv (SNF cost report FY2023), nh_2024-07-31.zip, owners.csv, enroll.csv
   cms dir: 4pq5-n9py.csv (Provider Information 2026-11), g6vv-u9sr.csv (Penalties 2026-11)
 """
 import io
 import json
+import os
 import sys
 import zipfile
 
@@ -28,7 +30,7 @@ def boot_diff(a, b, n=2000):
 
 
 def main(snf, cms, out):
-    cr = pd.read_csv(f"{snf}/cr23.csv", dtype={"Provider CCN": str}, low_memory=False)
+    cr = pd.read_csv(f"{snf}/" + os.environ.get("NH_COST_REPORT", "cr23.csv"), dtype={"Provider CCN": str}, low_memory=False)
     cr["ccn"] = cr["Provider CCN"].str.zfill(6)
     for c in ["Net Patient Revenue", "Total Days Total", "Total Days Title XVIII", "Net Income from service to patients",
               "Total Costs", "Less Total Operating Expense", "Total Salaries (adjusted)", "Contract Labor",
@@ -45,8 +47,8 @@ def main(snf, cms, out):
     cr["labor_share"] = (sal.fillna(0) + cr["Contract Labor"].fillna(0)) / cr["Less Total Operating Expense"]
     cr["medicare_share"] = cr["Total Days Title XVIII"] / cr["Total Days Total"]
 
-    z = zipfile.ZipFile(f"{snf}/nh_2024-07-31.zip")
-    pi = pd.read_csv(io.TextIOWrapper(z.open("NH_ProviderInfo_Jul2024.csv"), encoding="latin-1"),
+    z = zipfile.ZipFile(f"{snf}/" + os.environ.get("NH_STAFF_ZIP", "nh_2024-07-31.zip"))
+    pi = pd.read_csv(io.TextIOWrapper(z.open(os.environ.get("NH_STAFF_FILE", "NH_ProviderInfo_Jul2024.csv")), encoding="latin-1"),
                      dtype={"CMS Certification Number (CCN)": str}, low_memory=False)
     pi = pi.rename(columns={"CMS Certification Number (CCN)": "ccn"})
     pi["staff_adj"] = num(pi["Adjusted Total Nurse Staffing Hours per Resident per Day"])
@@ -77,9 +79,9 @@ def main(snf, cms, out):
     fl = d[d.flag == 1]
 
     # owners
-    en = pd.read_csv(f"{snf}/enroll.csv", dtype=str, encoding="latin-1", low_memory=False)
+    en = pd.read_csv(os.environ.get("NH_ENROLL", f"{snf}/enroll.csv"), dtype=str, encoding="latin-1", low_memory=False)
     en["ccn"] = en["CCN"].str.zfill(6)
-    ow = pd.read_csv(f"{snf}/owners.csv", dtype=str, encoding="latin-1", low_memory=False)
+    ow = pd.read_csv(os.environ.get("NH_OWNERS", f"{snf}/owners.csv"), dtype=str, encoding="latin-1", low_memory=False)
     flags = ["PRIVATE EQUITY COMPANY - OWNER", "REIT - OWNER", "HOLDING COMPANY - OWNER",
              "MANAGEMENT SERVICES COMPANY - OWNER", "CREATED FOR ACQUISITION - OWNER"]
     for f in flags:
