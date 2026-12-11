@@ -36,3 +36,17 @@ fixed effects and Medicare share of days as a control. Reported whatever the res
 - The public cost-report file does not separate payments to related parties (that needs raw worksheet A-8-1).
 - Revenue per day partly reflects resident acuity and payer mix; adjusted staffing and the Medicare-share control address part of this.
 - Outcomes are partly concurrent with FY2023 (inspection cycles overlap); this is not a clean forward test.
+
+## Addendum: related-party money (written 2026-12-10 20:22 PT, before any worksheet values were examined)
+The first run found flagged homes do not shift spending from labor on paper (prediction 2 failed). Payments to
+companies related to the owners appear as ordinary costs, so they need the raw cost report.
+- Data: raw HCRIS SNF 2540-10, FY2023 (snf10fy2023.zip), Worksheet A-8-1 Part A (code A810001):
+  column 5 = amount the home booked as cost from related organizations; column 4 = the related organization's
+  allowable (actual) cost. Linked to CCN through the RPT file.
+- Same flagged and comparison groups as the main audit.
+- Predictions: flagged homes have
+  (a) a higher share of total operating expense booked to related organizations (sum col 5 / operating expense);
+  (b) a higher related-party markup per resident-day (sum of col 5 minus col 4, where positive);
+  (c) a higher share reporting any related-party cost.
+- Tests: difference in means with bootstrap 95% intervals; regression with state fixed effects and Medicare share.
+- Reported whatever the result. A markup is a cost-report fact, not proof of misconduct.
