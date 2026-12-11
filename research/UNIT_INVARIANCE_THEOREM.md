@@ -4,6 +4,7 @@
 **Order:** wo-20261112-3f1beed8 (theorem), wo-20261112-5e0c58d1 (rho tests)
 **Status:** Theorem 1 proven here. Theorem 2 and Proposition 3 are classical results stated with proof sketches; each needs a full written proof or a checked citation before it goes into a paper. Empirical section covers 4 of the 8 primary datasets.
 **Machine checks:** `python3 data/tests/unit_invariance_checks.py` (17 checks, all pass on 2026-11-12)
+**Formal proof:** Theorem 1 is machine-checked in Lean 4 with Mathlib (`lean/MC/Basic.lean`, `MC.multiplicative_composition`; no `sorry`, standard axioms only; compiled 2026-12-10). Theorem 2 and Proposition 3 are not formalized.
 **Affects:** Paper 1 v2 sections 1, 2, 3.4 (genealogy), 4 (method, 4.4 CES) and 5 (O-Ring inversion). Paper 1 is on HOLD for submission until section 2 is revised.
 
 Every claim below carries one of: **[PROVEN]** proof is in this note, **[CHECKED]** verified by the script, **[CLASSICAL]** known result, citation to be read before use, **[MEASURED]** from `data/results/rho_profile_results.json`.
