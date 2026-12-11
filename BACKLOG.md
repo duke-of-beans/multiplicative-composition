@@ -1,5 +1,5 @@
 # Multiplicative-Composition — BACKLOG
-**Last Updated:** 2026-11-12
+**Last Updated:** 2026-12-10
 **Canonical. Single source of truth.**
 
 ---
@@ -73,6 +73,8 @@ Source: research/UNIT_INVARIANCE_THEOREM.md
 - [ ] If tool transfer works in any domain, that's strong evidence for MC universality — write up as validation
 
 ## P1 — Paper 3: Zero-Collapse and Resource Allocation
+- [x] Historical regimes backtest (V-Dem, 4,817 windows, 201 countries, 1790-2010): NULL. Additive and multiplicative changes correlate 0.97; neither wins on later GDP, life expectancy or civil war. Do NOT cite economic history as support for weakest-first allocation. research/REGIME_BACKTEST.md — 2026-12-10
+- [ ] Discriminating follow-ups: a domain where components move independently; outcomes closer to the composed property (coups, breakdown) from non-V-Dem sources; a mechanism-based simulator not built on a composition rule
 - [x] Recon/research: Housing First data, austerity natural experiments, World Bank panel — 2026-07-07
 - [x] Draft paper: formal econometric analysis of O-Ring inversion — paper3_v1.tex, 13 pages — 2026-07-07
 - [x] PAPER3_HANDOFF.md created — 2026-07-07
