@@ -34,3 +34,11 @@ Same flag, outcome construction, model and secondary analyses, one program year 
 - Outcome: 30-day mortality from the Complications and Deaths - Hospital file in archive snapshot 2024-01-31
   (window July 2019 - June 2022, no overlap).
 - Reported whatever the result. If it does not replicate, the FY2024 finding is reported as a single-year result.
+
+## Addendum 2: two more replication years (written 2026-12-10 20:13 PT, before any FY2019/FY2020 values were examined)
+Same flag, outcome construction, model and secondary analyses:
+- FY2020 HVBP TPS (CMS archive snapshot 2020-01-04, scores built on July 2015 - June 2018 mortality).
+- FY2019 HVBP TPS (CMS archive snapshot 2019-04-04).
+- Outcome for both: 30-day mortality, July 2019 - June 2022 (archive snapshot 2024-01-31). No overlap with either rule window.
+- Pooled estimate across FY2019, FY2020, FY2021, FY2024 with hospital-clustered errors, reported alongside each year.
+- Reported whatever the result.
