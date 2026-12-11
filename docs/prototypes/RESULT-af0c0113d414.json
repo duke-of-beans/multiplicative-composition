@@ -1,0 +1,22 @@
+{
+  "ran": false,
+  "result": null,
+  "data": "Nothing real was run. The 94K-epoch HIRM/Empirical/Results/Sleep_EDF_Batch CSVs are not in this repo; only synthetic --demo epochs were run, for the tests.",
+  "not_run_because": "Per-epoch Sleep-EDF CSVs (stage, Phi, D_eff, R_obs) live in the separate HIRM repo and are not reachable from this worktree. This repo has only aggregate JSON/markdown results, which have no per-stage breakdown.",
+  "next": [
+    {
+      "task": "Run: python data/prototypes/stage_stratified_audit.py --input <HIRM>/Empirical/Results/Sleep_EDF_Batch --json-out data/prototypes/results/stage_stratified.json",
+      "why": "This produces the within-stage Phi-D, Phi-R and R-D correlations and R's variance per stage, which settles whether the 0.822 is a stage effect.",
+      "obvious": true,
+      "repo": "silentampersand/ganglion",
+      "needs_david": null
+    },
+    {
+      "task": "If within-stage Phi-D stays high, add a within-stage exponent fit against a continuous target such as epoch-to-epoch Phi change or a subject-level covariate.",
+      "why": "Stage is constant inside a stratum, so the stage-level exponent fit cannot run there.",
+      "obvious": false,
+      "repo": "silentampersand/ganglion",
+      "needs_david": null
+    }
+  ]
+}
