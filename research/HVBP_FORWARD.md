@@ -28,7 +28,11 @@ In plain numbers, among top-half hospitals, 30-day heart-failure death rate in 2
 4. **Scale:** 62 hospitals in one program year. The result is a clear signal on a small group, not a sweeping claim about all hospitals.
 
 ## Not yet established
-- **Money.** Whether and how much these 62 hospitals were paid under FY2024 HVBP needs the published payment adjustment factors. Medicare suspended normal HVBP payments for some COVID-affected years. Confirm FY2024 before saying money moved.
+- **Money: established 2026-12-10 (descriptive, not pre-registered).** Medicare's FY2024 actual adjustment factors
+  (IPPS final rule Table 16B; `data/tests/hvbp_payments.py`, `data/results/hvbp_payments_fy2024.json`):
+  **57 of the 62 flagged hospitals (92%) received a net bonus** (factor above 1), averaging **+0.81%** of base
+  operating DRG payments (largest +3.0%). Other top-half hospitals: 92% net bonus, average +0.69%. Bottom half: none.
+  Dollar amounts need each hospital's Medicare base payments, which are not in these files.
 - **Replication.** Pre-registered for FY2021 (addendum, commit 103a431): FY2021 scores (2016-19 mortality) against
   2019-22 death rates. Only **3** top-half hospitals had zero clinical-outcomes points that year (0.3% of the top
   half). Same direction (+0.30 SD; heart-failure deaths 13.1% against 11.5%), but not significant (p = 0.24) and
