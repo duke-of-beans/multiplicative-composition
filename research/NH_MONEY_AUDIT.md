@@ -67,3 +67,26 @@ to companies their owners also control, and more of them do it at all. That is w
 went: the money does not disappear from costs, it moves to related parties. A related-party payment is legal and
 reportable; this shows where money and care diverge, not misconduct. The A-8-1 Part B worksheet names the related
 companies for every home, which is the hand-off to Tranche.
+
+## Addendum 2 result: FY2022 replication (pre-registered, commit 9740ffa)
+Same rules on FY2022 cost reports and July 2023 payroll staffing (`data/results/nh_money_audit_fy2022.json`,
+`data/results/nh_related_party_fy2022.json`). The flagged sets overlap partly across years (see below), so this is a
+stability check as much as an independent replication.
+
+| | FY2023 | FY2022 |
+|---|---|---|
+| Flagged homes (top revenue, bottom staffing) | 810 | 594 |
+| Nurse hours, flagged vs comparison | 2.95 vs 4.12 | 2.95 vs 4.06 |
+| Operating margin (median) | +3.5% vs -3.0% | +4.5% vs -5.7% |
+| Labor share of spending | no difference | no difference |
+| Later inspection rating | -0.52 stars | -0.43 stars (CI -0.54 to -0.32) |
+| Later fines (log) | +0.70 | +0.90 (CI 0.45 to 1.36) |
+| Share of spending to related companies (median) | 20.2% vs 13.5% | 20.3% vs 12.6% |
+| Any related-party cost | +12 points | +12 points |
+| Markup per resident-day (as registered) | +$6.94 | +$7.87 (CI 3.9 to 12.0) |
+| Markup, excluding blank related-cost lines | +$1.99 (n.s.) | **+$4.88 (CI 1.8 to 7.9)** |
+| Booked to related companies by flagged homes | $2.98B | $2.00B |
+
+Every pre-registered result reproduces. The conservative markup, not significant in FY2023, is significant in FY2022.
+
+Overlap: 282 homes flagged in both years; 312 only in FY2022; 528 only in FY2023.
