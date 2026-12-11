@@ -1,5 +1,5 @@
 # Multiplicative-Composition — BACKLOG
-**Last Updated:** 2026-11-12
+**Last Updated:** 2026-12-10
 **Canonical. Single source of truth.**
 
 ---
@@ -8,6 +8,9 @@
 Source: research/UNIT_INVARIANCE_THEOREM.md
 - [x] Theorem 1 (unit invariance + continuity => power law; necessity => zero-collapse) written and proven — 2026-11-12
 - [x] Machine checks: data/tests/unit_invariance_checks.py, 17 pass — 2026-11-12
+- [x] Theorem 1 machine-checked in Lean 4 + Mathlib: lean/MC/Basic.lean (MC.multiplicative_composition), no sorry, standard axioms only — 2026-12-10
+- [ ] Paper 1: cite the Lean proof; state positivity of f as a hypothesis; note that continuity is needed only on the open orthant and monotonicity only as one test per dimension
+- [ ] Formalize Theorem 2 (ordinal form) and Proposition 3 (CES classification) in Lean
 - [x] rho with bootstrap intervals on concrete, abalone, California housing, Penn World Table — data/results/rho_profile_results.json — 2026-11-12
 - [ ] Read and verify theorem statements: Luce 1959, Aczel-Roberts-Rosenbaum 1986, Ebert-Welsch 2004, Tsui-Weymark 1997, Bergson 1936
 - [ ] Full proof or checked citation for Theorem 2 (ordinal form) and Proposition 3 (CES classification)
