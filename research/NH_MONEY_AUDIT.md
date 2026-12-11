@@ -41,3 +41,29 @@ both groups (0.25% against 0.47%); owners self-designate it, so it is a weak sig
    fees) would appear as ordinary costs here. Seeing them needs raw cost-report worksheet A-8-1.
 4. **Structure, not intent.** The flag marks where money and care diverge. Whether any of it is extraction or
    misconduct is a documents question for Tranche, starting with the holding-company concentration.
+
+## Addendum result: related-party money (pre-registered, commit d4bc14b)
+Raw FY2023 cost reports, Worksheet A-8-1 Part A: what each home booked as cost from companies related to its
+owners (column 5), and those companies' own allowable cost (column 4). Script `data/tests/nh_related_party.py`,
+results `data/results/nh_related_party_results.json`. 10,645 of 13,533 homes report some related-party cost.
+
+| Prediction | Flagged (810) | Comparison (2,579) | Verdict |
+|---|---|---|---|
+| (a) Share of operating expense booked to related companies | median **20.2%** (mean 23.2%) | median 13.5% (mean 17.6%) | **supported** (+5.6 points, 95% CI 4.1 to 7.1) |
+| (b) Markup above the related company's own cost, per resident-day | median **$18.88** (mean $32.12) | median $5.02 (mean $25.18) | supported as pre-registered (+$6.94, CI 3.5 to 10.4; regression p = 0.04) |
+| (c) Any related-party cost | **86%** | 74% | **supported** |
+
+In FY2023 the 810 flagged homes booked **$2.98 billion** as costs paid to companies related to their owners.
+
+**Sensitivity check on (b), added after the pre-registered run:** in 14% of flagged homes' related-party lines the
+related company's own cost is blank, and the measure then counts the whole payment as markup. These lines account
+for about half of the measured markup. Ignoring them, the flagged homes' markup is **$533 million** (not $1.04 billion);
+the median gap remains ($5.34 against $0.93 per resident-day) but the mean gap is small and not significant
+(+$1.99, CI -0.55 to 4.45). So (a) and (c) are robust; (b) is supported in medians and sensitive to how blank
+entries are read.
+
+**Reading.** Homes paid like the top of their state and staffed like the bottom send a larger share of their spending
+to companies their owners also control, and more of them do it at all. That is where prediction 2 of the main audit
+went: the money does not disappear from costs, it moves to related parties. A related-party payment is legal and
+reportable; this shows where money and care diverge, not misconduct. The A-8-1 Part B worksheet names the related
+companies for every home, which is the hand-off to Tranche.
