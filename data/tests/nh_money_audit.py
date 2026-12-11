@@ -90,6 +90,9 @@ def main(snf, cms, out):
         d[f] = d[f].fillna(False).astype(bool)
     comp = d[(d.rev_q == 3) & (d.stf_q > 0)]
     fl = d[d.flag == 1]
+    if len(sys.argv) > 4:   # optional: save the analysis frame (used by nh_related_party.py)
+        d[["ccn", "rpt_rec_num", "state", "flag", "rev_q", "stf_q", "medicare_share", "Total Days Total",
+           "Less Total Operating Expense"]].to_csv(sys.argv[4], index=False)
 
     res = dict(prereg="research/NH_MONEY_PREREG.md (commit 55cf488)", generated="2026-12-10",
                homes_analysed=int(len(d)), states=int(d.state.nunique()),
@@ -122,4 +125,4 @@ def main(snf, cms, out):
 
 
 if __name__ == "__main__":
-    main(*sys.argv[1:4])
+    main(*sys.argv[1:4])   # optional 4th argument: path to save the analysis frame
