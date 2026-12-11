@@ -50,3 +50,10 @@ companies related to the owners appear as ordinary costs, so they need the raw c
   (c) a higher share reporting any related-party cost.
 - Tests: difference in means with bootstrap 95% intervals; regression with state fixed effects and Medicare share.
 - Reported whatever the result. A markup is a cost-report fact, not proof of misconduct.
+
+## Addendum 2: FY2022 replication (written 2026-12-10, before any FY2022 values were examined)
+Same definitions, flag, comparison group, predictions 1-3 and related-party predictions (a)-(c), one year earlier:
+- Money: SNF Cost Report FY2022 (CostReportsnf_Final_22.csv); raw HCRIS snf10fy2022.zip for Worksheet A-8-1.
+- Care: payroll-based staffing from the Care Compare snapshot nearest mid-2023 (one year after FY2022, as July 2024 is for FY2023).
+- Outcomes: Care Compare 2026-11 release (inspection rating, fines), as before.
+- Reported whatever the result, side by side with FY2023.
