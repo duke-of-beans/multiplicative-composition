@@ -1,0 +1,158 @@
+{
+ "source": "CMS HVBP Total Performance Score, FY2026 (dataset ypbt-wvdk)",
+ "generated": "2026-12-10",
+ "hospitals": 2299,
+ "tps_median": 28.75,
+ "tps_equals_mean_of_domains_check": 0.0,
+ "top_half_hospitals": 1154,
+ "top_half_with_a_zero_domain": 382,
+ "top_half_with_a_zero_domain_share": 0.331,
+ "zero_domain_counts_top_half": {
+  "efficiency and cost": 265,
+  "clinical outcomes": 109,
+  "safety": 7,
+  "patient experience": 1
+ },
+ "all_hospitals_with_a_zero_domain": 1203,
+ "top_quartile_with_a_zero_domain": 132,
+ "examples_highest_tps_with_zero_domain": [
+  {
+   "Facility Name": "THREE RIVERS MEDICAL CENTER",
+   "State": "KY",
+   "TPS": 65.0,
+   "clinical outcomes": 0.0,
+   "patient experience": 90.0,
+   "safety": 100.0,
+   "efficiency and cost": 70.0
+  },
+  {
+   "Facility Name": "LAKES REGIONAL HEALTHCARE",
+   "State": "IA",
+   "TPS": 59.2,
+   "clinical outcomes": 0.0,
+   "patient experience": 77.0,
+   "safety": 80.0,
+   "efficiency and cost": 80.0
+  },
+  {
+   "Facility Name": "MCLEOD MEDICAL CENTER - DILLON",
+   "State": "SC",
+   "TPS": 58.0,
+   "clinical outcomes": 0.0,
+   "patient experience": 67.0,
+   "safety": 75.0,
+   "efficiency and cost": 90.0
+  },
+  {
+   "Facility Name": "MAT-SU REGIONAL MEDICAL CENTER",
+   "State": "AK",
+   "TPS": 54.7,
+   "clinical outcomes": 0.0,
+   "patient experience": 57.0,
+   "safety": 61.7,
+   "efficiency and cost": 100.0
+  },
+  {
+   "Facility Name": "RIVERSIDE SHORE MEMORIAL HOSPITAL",
+   "State": "VA",
+   "TPS": 53.5,
+   "clinical outcomes": 0.0,
+   "patient experience": 69.0,
+   "safety": 85.0,
+   "efficiency and cost": 60.0
+  },
+  {
+   "Facility Name": "TEXAS HEALTH HARRIS METHODIST HOSPITAL STEPHENVILL",
+   "State": "TX",
+   "TPS": 53.0,
+   "clinical outcomes": 0.0,
+   "patient experience": 72.0,
+   "safety": 90.0,
+   "efficiency and cost": 50.0
+  },
+  {
+   "Facility Name": "MARSHFIELD MEDICAL CENTER - MINOCQUA",
+   "State": "WI",
+   "TPS": 52.8,
+   "clinical outcomes": 0.0,
+   "patient experience": 91.0,
+   "safety": 70.0,
+   "efficiency and cost": 50.0
+  },
+  {
+   "Facility Name": "TEXAS HEALTH HOSPITAL MANSFIELD",
+   "State": "TX",
+   "TPS": 52.0,
+   "clinical outcomes": 25.0,
+   "patient experience": 83.0,
+   "safety": 100.0,
+   "efficiency and cost": 0.0
+  },
+  {
+   "Facility Name": "HOUSTON METHODIST CLEAR LAKE HOSPITAL",
+   "State": "TX",
+   "TPS": 51.9,
+   "clinical outcomes": 65.0,
+   "patient experience": 71.0,
+   "safety": 71.7,
+   "efficiency and cost": 0.0
+  },
+  {
+   "Facility Name": "MOUNTAIN VIEW HOSPITAL",
+   "State": "UT",
+   "TPS": 51.5,
+   "clinical outcomes": 40.0,
+   "patient experience": 66.0,
+   "safety": 100.0,
+   "efficiency and cost": 0.0
+  }
+ ],
+ "rank_reversal_share": 0.1713,
+ "corr_tps_geo": 0.837,
+ "top_half_by_tps_not_top_half_by_geo": 251,
+ "readmission_check": [
+  {
+   "added": "min4_z",
+   "n": 2298,
+   "TPS": {
+    "coef": -0.0045,
+    "p": 0.0018395709043957653
+   },
+   "added_term": {
+    "coef": -0.0008,
+    "se": 0.0014,
+    "p": 0.5573849922086136
+   },
+   "r2_tps_only": 0.1413,
+   "r2_with_added": 0.1415
+  },
+  {
+   "added": "geo4_z",
+   "n": 2298,
+   "TPS": {
+    "coef": -0.0029,
+    "p": 0.14385953401855386
+   },
+   "added_term": {
+    "coef": -0.0024,
+    "se": 0.0021,
+    "p": 0.2354330883190806
+   },
+   "r2_tps_only": 0.1413,
+   "r2_with_added": 0.1421
+  }
+ ],
+ "readmission_note": "Outcome: log of mean excess readmission ratio across HRRP conditions (lower is better). Per-SD coefficients; state fixed effects; clustered by state. MC predicts that, at the same TPS, a higher weakest domain means fewer excess readmissions (negative coefficient).",
+ "readmission_plain": {
+  "top_half_zero_domain": {
+   "n": 382,
+   "mean_err": 1.0035,
+   "mean_tps": 35.95
+  },
+  "top_half_no_domain_below_10": {
+   "n": 663,
+   "mean_err": 0.9935,
+   "mean_tps": 40.16
+  }
+ }
+}
