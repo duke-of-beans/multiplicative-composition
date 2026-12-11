@@ -1,0 +1,292 @@
+{
+ "epochs": 37677,
+ "subjects": 9,
+ "recordings": 17,
+ "stage_counts": {
+  "Sleep stage 2": 15050,
+  "Sleep stage W": 8604,
+  "Sleep stage R": 5872,
+  "Sleep stage 1": 3100,
+  "Sleep stage 3": 2852,
+  "Sleep stage 4": 2178,
+  "Movement time": 18,
+  "Sleep stage ?": 3
+ },
+ "R_obs_at_ceiling_fraction": 0.7394,
+ "R_obs_replica_at_ceiling_fraction": 0.7394,
+ "replica_vs_stored_R_obs_spearman": 1.0,
+ "spearman_matrix": {
+  "Phi": {
+   "Phi": 1.0,
+   "D_eff": 0.805,
+   "R_obs": 0.235,
+   "R_lzc": 0.26,
+   "R_ais": -0.917,
+   "R_pe": 0.787,
+   "R_self": -0.753
+  },
+  "D_eff": {
+   "Phi": 0.805,
+   "D_eff": 1.0,
+   "R_obs": 0.486,
+   "R_lzc": 0.585,
+   "R_ais": -0.864,
+   "R_pe": 0.481,
+   "R_self": -0.511
+  },
+  "R_obs": {
+   "Phi": 0.235,
+   "D_eff": 0.486,
+   "R_obs": 1.0,
+   "R_lzc": 0.772,
+   "R_ais": -0.312,
+   "R_pe": 0.041,
+   "R_self": -0.056
+  },
+  "R_lzc": {
+   "Phi": 0.26,
+   "D_eff": 0.585,
+   "R_obs": 0.772,
+   "R_lzc": 1.0,
+   "R_ais": -0.348,
+   "R_pe": -0.03,
+   "R_self": -0.016
+  },
+  "R_ais": {
+   "Phi": -0.917,
+   "D_eff": -0.864,
+   "R_obs": -0.312,
+   "R_lzc": -0.348,
+   "R_ais": 1.0,
+   "R_pe": -0.749,
+   "R_self": 0.724
+  },
+  "R_pe": {
+   "Phi": 0.787,
+   "D_eff": 0.481,
+   "R_obs": 0.041,
+   "R_lzc": -0.03,
+   "R_ais": -0.749,
+   "R_pe": 1.0,
+   "R_self": -0.795
+  },
+  "R_self": {
+   "Phi": -0.753,
+   "D_eff": -0.511,
+   "R_obs": -0.056,
+   "R_lzc": -0.016,
+   "R_ais": 0.724,
+   "R_pe": -0.795,
+   "R_self": 1.0
+  }
+ },
+ "mean_by_stage": {
+  "Phi": {
+   "W": 21.2506,
+   "R": 15.8131,
+   "1": 18.0253,
+   "2": 14.3805,
+   "3": 9.2041,
+   "4": 7.6397
+  },
+  "D_eff": {
+   "W": 0.6342,
+   "R": 0.6187,
+   "1": 0.6458,
+   "2": 0.6189,
+   "3": 0.5054,
+   "4": 0.4602
+  },
+  "R_obs": {
+   "W": 0.9812,
+   "R": 0.9962,
+   "1": 0.993,
+   "2": 0.9988,
+   "3": 0.9827,
+   "4": 0.9458
+  },
+  "R_lzc": {
+   "W": 1.0025,
+   "R": 1.0444,
+   "1": 1.0362,
+   "2": 1.0619,
+   "3": 1.0001,
+   "4": 0.9492
+  },
+  "R_ais": {
+   "W": 1.474,
+   "R": 1.7023,
+   "1": 1.432,
+   "2": 1.8852,
+   "3": 2.6143,
+   "4": 2.8598
+  },
+  "R_pe": {
+   "W": 0.9368,
+   "R": 0.8971,
+   "1": 0.9112,
+   "2": 0.8513,
+   "3": 0.7963,
+   "4": 0.7838
+  },
+  "R_self": {
+   "W": 0.9494,
+   "R": 0.9808,
+   "1": 0.9563,
+   "2": 0.9837,
+   "3": 0.9903,
+   "4": 0.9925
+  }
+ },
+ "test_epochs": 34556,
+ "test_aware_fraction": 0.4189,
+ "baseline": {
+  "features": [
+   "Phi",
+   "D_eff"
+  ],
+  "form": "multiplicative (logs)",
+  "auc": 0.8926,
+  "mean_std_coef": {
+   "Phi": 4.556,
+   "D_eff": -2.65
+  },
+  "sign_stable": {
+   "Phi": true,
+   "D_eff": true
+  }
+ },
+ "models": [
+  {
+   "features": [
+    "Phi",
+    "D_eff",
+    "R_obs"
+   ],
+   "form": "multiplicative (logs)",
+   "auc": 0.8953,
+   "mean_std_coef": {
+    "Phi": 4.511,
+    "D_eff": -2.379,
+    "R_obs": -0.62
+   },
+   "sign_stable": {
+    "Phi": true,
+    "D_eff": true,
+    "R_obs": true
+   },
+   "delta_auc_vs_baseline": 0.0027,
+   "additive_auc": 0.8869,
+   "R_alone_auc": 0.433
+  },
+  {
+   "features": [
+    "Phi",
+    "D_eff",
+    "R_lzc"
+   ],
+   "form": "multiplicative (logs)",
+   "auc": 0.91,
+   "mean_std_coef": {
+    "Phi": 4.158,
+    "D_eff": -1.638,
+    "R_lzc": -1.168
+   },
+   "sign_stable": {
+    "Phi": true,
+    "D_eff": true,
+    "R_lzc": true
+   },
+   "delta_auc_vs_baseline": 0.0174,
+   "additive_auc": 0.8996,
+   "R_alone_auc": 0.5986
+  },
+  {
+   "features": [
+    "Phi",
+    "D_eff",
+    "R_ais"
+   ],
+   "form": "multiplicative (logs)",
+   "auc": 0.893,
+   "mean_std_coef": {
+    "Phi": 4.197,
+    "D_eff": -2.891,
+    "R_ais": -0.6
+   },
+   "sign_stable": {
+    "Phi": true,
+    "D_eff": true,
+    "R_ais": true
+   },
+   "delta_auc_vs_baseline": 0.0004,
+   "additive_auc": 0.8922,
+   "R_alone_auc": 0.7467
+  },
+  {
+   "features": [
+    "Phi",
+    "D_eff",
+    "R_pe"
+   ],
+   "form": "multiplicative (logs)",
+   "auc": 0.9332,
+   "mean_std_coef": {
+    "Phi": 2.107,
+    "D_eff": -1.674,
+    "R_pe": 2.781
+   },
+   "sign_stable": {
+    "Phi": true,
+    "D_eff": true,
+    "R_pe": true
+   },
+   "delta_auc_vs_baseline": 0.0406,
+   "additive_auc": 0.9339,
+   "R_alone_auc": 0.9255
+  },
+  {
+   "features": [
+    "Phi",
+    "D_eff",
+    "R_self"
+   ],
+   "form": "multiplicative (logs)",
+   "auc": 0.8923,
+   "mean_std_coef": {
+    "Phi": 4.461,
+    "D_eff": -2.613,
+    "R_self": -0.111
+   },
+   "sign_stable": {
+    "Phi": true,
+    "D_eff": true,
+    "R_self": false
+   },
+   "delta_auc_vs_baseline": -0.0003,
+   "additive_auc": 0.8871,
+   "R_alone_auc": 0.834
+  }
+ ],
+ "best_R": "R_pe",
+ "generated": "2026-12-10",
+ "recordings_processed": [
+  "S000_R1.csv",
+  "S000_R2.csv",
+  "S001_R1.csv",
+  "S001_R2.csv",
+  "S002_R1.csv",
+  "S002_R2.csv",
+  "S003_R1.csv",
+  "S003_R2.csv",
+  "S004_R1.csv",
+  "S004_R2.csv",
+  "S005_R1.csv",
+  "S005_R2.csv",
+  "S006_R1.csv",
+  "S006_R2.csv",
+  "S007_R1.csv",
+  "S007_R2.csv",
+  "S008_R1.csv"
+ ]
+}
