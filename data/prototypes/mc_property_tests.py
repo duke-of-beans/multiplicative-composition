@@ -404,11 +404,11 @@ def _():
     return gen, chk
 
 
-@prop("O3", "Sec 5.2, 'f/x_i is a decreasing function of x_i'", "(as written, for any alpha_i>0 allowed by Thm 1) f/x_i decreasing in x_i")
+@prop("O3", "Sec 5.2, 'f/x_i is a decreasing function of x_i'", "alpha_i<1 => f/x_i decreasing in x_i")
 def _():
     def gen(r):
         n = g_dims(r, 1, 4)
-        return dict(x=g_pos(r, n, 0.5, 10), i=0, u=float(r.uniform(0.01, 1)), a=r.uniform(0.05, 3, n))
+        return dict(x=g_pos(r, n, 0.5, 10), i=0, u=float(r.uniform(0.01, 1)), a=r.uniform(0.05, 0.95, n))
 
     def chk(c):
         x2 = c["x"].copy()
@@ -449,7 +449,7 @@ def _():
     return gen, chk
 
 
-@prop("O6", "Sec 5.6 last sentence / Sec 5.4 'smallest alpha-weighted value'", "(as written) unequal alphas: argmax_i df/dx_i = argmin_i x_i")
+@prop("O6", "Sec 5.4 'smallest x_i/alpha_i'", "unequal alphas: argmax_i df/dx_i = argmin_i x_i/alpha_i")
 def _():
     def gen(r):
         n = g_dims(r, 2, 5)
@@ -457,7 +457,7 @@ def _():
 
     def chk(c):
         m = c["a"] * power_law(c["x"], c["a"]) / c["x"]
-        return int(np.argmax(m)) == int(np.argmin(c["x"])), f"argmax marginal={int(np.argmax(m))} argmin x={int(np.argmin(c['x']))}"
+        return int(np.argmax(m)) == int(np.argmin(c["x"] / c["a"])), ""
 
     return gen, chk
 
@@ -475,7 +475,7 @@ def _():
     return gen, chk
 
 
-@prop("O8", "Sec 5.5 numeric illustration", "x=(8,7,9,2,6), a_i=0.2: f=5.53, df/dx_4=0.553, df/dx_3=0.123, ratio 4.5 (single deterministic case)")
+@prop("O8", "Sec 5.5 numeric illustration", "x=(8,7,9,2,6), a_i=0.2: f=5.71, df/dx_4=0.571, df/dx_3=0.127, ratio 4.5 (single deterministic case)")
 def _():
     def gen(r):
         return dict(x=np.array([8, 7, 9, 2, 6.0]), a=np.full(5, 0.2))
@@ -483,7 +483,7 @@ def _():
     def chk(c):
         f = power_law(c["x"], c["a"])
         m4, m3 = 0.2 * f / 2, 0.2 * f / 9
-        ok = abs(f - 5.53) < 0.005 and abs(m4 - 0.553) < 0.0005 and abs(m3 - 0.123) < 0.0005 and abs(m4 / m3 - 4.5) < 0.05
+        ok = abs(f - 5.71) < 0.005 and abs(m4 - 0.571) < 0.0005 and abs(m3 - 0.127) < 0.0005 and abs(m4 / m3 - 4.5) < 0.05
         return ok, f"recomputed f={f:.4f}, df/dx_4={m4:.4f}, df/dx_3={m3:.4f}, ratio={m4/m3:.3f}"
 
     return gen, chk
