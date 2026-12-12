@@ -1,0 +1,20 @@
+{
+ "run": "2026-12-10, G7, data/tests/hirm_dimensions_full.py commit 69dd113, all downloaded Sleep-EDF cassette nights",
+ "full_json_on_G7": "D:\\Projects\\HIRM\\Empirical\\Results\\Dimensions_full\\dimensions_results.json",
+ "epochs": 195767, "nights": 153, "people": 78, "test_epochs": 173947, "test_aware_fraction": 0.5276,
+ "R_obs_at_ceiling_fraction": 0.8139,
+ "auc_alone": {"LZC": 0.8944, "R_obs": 0.4818, "SE": 0.723, "PE": 0.9006, "SMI_8": 0.7977, "SMI_4": 0.7961, "SMI_16": 0.8109,
+               "wSMI_8 (raw)": 0.6567, "wSMI_4 (raw)": 0.7001, "wSMI_16 (raw)": 0.5892},
+ "hirm_as_measured_LZC_Robs_SE": {"multiplicative": 0.9303, "additive": 0.9285, "coef_mult": {"LZC": 4.553, "R_obs": -0.478, "SE": -1.917}, "all_positive_every_fold": false},
+ "hirm_separated_SMI8_PE_SE": {"multiplicative": 0.9017, "additive": 0.9011, "coef_mult": {"SMI_8": -0.424, "PE": 2.033, "SE": 0.309}, "all_positive_every_fold": false},
+ "pairs_multiplicative": {"SMI_8+PE": 0.9012, "SMI_8+SE": 0.8378, "PE+SE": {"auc": 0.9006, "all_positive_every_fold": true}},
+ "lag_check_multiplicative": {"SMI_4+PE+SE": 0.9009, "SMI_16+PE+SE": 0.9054},
+ "wSMI_8+PE+SE_additive": {"auc": 0.9037, "coef": {"wSMI_8": 0.306, "PE": 2.244, "SE": 0.283}},
+ "mean_by_stage": {
+  "SMI_8": {"W": 0.0187, "R": 0.0511, "N1": 0.0415, "N2": 0.0588, "N3": 0.0604, "N4": 0.0601},
+  "wSMI_8": {"W": -0.0008, "R": -0.0064, "N1": -0.0043, "N2": -0.0076, "N3": -0.0069, "N4": -0.0054},
+  "PE": {"W": 0.9503, "R": 0.9031, "N1": 0.9107, "N2": 0.8684, "N3": 0.822, "N4": 0.7996},
+  "LZC": {"W": 25.3639, "R": 16.869, "N1": 19.3358, "N2": 14.44, "N3": 9.5004, "N4": 7.6766}
+ },
+ "spearman_selected": {"LZC_PE": 0.822, "LZC_SE": 0.805, "PE_SMI_8": -0.675, "LZC_R_obs": 0.202}
+}

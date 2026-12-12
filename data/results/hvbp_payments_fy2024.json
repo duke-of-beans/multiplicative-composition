@@ -1,0 +1,23 @@
+{
+ "source": "FY2024 IPPS Final Rule Table 16B (actual HVBP adjustment factors); FY2024 TPS archive 2024-01-31",
+ "generated": "2026-12-10",
+ "hospitals_with_factor": 2037,
+ "flagged": {
+  "n": 62,
+  "share_net_bonus": 0.9194,
+  "mean_factor": 1.008051,
+  "min_factor": 0.999218,
+  "max_factor": 1.030063
+ },
+ "other_top_half": {
+  "n": 968,
+  "share_net_bonus": 0.9225,
+  "mean_factor": 1.006887
+ },
+ "bottom_half": {
+  "n": 1007,
+  "share_net_bonus": 0.0,
+  "mean_factor": 0.993761
+ },
+ "reading": "factor multiplies the hospital's FY2024 base operating DRG payments; dollars need each hospital's Medicare payments, not in these files"
+}

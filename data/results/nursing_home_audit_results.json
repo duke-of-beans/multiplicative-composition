@@ -1,0 +1,243 @@
+{
+ "source": "CMS Nursing Homes Provider Information, release 2026-11-01 (4pq5-n9py)",
+ "prereg": "research/NURSING_HOME_AUDIT_PREREG.md (commit e8ed4d6)",
+ "generated": "2026-12-10",
+ "homes_rated_all_four": 14395,
+ "homes_total": 14681,
+ "tool": {
+  "can_hide_zeros": {
+   "correlation_average_vs_geometric": 0.9846,
+   "share_of_pairs_whose_order_flips": 0.0193,
+   "verdict": "little room: the two scorings almost always agree"
+  },
+  "movers": {
+   "top_half_by_average_but_bottom_half_by_geometric": 300,
+   "top_quartile_by_average_but_not_by_geometric": 0
+  },
+  "hidden_zeros_top_half_by_average": {
+   "rule": "top 50% by average, with a part <= 1",
+   "rows_in_top": 7315,
+   "with_hidden_zero": 363,
+   "share": 0.0496,
+   "by_part": {
+    "staffing": 175,
+    "inspection": 149,
+    "qm": 39
+   }
+  }
+ },
+ "prereg_primary": {
+  "rule": "overall >= 4 and inspection = 1",
+  "homes": 0,
+  "share_of_4_5_star_homes": 0.0,
+  "homes_with_4_5_stars": 5908
+ },
+ "prereg_secondary": {
+  "rule": "overall >= 3 and inspection = 1",
+  "homes": 0,
+  "share_of_3_5_star_homes": 0.0
+ },
+ "inspection_1_star_homes": 2698,
+ "inspection_1_star_shown_as_3plus_overall_share": 0.0,
+ "what_lifted_them": {
+  "primary_mean_staffing": NaN,
+  "primary_mean_qm": NaN,
+  "primary_qm_5_star_share": NaN,
+  "primary_staffing_4_5_share": NaN
+ },
+ "exposure_same_overall_star": [],
+ "exposure_note": "Descriptive only: inspections feed both the inspection rating and fines/abuse citations, so this shows what the overall star hides from a family, not an independent validation.",
+ "by_ownership_type": [
+  {
+   "Ownership Type": "For profit - Corporation",
+   "homes_4_5_star": 1723,
+   "hidden_zero": 0,
+   "share": 0.0
+  },
+  {
+   "Ownership Type": "For profit - Individual",
+   "homes_4_5_star": 212,
+   "hidden_zero": 0,
+   "share": 0.0
+  },
+  {
+   "Ownership Type": "For profit - Limited Liability company",
+   "homes_4_5_star": 1724,
+   "hidden_zero": 0,
+   "share": 0.0
+  },
+  {
+   "Ownership Type": "For profit - Partnership",
+   "homes_4_5_star": 143,
+   "hidden_zero": 0,
+   "share": 0.0
+  },
+  {
+   "Ownership Type": "Government - City",
+   "homes_4_5_star": 25,
+   "hidden_zero": 0,
+   "share": 0.0
+  },
+  {
+   "Ownership Type": "Government - City/county",
+   "homes_4_5_star": 38,
+   "hidden_zero": 0,
+   "share": 0.0
+  },
+  {
+   "Ownership Type": "Government - County",
+   "homes_4_5_star": 186,
+   "hidden_zero": 0,
+   "share": 0.0
+  },
+  {
+   "Ownership Type": "Government - Federal",
+   "homes_4_5_star": 5,
+   "hidden_zero": 0,
+   "share": 0.0
+  },
+  {
+   "Ownership Type": "Government - Hospital district",
+   "homes_4_5_star": 116,
+   "hidden_zero": 0,
+   "share": 0.0
+  },
+  {
+   "Ownership Type": "Government - State",
+   "homes_4_5_star": 90,
+   "hidden_zero": 0,
+   "share": 0.0
+  },
+  {
+   "Ownership Type": "Non profit - Church related",
+   "homes_4_5_star": 140,
+   "hidden_zero": 0,
+   "share": 0.0
+  },
+  {
+   "Ownership Type": "Non profit - Corporation",
+   "homes_4_5_star": 1339,
+   "hidden_zero": 0,
+   "share": 0.0
+  },
+  {
+   "Ownership Type": "Non profit - Other",
+   "homes_4_5_star": 167,
+   "hidden_zero": 0,
+   "share": 0.0
+  }
+ ],
+ "chains_ge_20_rated_with_ge_10_four_five_star": 77,
+ "overall_rate_among_these_chains": 0.0,
+ "chains_top_shares": [
+  {
+   "Chain Name": "THE ENSIGN GROUP",
+   "rated": 346,
+   "homes_4_5_star": 154,
+   "hidden_zero": 0,
+   "share": 0.0
+  },
+  {
+   "Chain Name": "LIFE CARE CENTERS OF AMERICA",
+   "rated": 193,
+   "homes_4_5_star": 100,
+   "hidden_zero": 0,
+   "share": 0.0
+  },
+  {
+   "Chain Name": "PACS GROUP",
+   "rated": 276,
+   "homes_4_5_star": 99,
+   "hidden_zero": 0,
+   "share": 0.0
+  },
+  {
+   "Chain Name": "TRILOGY HEALTH SERVICES",
+   "rated": 127,
+   "homes_4_5_star": 96,
+   "hidden_zero": 0,
+   "share": 0.0
+  },
+  {
+   "Chain Name": "AMERICAN SENIOR COMMUNITIES",
+   "rated": 90,
+   "homes_4_5_star": 55,
+   "hidden_zero": 0,
+   "share": 0.0
+  },
+  {
+   "Chain Name": "COMMUNICARE HEALTH",
+   "rated": 109,
+   "homes_4_5_star": 55,
+   "hidden_zero": 0,
+   "share": 0.0
+  },
+  {
+   "Chain Name": "NATIONAL HEALTHCARE CORPORATION",
+   "rated": 77,
+   "homes_4_5_star": 55,
+   "hidden_zero": 0,
+   "share": 0.0
+  },
+  {
+   "Chain Name": "SABER HEALTHCARE GROUP",
+   "rated": 126,
+   "homes_4_5_star": 54,
+   "hidden_zero": 0,
+   "share": 0.0
+  },
+  {
+   "Chain Name": "FOUNDATIONS HEALTH SOLUTIONS",
+   "rated": 61,
+   "homes_4_5_star": 45,
+   "hidden_zero": 0,
+   "share": 0.0
+  },
+  {
+   "Chain Name": "COMPLETE CARE",
+   "rated": 85,
+   "homes_4_5_star": 42,
+   "hidden_zero": 0,
+   "share": 0.0
+  },
+  {
+   "Chain Name": "PRUITTHEALTH",
+   "rated": 96,
+   "homes_4_5_star": 42,
+   "hidden_zero": 0,
+   "share": 0.0
+  },
+  {
+   "Chain Name": "GENESIS HEALTHCARE",
+   "rated": 178,
+   "homes_4_5_star": 41,
+   "hidden_zero": 0,
+   "share": 0.0
+  },
+  {
+   "Chain Name": "GOOD SAMARITAN SOCIETY",
+   "rated": 89,
+   "homes_4_5_star": 36,
+   "hidden_zero": 0,
+   "share": 0.0
+  },
+  {
+   "Chain Name": "CREATIVE SOLUTIONS IN HEALTHCARE",
+   "rated": 147,
+   "homes_4_5_star": 35,
+   "hidden_zero": 0,
+   "share": 0.0
+  },
+  {
+   "Chain Name": "LEGACY HEALTHCARE",
+   "rated": 96,
+   "homes_4_5_star": 34,
+   "hidden_zero": 0,
+   "share": 0.0
+  }
+ ],
+ "independent_vs_chain": {
+  "chain": 0.0,
+  "independent": 0.0
+ }
+}
