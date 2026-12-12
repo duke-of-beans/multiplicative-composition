@@ -83,6 +83,11 @@ Source: research/UNIT_INVARIANCE_THEOREM.md
 - [ ] David review → iterate → arXiv submission after Paper 1
 
 ## P1 — Paper 4: The Additive Audit
+- [x] Medicare HVBP FY2026 audit: 382 of 1,154 top-half hospitals (33%) scored 0 in a domain; order flips for 17% of pairs; readmission check null. research/AUDIT_MONEY_FIELDS.md — 2026-12-10
+- [x] World Bank CPIA audit: criteria move together (order flips 1%); not a hidden-zero field; conflict result opposite to MC — 2026-12-10
+- [x] Open audit tool: tools/additive_audit/ (can-it-hide-zeros check, hidden zeros, movers, optional outcome test) — 2026-12-10
+- [ ] HVBP forward test with archived releases + dollars from payment adjustment factors
+- [ ] Third money field where parts come from different sources and can bottom out (candidates: hospital star ratings, US News rankings, ESG with public components, Global Health Security Index vs COVID)
 - [x] PAPER4_HANDOFF.md created — 2026-07-07
 - [x] Prior art surveyed: Sagar & Najam 1998, James 2008, Munda 2013, Paruolo et al. 2012, Bjerre et al. 2019
 - [x] Gap confirmed: no prior systematic cross-domain audit with uniqueness proof
