@@ -1,0 +1,10 @@
+name = "MC"
+defaultTargets = ["MC"]
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "stable"
+
+[[lean_lib]]
+name = "MC"
