@@ -1,0 +1,10 @@
+{
+  "ran": true,
+  "result": "Added 10 properties to mc_property_tests.py (now 35): Paper 2 volume factorization, Fisher power law (quadrature of the score, Gaussian and logistic noise), axiom recovery 1-5 and the linear-channel q=1 no-collapse remark; Paper 3 Zero-Collapse and O-Ring Inversion (equal alphas). All 10 PASS at 2000 trials each (32 PASS / 3 FAIL overall; the 3 FAILs are the existing Paper 1 O3, O6, O8). Zero-Collapse in Paper 3 holds only for alpha_j>0: with alpha_j<0, x_j=0 gives inf, witnessed in 2000/2000 trials, so the proposition should state alpha_j>0.",
+  "data": "Seeded random search (numpy, seed 20261203, 2000 trials/property) over synthetic exponents, dimension values and noise scales; formulas taken from papers/paper2/paper2_v1.tex and papers/paper3/paper3_v1.tex.",
+  "not_run_because": null,
+  "next": [
+    {"task": "In papers/paper3/paper3_v1.tex Proposition prop:zero add the hypothesis alpha_j > 0 (P3Z2 shows f is inf, not 0, otherwise).", "why": "The harness found the proposition false as literally written for non-positive exponents.", "obvious": true, "repo": "duke-of-beans/silent-ampersand", "needs_david": null},
+    {"task": "Fix Paper 1 statements O3, O6, O8 (alpha<1 condition on f/x_i decreasing, x_i/alpha_i for unequal alphas, f=5.7059 not 5.53).", "why": "These three properties already FAIL and have counterexamples.", "obvious": true, "repo": "duke-of-beans/silent-ampersand", "needs_david": null}
+  ]
+}

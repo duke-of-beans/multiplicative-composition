@@ -1,7 +1,7 @@
 {
   "trials": 2000,
   "seed": 20261203,
-  "passed": 22,
+  "passed": 32,
   "failed": 3,
   "results": [
     {
@@ -348,6 +348,138 @@
         },
         "detail": "recomputed f=5.7059, df/dx_4=0.5706, df/dx_3=0.1268, ratio=4.500"
       }
+    },
+    {
+      "id": "V1",
+      "ref": "Thm 1 (Volume factorization)",
+      "statement": "diagonal g: sqrt(det g) = prod sqrt(g_ii)",
+      "kind": "universal",
+      "status": "PASS",
+      "trials": 2000,
+      "violations": 0,
+      "counterexample": null
+    },
+    {
+      "id": "F1",
+      "ref": "Prop fisher",
+      "statement": "Gaussian/logistic location channel: g_ii = I_p q^2 theta^(2(q-1)) / sigma^2 (quadrature of the score)",
+      "kind": "universal",
+      "status": "PASS",
+      "trials": 2000,
+      "violations": 0,
+      "counterexample": null
+    },
+    {
+      "id": "AR1",
+      "ref": "Prop axioms (1) zero-collapse",
+      "statement": "q_i>1: g_ii(theta_i)->0 and E->0 as theta_i->0 (theta_i=1e-12 vs 1e-3)",
+      "kind": "universal",
+      "status": "PASS",
+      "trials": 2000,
+      "violations": 0,
+      "counterexample": null
+    },
+    {
+      "id": "AR2",
+      "ref": "Prop axioms (1) + Sec 4.3 remark",
+      "statement": "q_i=1 (linear channel): g_ii is constant, so there is NO zero-collapse",
+      "kind": "refutation",
+      "status": "PASS",
+      "trials": 2000,
+      "violations": 2000,
+      "counterexample": {
+        "case": {
+          "th": [
+            0.7209,
+            0.7185
+          ],
+          "q": [
+            1.0,
+            1.1529
+          ],
+          "s": [
+            2.5099,
+            0.8113
+          ],
+          "I": [
+            1.1485,
+            0.9237
+          ]
+        },
+        "detail": ""
+      }
+    },
+    {
+      "id": "AR3",
+      "ref": "Prop axioms (3) monotonicity",
+      "statement": "dE/dtheta_i > 0 for theta_i>0 (alpha_i = q_i-1 > 0)",
+      "kind": "universal",
+      "status": "PASS",
+      "trials": 2000,
+      "violations": 0,
+      "counterexample": null
+    },
+    {
+      "id": "AR4",
+      "ref": "Prop axioms (4) homogeneity",
+      "statement": "E(lam*theta) = lam^(sum alpha_i) E(theta)",
+      "kind": "universal",
+      "status": "PASS",
+      "trials": 2000,
+      "violations": 0,
+      "counterexample": null
+    },
+    {
+      "id": "AR5",
+      "ref": "Prop axioms (5) separability",
+      "statement": "E = prod h_i(theta_i), h_i = sqrt(g_ii); E from det of the diagonal metric matches",
+      "kind": "universal",
+      "status": "PASS",
+      "trials": 2000,
+      "violations": 0,
+      "counterexample": null
+    },
+    {
+      "id": "P3Z",
+      "ref": "Paper 3 Prop zero (Zero-Collapse)",
+      "statement": "x_j = 0 exactly (alpha_j>0) => f(x) = 0 whatever the other x_i",
+      "kind": "universal",
+      "status": "PASS",
+      "trials": 2000,
+      "violations": 0,
+      "counterexample": null
+    },
+    {
+      "id": "P3Z2",
+      "ref": "Paper 3 Prop zero, alpha_j<0",
+      "statement": "x_j = 0 with alpha_j<0: f is not 0 (inf/nan) -- Prop assumes alpha>0",
+      "kind": "refutation",
+      "status": "PASS",
+      "trials": 2000,
+      "violations": 2000,
+      "counterexample": {
+        "case": {
+          "x": [
+            0.0,
+            0.8887
+          ],
+          "a": [
+            -0.8372,
+            1.0883
+          ]
+        },
+        "detail": ""
+      }
+    },
+    {
+      "id": "P3O",
+      "ref": "Paper 3 Prop inversion",
+      "statement": "alpha_i = alpha_j, x_i < x_j => df/dx_i > df/dx_j (analytic marginals, x>0)",
+      "kind": "universal",
+      "status": "PASS",
+      "trials": 2000,
+      "violations": 0,
+      "counterexample": null
     }
   ]
 }

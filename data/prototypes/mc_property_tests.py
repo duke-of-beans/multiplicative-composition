@@ -489,6 +489,169 @@ def _():
     return gen, chk
 
 
+# ---- Paper 2: volume factorization, Fisher power law, axiom recovery -------
+
+_NOISE = {  # name -> (d/dz log p, p, I_p)
+    "gauss": (lambda z: -z, lambda z: np.exp(-z * z / 2) / np.sqrt(2 * np.pi), 1.0),
+    "logistic": (lambda z: -np.tanh(z / 2), lambda z: 0.25 / np.cosh(z / 2) ** 2, 1.0 / 3.0),
+}
+
+def fisher_numeric(theta, q, sigma, noise):
+    """E[score^2] by quadrature, score = d/dtheta log p((y-theta^q)/sigma) by central difference."""
+    dlogp, p, _ = _NOISE[noise]
+    h = 1e-6 * theta
+    zmax = 12.0 if noise == "gauss" else 30.0  # keep p() above float underflow; tail mass is negligible
+    _Z = np.linspace(-zmax, zmax, 60001)
+    y = theta**q + sigma * _Z  # y such that z = _Z at the true theta
+    ll = lambda t: np.log(p((y - t**q) / sigma))
+    score = (ll(theta + h) - ll(theta - h)) / (2 * h)
+    return float(np.trapezoid(score**2 * p(_Z), _Z))
+
+
+def _chan(r):
+    n = g_dims(r, 2, 5)
+    return dict(th=g_pos(r, n, 0.2, 5), q=r.uniform(1.1, 3.5, n), s=g_pos(r, n, 0.2, 5), I=r.uniform(0.2, 3, n))
+
+
+@prop("V1", "Thm 1 (Volume factorization)", "diagonal g: sqrt(det g) = prod sqrt(g_ii)")
+def _():
+    def gen(r):
+        return dict(g=g_pos(r, g_dims(r, 1, 6), 1e-3, 1e3))
+
+    def chk(c):
+        return close(np.sqrt(np.linalg.det(np.diag(c["g"]))), np.prod(np.sqrt(c["g"])), 1e-9), ""
+
+    return gen, chk
+
+
+@prop("F1", "Prop fisher", "Gaussian/logistic location channel: g_ii = I_p q^2 theta^(2(q-1)) / sigma^2 (quadrature of the score)")
+def _():
+    def gen(r):
+        return dict(th=float(g_pos(r, 1, 0.3, 4)[0]), q=float(r.uniform(1.1, 3.5)), s=float(g_pos(r, 1, 0.3, 4)[0]),
+                    noise=str(r.choice(list(_NOISE))))
+
+    def chk(c):
+        want = _NOISE[c["noise"]][2] * c["q"] ** 2 * c["th"] ** (2 * (c["q"] - 1)) / c["s"] ** 2
+        got = fisher_numeric(c["th"], c["q"], c["s"], c["noise"])
+        return close(got, want, 1e-4), f"{c['noise']}: quadrature={got!r} formula={want!r}"
+
+    return gen, chk
+
+
+def _E(c, th=None):  # E = sqrt(det g) = prod sqrt(c_i) th_i^alpha_i
+    th = c["th"] if th is None else th
+    ci = c["I"] * c["q"] ** 2 / c["s"] ** 2
+    return float(np.prod(np.sqrt(ci) * th ** (c["q"] - 1)))
+
+
+@prop("AR1", "Prop axioms (1) zero-collapse", "q_i>1: g_ii(theta_i)->0 and E->0 as theta_i->0 (theta_i=1e-12 vs 1e-3)")
+def _():
+    def chk(c):
+        i = 0
+        lo, hi = c["th"].copy(), c["th"].copy()
+        lo[i], hi[i] = 1e-12, 1e-3
+        want = _E(c) * (1e-12 / c["th"][i]) ** (c["q"][i] - 1)  # exact power-law decay of E in theta_i
+        return _E(c, lo) < _E(c, hi) and close(_E(c, lo), want, 1e-9), ""
+
+    return _chan, chk
+
+
+@prop("AR2", "Prop axioms (1) + Sec 4.3 remark", "q_i=1 (linear channel): g_ii is constant, so there is NO zero-collapse", kind="refutation")
+def _():
+    def gen(r):
+        c = _chan(r)
+        c["q"][0] = 1.0
+        return c
+
+    def chk(c):  # violation of 'E collapses' = E does not shrink as theta_0 -> 0
+        lo = c["th"].copy()
+        lo[0] = 1e-12
+        return not close(_E(c, lo), _E(c), 1e-6), ""
+
+    return gen, chk
+
+
+@prop("AR3", "Prop axioms (3) monotonicity", "dE/dtheta_i > 0 for theta_i>0 (alpha_i = q_i-1 > 0)")
+def _():
+    def chk(c):
+        up = c["th"].copy()
+        up[0] *= 1.05
+        return _E(c, up) > _E(c), ""
+
+    return _chan, chk
+
+
+@prop("AR4", "Prop axioms (4) homogeneity", "E(lam*theta) = lam^(sum alpha_i) E(theta)")
+def _():
+    def gen(r):
+        c = _chan(r)
+        c["lam"] = float(g_pos(r, 1, 0.1, 10)[0])
+        return c
+
+    def chk(c):
+        return close(_E(c, c["lam"] * c["th"]), c["lam"] ** np.sum(c["q"] - 1) * _E(c), 1e-9), ""
+
+    return gen, chk
+
+
+@prop("AR5", "Prop axioms (5) separability", "E = prod h_i(theta_i), h_i = sqrt(g_ii); E from det of the diagonal metric matches")
+def _():
+    def chk(c):
+        g = c["I"] * c["q"] ** 2 * c["th"] ** (2 * (c["q"] - 1)) / c["s"] ** 2
+        return close(np.sqrt(np.linalg.det(np.diag(g))), _E(c), 1e-9), ""
+
+    return _chan, chk
+
+
+# ---- Paper 3: Zero-Collapse and O-Ring Inversion -----------------------------
+
+
+@prop("P3Z", "Paper 3 Prop zero (Zero-Collapse)", "x_j = 0 exactly (alpha_j>0) => f(x) = 0 whatever the other x_i")
+def _():
+    def gen(r):
+        n = g_dims(r, 2, 6)
+        x = g_pos(r, n, 1e-3, 1e6)
+        x[int(r.integers(n))] = 0.0
+        return dict(x=x, a=r.uniform(0.01, 3, n), k=float(g_pos(r, 1)[0]))
+
+    return gen, lambda c: (power_law(c["x"], c["a"], c["k"]) == 0.0, "")
+
+
+@prop("P3Z2", "Paper 3 Prop zero, alpha_j<0", "x_j = 0 with alpha_j<0: f is not 0 (inf/nan) -- Prop assumes alpha>0", kind="refutation")
+def _():
+    def gen(r):
+        n = g_dims(r, 2, 4)
+        a = r.uniform(0.1, 2, n)
+        a[0] = -float(r.uniform(0.1, 2))
+        x = g_pos(r, n, 0.1, 10)
+        x[0] = 0.0
+        return dict(x=x, a=a)
+
+    def chk(c):
+        with np.errstate(all="ignore"):
+            return power_law(c["x"], c["a"]) == 0.0, ""
+
+    return gen, chk
+
+
+@prop("P3O", "Paper 3 Prop inversion", "alpha_i = alpha_j, x_i < x_j => df/dx_i > df/dx_j (analytic marginals, x>0)")
+def _():
+    def gen(r):
+        n = g_dims(r, 2, 6)
+        a = np.full(n, float(r.uniform(0.05, 2)))
+        a[2:] = r.uniform(0.05, 2, n - 2)  # other dims arbitrary
+        x = g_pos(r, n, 0.1, 10)
+        return dict(x=x, a=a)
+
+    def chk(c):
+        x, a = c["x"], c["a"]
+        i, j = (0, 1) if x[0] < x[1] else (1, 0)
+        m = a * power_law(x, a) / x
+        return m[i] > m[j], ""
+
+    return gen, chk
+
+
 # --------------------------------------------------------------------------
 # Runner
 # --------------------------------------------------------------------------
