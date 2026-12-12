@@ -465,7 +465,7 @@ The answer follows from the partial derivative:
 \begin{equation}\label{eq:marginal}
 \frac{\partial f}{\partial x_i} = \frac{f}{x_i} \cdot \alpha_i.
 \end{equation}
-The term $f / x_i$ is a \textit{decreasing} function of $x_i$: $\partial^2 f / \partial x_i^2 = k \, \alpha_i(\alpha_i - 1) \, x_i^{\alpha_i - 2} \prod_{j \neq i} x_j^{\alpha_j} < 0$ when $\alpha_i < 1$, confirming concavity. Marginal returns to investment are highest at the weakest dimension. The optimal allocation under a fixed budget is to invest in the weakest dimension first.
+For $\alpha_i < 1$, the term $f / x_i$ is a \textit{decreasing} function of $x_i$: $\partial^2 f / \partial x_i^2 = k \, \alpha_i(\alpha_i - 1) \, x_i^{\alpha_i - 2} \prod_{j \neq i} x_j^{\alpha_j} < 0$ when $\alpha_i < 1$, confirming concavity. Marginal returns to investment are highest at the weakest dimension. The optimal allocation under a fixed budget is to invest in the weakest dimension first.
 
 \subsection{The compassionate allocation is the efficient allocation}
 
@@ -477,14 +477,14 @@ The \textit{positive} claim---marginal returns are steepest at the weakest dimen
 
 \subsection{Relationship to the Theory of Constraints}
 
-Goldratt's Theory of Constraints \cite{goldratt1984} articulates a qualitative version of the same principle: a system's throughput is governed by its bottleneck. Equation~\eqref{eq:marginal} provides the mathematical foundation. The binding constraint is the dimension with the smallest $\alpha_i$-weighted value, and the marginal return to relaxing that constraint is strictly greater than the marginal return to improving any other dimension.
+Goldratt's Theory of Constraints \cite{goldratt1984} articulates a qualitative version of the same principle: a system's throughput is governed by its bottleneck. Equation~\eqref{eq:marginal} provides the mathematical foundation. The binding constraint is the dimension with the smallest $x_i/\alpha_i$, and the marginal return to relaxing that constraint is strictly greater than the marginal return to improving any other dimension.
 
 \subsection{Quantitative illustration}
 
-Consider a five-dimensional system with $\mathbf{x} = (8, 7, 9, 2, 6)$ and equal exponents $\alpha_i = 0.2$. The current emergent output is $f(\mathbf{x}) = 8^{0.2} \cdot 7^{0.2} \cdot 9^{0.2} \cdot 2^{0.2} \cdot 6^{0.2} \approx 5.53$. The marginal returns:
+Consider a five-dimensional system with $\mathbf{x} = (8, 7, 9, 2, 6)$ and equal exponents $\alpha_i = 0.2$. The current emergent output is $f(\mathbf{x}) = 8^{0.2} \cdot 7^{0.2} \cdot 9^{0.2} \cdot 2^{0.2} \cdot 6^{0.2} \approx 5.71$. The marginal returns:
 \begin{align*}
-\partial f / \partial x_4 &= (5.53 / 2) \cdot 0.2 = 0.553 \quad \text{(weakest dimension)} \\
-\partial f / \partial x_3 &= (5.53 / 9) \cdot 0.2 = 0.123 \quad \text{(strongest dimension)}
+\partial f / \partial x_4 &= (5.71 / 2) \cdot 0.2 = 0.571 \quad \text{(weakest dimension)} \\
+\partial f / \partial x_3 &= (5.71 / 9) \cdot 0.2 = 0.127 \quad \text{(strongest dimension)}
 \end{align*}
 The return at the weakest dimension is 4.5 times larger than at the strongest. Under the additive model $f(\mathbf{x}) = \sum 0.2 \, x_i$, the marginal return is 0.2 everywhere---no reason to prioritize the weak. The multiplicative framework identifies the weakest dimension as the point of maximum leverage.
 
