@@ -1,0 +1,113 @@
+{
+ "prereg": "research/NH_MONEY_PREREG.md (commit 55cf488)",
+ "generated": "2026-12-10",
+ "homes_analysed": 13605,
+ "states": 49,
+ "flagged_money_without_care": 594,
+ "comparison_top_revenue_not_bottom_staffing": 2814,
+ "flagged_with_reported_staffing_rule": 368,
+ "flagged_profile": {
+  "revenue_per_day": 393.0,
+  "staffing_hours": 2.95
+ },
+ "comparison_profile": {
+  "revenue_per_day": 424.2,
+  "staffing_hours": 4.06
+ },
+ "tests": {
+  "1_operating_margin": {
+   "flagged_mean": 0.0314,
+   "comparison_mean": -0.2417,
+   "flagged_median": 0.0447,
+   "comparison_median": -0.0573,
+   "difference": 0.2731,
+   "ci95": [
+    0.2351,
+    0.3109
+   ],
+   "regression_flag_coef": 0.2315,
+   "regression_p": 1.6576989121354818e-32
+  },
+  "2_labor_share_of_costs": {
+   "flagged_mean": 0.474,
+   "comparison_mean": 0.4815,
+   "flagged_median": 0.4792,
+   "comparison_median": 0.495,
+   "difference": -0.0075,
+   "ci95": [
+    -0.0157,
+    0.0012
+   ],
+   "regression_flag_coef": -0.0045,
+   "regression_p": 0.28864557273390434
+  },
+  "3a_inspection_rating_2026": {
+   "flagged_mean": 2.7842,
+   "comparison_mean": 3.2127,
+   "flagged_median": 3.0,
+   "comparison_median": 3.0,
+   "difference": -0.4285,
+   "ci95": [
+    -0.5414,
+    -0.323
+   ],
+   "regression_flag_coef": -0.3707,
+   "regression_p": 9.561026839250711e-11
+  },
+  "3b_log_fines_2026": {
+   "flagged_mean": 4.6402,
+   "comparison_mean": 3.7431,
+   "flagged_median": 0.0,
+   "comparison_median": 0.0,
+   "difference": 0.8971,
+   "ci95": [
+    0.4482,
+    1.3639
+   ],
+   "regression_flag_coef": 0.8585,
+   "regression_p": 0.00017064434443198918
+  },
+  "3b_fines_dollars_mean": {
+   "flagged": 27706,
+   "comparison": 19785
+  }
+ },
+ "owners_descriptive": {
+  "private equity company": {
+   "flagged": 0.0017,
+   "comparison": 0.0053
+  },
+  "reit": {
+   "flagged": 0.0404,
+   "comparison": 0.0355
+  },
+  "holding company": {
+   "flagged": 0.3047,
+   "comparison": 0.1834
+  },
+  "management services company": {
+   "flagged": 0.2811,
+   "comparison": 0.2409
+  },
+  "created for acquisition": {
+   "flagged": 0.1364,
+   "comparison": 0.1482
+  }
+ },
+ "ownership_type_flagged": {
+  "For profit - Corporation": 0.505,
+  "For profit - Limited Liability company": 0.278,
+  "Non profit - Corporation": 0.061,
+  "For profit - Individual": 0.052,
+  "For profit - Partnership": 0.052,
+  "Government - Hospital district": 0.02
+ },
+ "ownership_type_comparison": {
+  "For profit - Corporation": 0.356,
+  "Non profit - Corporation": 0.265,
+  "For profit - Limited Liability company": 0.175,
+  "For profit - Individual": 0.045,
+  "Non profit - Church related": 0.04,
+  "For profit - Partnership": 0.039
+ }
+}
