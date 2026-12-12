@@ -1,0 +1,203 @@
+{
+ "prereg": "research/MA_STARS_AUDIT_PREREG.md (commit 7ffd691)",
+ "generated": "2026-12-10",
+ "years": {
+  "2024": {
+   "contracts_rated": 545,
+   "bonus_contracts_4plus": 242,
+   "bonus_with_protection_data": 240,
+   "hidden_zero_primary": 1,
+   "hidden_zero_secondary": 11,
+   "primary_share_of_bonus_with_data": 0.0042,
+   "primary_by_measure": {
+    "Complaints about the Health Plan": 0,
+    "Plan Makes Timely Decisions about Appeals": 0,
+    "Reviewing Appeals Decisions": 1
+   },
+   "primary_parent_orgs": {
+    "Baylor Scott & White Holdings": 1
+   },
+   "examples": [
+    {
+     "cid": "H2032",
+     "parent": "Baylor Scott & White Holdings",
+     "overall": 4.0,
+     "C:Complaints about the Health Plan": 5.0,
+     "C:Plan Makes Timely Decisions about Appeals": 4.0,
+     "C:Reviewing Appeals Decisions": 1.0
+    }
+   ],
+   "tool": {
+    "measures_used": 38,
+    "contracts": 272,
+    "can_hide_zeros": {
+     "correlation_average_vs_geometric": 0.9896,
+     "share_of_pairs_whose_order_flips": 0.0403,
+     "verdict": "real room: the scoring choice changes the order for many pairs"
+    },
+    "hidden_zeros": {
+     "rows_in_top": 138,
+     "with_hidden_zero": 63,
+     "share": 0.4565,
+     "by_part": {
+      "D:MPF Price Accuracy": 13,
+      "C:Reducing the Risk of Falling": 8,
+      "C:Plan All-Cause Readmissions": 7,
+      "C:Annual Flu Vaccine": 7,
+      "C:Health Plan Quality Improvement": 5,
+      "C:Monitoring Physical Activity": 4,
+      "C:Customer Service": 3,
+      "C:Improving Bladder Control": 3,
+      "D:Call Center \u0096 Foreign Language Interpreter and TTY Availability": 2,
+      "C:Care Coordination": 2,
+      "C:Call Center \u0096 Foreign Language Interpreter and TTY Availability": 2,
+      "D:Statin Use in Persons with Diabetes (SUPD)": 2,
+      "D:Getting Needed Prescription Drugs": 1,
+      "C:Getting Needed Care": 1,
+      "C:Rating of Health Plan": 1,
+      "D:Drug Plan Quality Improvement": 1,
+      "C:Getting Appointments and Care Quickly": 1
+     }
+    },
+    "movers": {
+     "top_half_by_average_but_bottom_half_by_geometric": 6,
+     "top_quartile_by_average_but_not_by_geometric": 4
+    }
+   },
+   "forward": {
+    "leave_two_years_later": {
+     "n": 437,
+     "hidden_zero_n": 1,
+     "coef_pct_points": -4.781,
+     "se": 0.322,
+     "p": 5.789837745500257e-50
+    },
+    "overall_change_two_years": {
+     "n": 444,
+     "coef_stars": 0.153,
+     "se": 0.023,
+     "p": 3.483826153243092e-11
+    }
+   },
+   "forward_secondary_exploratory": {
+    "note": "secondary rule (<= 2 stars on a protection measure); exploratory, the pre-registered test is the primary flag",
+    "n": 437,
+    "flagged_n": 8,
+    "coef_pct_points": -1.465,
+    "se": 1.57,
+    "p": 0.35068409862628735
+   },
+   "forward_validity": "primary test NOT interpretable: only 1 flagged contract(s) with outcome data; a coefficient from one or two units is not evidence"
+  },
+  "2025": {
+   "contracts_rated": 521,
+   "bonus_contracts_4plus": 213,
+   "bonus_with_protection_data": 208,
+   "hidden_zero_primary": 2,
+   "hidden_zero_secondary": 17,
+   "primary_share_of_bonus_with_data": 0.0096,
+   "primary_by_measure": {
+    "Complaints about the Health Plan": 0,
+    "Plan Makes Timely Decisions about Appeals": 1,
+    "Reviewing Appeals Decisions": 1
+   },
+   "primary_parent_orgs": {
+    "MEDICAL MUTUAL OF OHIO": 1,
+    "Blue Cross Blue Shield of Michigan Mutual Ins. Co.": 1
+   },
+   "examples": [
+    {
+     "cid": "H3653",
+     "parent": "MEDICAL MUTUAL OF OHIO",
+     "overall": 4.0,
+     "C:Complaints about the Health Plan": 5.0,
+     "C:Plan Makes Timely Decisions about Appeals": 1.0,
+     "C:Reviewing Appeals Decisions": 2.0
+    },
+    {
+     "cid": "H6202",
+     "parent": "Blue Cross Blue Shield of Michigan Mutual Ins. Co.",
+     "overall": 4.0,
+     "C:Complaints about the Health Plan": 4.0,
+     "C:Plan Makes Timely Decisions about Appeals": 3.0,
+     "C:Reviewing Appeals Decisions": 1.0
+    }
+   ],
+   "tool": {
+    "measures_used": 39,
+    "contracts": 238,
+    "can_hide_zeros": {
+     "correlation_average_vs_geometric": 0.9893,
+     "share_of_pairs_whose_order_flips": 0.0398,
+     "verdict": "real room: the scoring choice changes the order for many pairs"
+    },
+    "hidden_zeros": {
+     "rows_in_top": 119,
+     "with_hidden_zero": 59,
+     "share": 0.4958,
+     "by_part": {
+      "D:MPF Price Accuracy": 10,
+      "C:Reducing the Risk of Falling": 9,
+      "C:Annual Flu Vaccine": 8,
+      "C:Osteoporosis Management in Women who had a Fracture": 8,
+      "C:Getting Appointments and Care Quickly": 5,
+      "D:Drug Plan Quality Improvement": 5,
+      "C:Plan All-Cause Readmissions": 3,
+      "C:Monitoring Physical Activity": 2,
+      "C:Care Coordination": 2,
+      "C:Controlling High Blood Pressure": 2,
+      "C:Call Center \u0096 Foreign Language Interpreter and TTY Availability": 1,
+      "C:Plan Makes Timely Decisions about Appeals": 1,
+      "C:Improving Bladder Control": 1,
+      "C:Statin Therapy for Patients with Cardiovascular Disease": 1,
+      "C:Health Plan Quality Improvement": 1
+     }
+    },
+    "movers": {
+     "top_half_by_average_but_bottom_half_by_geometric": 4,
+     "top_quartile_by_average_but_not_by_geometric": 6
+    }
+   },
+   "forward": {
+    "leave_two_years_later": {
+     "n": 422,
+     "hidden_zero_n": 1,
+     "coef_pct_points": -5.82,
+     "se": 0.636,
+     "p": 5.786025535575481e-20
+    },
+    "overall_change_two_years": {
+     "n": 437,
+     "coef_stars": -0.289,
+     "se": 0.026,
+     "p": 5.601187987885206e-29
+    }
+   },
+   "forward_secondary_exploratory": {
+    "note": "secondary rule (<= 2 stars on a protection measure); exploratory, the pre-registered test is the primary flag",
+    "n": 422,
+    "flagged_n": 12,
+    "coef_pct_points": 0.538,
+    "se": 1.931,
+    "p": 0.7806612048007947
+   },
+   "forward_validity": "primary test NOT interpretable: only 1 flagged contract(s) with outcome data; a coefficient from one or two units is not evidence"
+  }
+ },
+ "pooled_validity": "primary pooled test NOT interpretable: 2 flagged contract-years",
+ "pooled_forward_leave": {
+  "n": 859,
+  "hidden_zero_n": 2,
+  "coef_pct_points": -5.395,
+  "se": 0.595,
+  "p": 1.207513397906849e-19,
+  "mean_leave_later_all": 15.71
+ },
+ "pooled_secondary_exploratory": {
+  "n": 859,
+  "flagged_n": 20,
+  "coef_pct_points": -0.308,
+  "se": 1.336,
+  "p": 0.8176738612644513
+ }
+}

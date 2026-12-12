@@ -1,0 +1,67 @@
+{
+ "prereg": "research/NH_MONEY_PREREG.md related-party addendum (commit d4bc14b)",
+ "generated": "2026-12-10",
+ "homes": 13533,
+ "homes_reporting_related_party_cost": 10645,
+ "flagged": 810,
+ "comparison": 2579,
+ "tests": {
+  "a_related_party_share_of_operating_expense": {
+   "flagged_mean": 0.23231,
+   "comparison_mean": 0.17627,
+   "flagged_median": 0.20166,
+   "comparison_median": 0.13466,
+   "difference": 0.05604,
+   "ci95": [
+    0.04101,
+    0.07109
+   ],
+   "regression_flag_coef": 0.05112,
+   "regression_p": 1.3375743843137015e-12
+  },
+  "b_related_party_markup_per_resident_day_usd": {
+   "flagged_mean": 32.11832,
+   "comparison_mean": 25.1801,
+   "flagged_median": 18.87595,
+   "comparison_median": 5.02191,
+   "difference": 6.93821,
+   "ci95": [
+    3.50477,
+    10.36789
+   ],
+   "regression_flag_coef": 3.42504,
+   "regression_p": 0.04050401208470612
+  },
+  "c_any_related_party_cost": {
+   "flagged_mean": 0.8642,
+   "comparison_mean": 0.73982,
+   "flagged_median": 1.0,
+   "comparison_median": 1.0,
+   "difference": 0.12438,
+   "ci95": [
+    0.09549,
+    0.1533
+   ],
+   "regression_flag_coef": 0.12485,
+   "regression_p": 8.889135929120613e-18
+  }
+ },
+ "sensitivity_markup_excluding_blank_related_cost_lines": {
+  "flagged_mean": 17.54369,
+  "comparison_mean": 15.55444,
+  "flagged_median": 5.34049,
+  "comparison_median": 0.92615,
+  "difference": 1.98925,
+  "ci95": [
+   -0.55312,
+   4.45078
+  ],
+  "flagged_total_usd": 533454201
+ },
+ "totals_usd": {
+  "flagged_booked": 2984335448,
+  "flagged_markup": 1041632859,
+  "comparison_booked": 7029712700,
+  "comparison_markup": 1934810088
+ }
+}

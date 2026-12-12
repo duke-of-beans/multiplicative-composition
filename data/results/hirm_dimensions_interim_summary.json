@@ -1,0 +1,20 @@
+{
+ "run": "2026-12-10, G7, data/tests/hirm_dimensions_full.py commit 69dd113, first 40 nights",
+ "full_json_on_G7": "D:\\Projects\\HIRM\\Empirical\\Results\\Dimensions_interim\\dimensions_results.json",
+ "epochs": 43391, "nights": 40, "people": 21, "test_epochs": 40486, "test_aware_fraction": 0.4061,
+ "R_obs_at_ceiling_fraction": 0.7784,
+ "auc_alone": {"LZC": 0.8141, "R_obs": 0.4297, "SE": 0.6516, "PE": 0.9033, "SMI_8": 0.7432, "SMI_4": 0.7577, "SMI_16": 0.7926,
+               "wSMI_8 (raw)": 0.626, "wSMI_4 (raw)": 0.7053, "wSMI_16 (raw)": 0.5858},
+ "hirm_as_measured": {"multiplicative": 0.8654, "additive": 0.862, "coef_mult": {"LZC": 3.551, "R_obs": -0.373, "SE": -1.694}},
+ "hirm_separated_SMI8_PE_SE": {"multiplicative": 0.9033, "additive": 0.9019, "coef_mult": {"SMI_8": -0.145, "PE": 2.805, "SE": -0.354}},
+ "pairs_multiplicative": {"SMI_8+PE": 0.902, "SMI_8+SE": 0.7774, "PE+SE": 0.9052},
+ "lag_check_multiplicative": {"SMI_4+PE+SE": 0.9036, "SMI_16+PE+SE": 0.9088},
+ "wSMI_8+PE+SE_additive": {"auc": 0.9069, "coef": {"wSMI_8": 0.275, "PE": 2.796, "SE": -0.346}},
+ "all_exponents_positive_every_fold": false,
+ "mean_by_stage": {
+  "SMI_8": {"W": 0.0187, "R": 0.0621, "N1": 0.0473, "N2": 0.0679, "N3": 0.0668, "N4": 0.0623},
+  "wSMI_8": {"W": -0.0011, "R": -0.0076, "N1": -0.0049, "N2": -0.009, "N3": -0.0074, "N4": -0.0052},
+  "PE": {"W": 0.9454, "R": 0.898, "N1": 0.914, "N2": 0.8572, "N3": 0.805, "N4": 0.7838}
+ },
+ "spearman_selected": {"LZC_PE": 0.82, "LZC_SE": 0.814, "PE_SMI_8": -0.526, "LZC_R_obs": 0.285}
+}
