@@ -19,7 +19,15 @@ def results(trials=300):
 def test_expected_pass_fail_split():
     res = results()
     assert {k for k, r in res.items() if r["status"] == "FAIL"} == KNOWN_FAILS
-    assert len(res) == len(mc.PROPS) == 25
+    assert len(res) == len(mc.PROPS) == 35
+
+
+def test_paper2_paper3_properties():
+    res = results(100)
+    for pid in ("V1", "F1", "AR1", "AR3", "AR4", "AR5", "P3Z", "P3O"):
+        assert res[pid]["status"] == "PASS", res[pid]
+    for pid in ("AR2", "P3Z2"):
+        assert res[pid]["kind"] == "refutation" and res[pid]["violations"] > 0
 
 
 def test_failures_carry_counterexamples():
