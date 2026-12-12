@@ -1,11 +1,11 @@
 # Multiplicative-Composition — STATUS
 Last Updated: 2026-12-12
-Last Recorded: wo-20261211-ddf91d5b — MC: machine-check Theorem 1 (unit invariance => power law) in Lean 4
+Last Recorded: wo-20261212-a5f05459 — Greg did: Next step: Property-test the MC paper's theorem before you submit
 
 <!-- work-orders:begin (generated from portfolio.orders by the record step; edits inside this block are overwritten) -->
 ## Work orders
 
-_Generated 2026-12-12T03:50:10.448Z from the work-order store. Done means verified and recorded; the live view is GregLite._
+_Generated 2026-12-12T10:39:19.218Z from the work-order store. Done means verified and recorded; the live view is GregLite._
 
 **Project:** multiplicative-composition (Multiplicative Composition, research)
 
@@ -19,6 +19,12 @@ _Generated 2026-12-12T03:50:10.448Z from the work-order store. Done means verifi
 
 | Order | Project | State | Title | Updated |
 |---|---|---|---|---|
+| `wo-20261212-af647c30` | multiplicative-composition | dispatched | Greg did: Next step: Property-test the MC paper's theorem before you submit | 2026-12-12 |
+| `wo-20261212-7691c18e` | multiplicative-composition | drafted | Greg did: Next step: Property-test the MC paper's theorem before you submit | 2026-12-12 |
+| `wo-20261212-b56b8242` | multiplicative-composition | drafted | Greg did: Next step: Property-test the MC paper's theorem before you submit | 2026-12-12 |
+| `wo-20261212-17876241` | multiplicative-composition | drafted | Greg did: Next step: Property-test the MC paper's theorem before you submit | 2026-12-12 |
+| `wo-20261212-b6e2a0b4` | multiplicative-composition | drafted | Intention: Submit MC paper to arXiv econ.TH (blocked on endorsement code 4EWXUO). Submit MOIRÉ to cs. | 2026-12-12 |
+| `wo-20261212-1f3f5b57` | multiplicative-composition | drafted | Greg did: Next step: Property-test the MC paper's theorem before you submit | 2026-12-12 |
 | `wo-20261211-45c1c011` | multiplicative-composition | drafted | Greg did: Check whether R^0 and Phi-D overlap is just Sleep-EDF | 2026-12-11 |
 | `wo-20261211-aaec035d` | multiplicative-composition | drafted | Greg did: Let Hypothesis test whether your R proxy truly covaries with Phi | 2026-12-11 |
 | `wo-20261210-05880baa` | multiplicative-composition | drafted | Greg did: Find your arXiv endorser from the papers you already cite | 2026-12-10 |
@@ -43,13 +49,14 @@ None.
 
 ### Recently recorded (last 30 days)
 
+- 2026-12-12 `wo-20261212-a5f05459` **Greg did: Next step: Property-test the MC paper's theorem before you submit** (multiplicative-composition) — [duke-of-beans/multiplicative-composition#27](https://github.com/duke-of-beans/multiplicative-composition/pull/27) · merged, checks green
 - 2026-12-12 `wo-20261203-13c4c3bd` **Greg gets it himself: The list of formal propositions and equations in the MC paper draft** (multiplicative-composition) — [duke-of-beans/multiplicative-composition#14](https://github.com/duke-of-beans/multiplicative-composition/pull/14) · merged, checks green
 - 2026-12-12 `wo-20261203-71df9744` **Greg did: Property-test the MC paper's theorem before you submit** (multiplicative-composition) — [duke-of-beans/multiplicative-composition#13](https://github.com/duke-of-beans/multiplicative-composition/pull/13) · merged, checks green
 - 2026-12-12 `wo-20261204-b3921318` **Intention: Submit MC paper to arXiv econ.TH (blocked on endorsement code 4EWXUO). Submit MOIRÉ to cs.** (multiplicative-composition) — [duke-of-beans/multiplicative-composition#15](https://github.com/duke-of-beans/multiplicative-composition/pull/15) · merged, checks green
 - 2026-12-12 `wo-20261211-51a26a65` **MC: historical regimes backtest + learned simulator (does fixing the weakest component pay off?)** (multiplicative-composition) — [duke-of-beans/multiplicative-composition#18](https://github.com/duke-of-beans/multiplicative-composition/pull/18) · merged, checks green
 - 2026-12-12 `wo-20261211-ddf91d5b` **MC: machine-check Theorem 1 (unit invariance => power law) in Lean 4** (multiplicative-composition) — [duke-of-beans/multiplicative-composition#17](https://github.com/duke-of-beans/multiplicative-composition/pull/17) · merged, checks green
 
-<!-- work-orders:recorded wo-20261203-13c4c3bd wo-20261203-71df9744 wo-20261204-b3921318 wo-20261211-51a26a65 wo-20261211-ddf91d5b -->
+<!-- work-orders:recorded wo-20261203-13c4c3bd wo-20261203-71df9744 wo-20261204-b3921318 wo-20261211-51a26a65 wo-20261211-ddf91d5b wo-20261212-a5f05459 -->
 <!-- work-orders:end -->
 
 ## Current State
