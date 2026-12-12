@@ -1,0 +1,112 @@
+{
+ "prereg": "research/HVBP_FORWARD_PREREG.md (commit 477a54b; replication addendum 103a431)",
+ "generated": "2026-12-10",
+ "rule_year": "FY2019 HVBP (h_2019-04-04.zip)",
+ "tps_median": 36.271,
+ "hospitals_rule_year": 2484,
+ "flagged_rule_year": 3,
+ "flagged_share_of_top_half": 0.0024,
+ "outcome_windows": [
+  [
+   "MORT_30_AMI",
+   "07/01/2019",
+   "06/30/2022"
+  ],
+  [
+   "MORT_30_CABG",
+   "07/01/2019",
+   "06/30/2022"
+  ],
+  [
+   "MORT_30_COPD",
+   "07/01/2019",
+   "06/30/2022"
+  ],
+  [
+   "MORT_30_HF",
+   "07/01/2019",
+   "06/30/2022"
+  ],
+  [
+   "MORT_30_PN",
+   "07/01/2019",
+   "06/30/2022"
+  ],
+  [
+   "MORT_30_STK",
+   "07/01/2019",
+   "06/30/2022"
+  ]
+ ],
+ "baseline_windows": [
+  [
+   "MORT_30_AMI",
+   "07/01/2014",
+   "06/30/2017"
+  ],
+  [
+   "MORT_30_CABG",
+   "07/01/2014",
+   "06/30/2017"
+  ],
+  [
+   "MORT_30_COPD",
+   "07/01/2014",
+   "06/30/2017"
+  ],
+  [
+   "MORT_30_HF",
+   "07/01/2014",
+   "06/30/2017"
+  ],
+  [
+   "MORT_30_PN",
+   "07/01/2014",
+   "06/30/2017"
+  ],
+  [
+   "MORT_30_STK",
+   "07/01/2014",
+   "06/30/2017"
+  ]
+ ],
+ "matched_hospitals": 2375,
+ "matched_flagged": 3,
+ "primary": {
+  "n": 2375,
+  "coef_sd": 0.9642,
+  "se": 0.3242,
+  "p": 0.002937165605843659,
+  "ci95": [
+   0.3288,
+   1.5995
+  ],
+  "reading": "positive = flagged hospitals had higher later death rates than same-TPS peers (in SD units)"
+ },
+ "secondary_a_with_own_earlier_mortality": {
+  "n": 2375,
+  "coef_sd": 0.3727,
+  "se": 0.3667,
+  "p": 0.3094979049231681,
+  "base_mort_coef": 0.5029
+ },
+ "secondary_b_efficiency_zero": {
+  "n": 2375,
+  "flagged": 287,
+  "coef_sd": -0.1654,
+  "se": 0.0703,
+  "p": 0.018628901789651677
+ },
+ "plain": {
+  "top_half_flagged_mean_z": 1.565,
+  "top_half_unflagged_mean_z": -0.049,
+  "flagged_mean_tps": 46.96,
+  "unflagged_mean_tps": 45.85
+ },
+ "example_heart_failure_30day_death_rate_pct": {
+  "top_half_flagged": 13.3,
+  "n_flagged": 3,
+  "top_half_unflagged": 11.75,
+  "n_unflagged": 1166
+ }
+}
