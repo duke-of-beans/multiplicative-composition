@@ -1,0 +1,28 @@
+{
+ "prereg": "research/HVBP_FORWARD_PREREG.md addendum 2 (f138d4b)",
+ "generated": "2026-12-10",
+ "rows": 8833,
+ "hospitals": 2456,
+ "flagged_rows": 70,
+ "flagged_hospitals": 69,
+ "flagged_by_year": {
+  "2019": 3,
+  "2020": 3,
+  "2021": 3,
+  "2024": 61
+ },
+ "primary": {
+  "coef_sd": 0.4683,
+  "se": 0.0959,
+  "p": 1.0506515317216467e-06,
+  "ci95": [
+   0.2803,
+   0.6562
+  ]
+ },
+ "with_own_earlier_mortality": {
+  "coef_sd": 0.1323,
+  "se": 0.0819,
+  "p": 0.10615492922311626
+ }
+}

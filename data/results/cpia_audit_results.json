@@ -1,0 +1,256 @@
+{
+ "source": "World Bank CPIA (API source 31), 16 criteria, 1-6 scale",
+ "generated": "2026-12-10",
+ "country_years": 2270,
+ "countries": 127,
+ "years": [
+  2005,
+  2024
+ ],
+ "irai_vs_mean16_corr": 0.9959,
+ "hidden_zero_rule": "average of 16 criteria >= 3.5 (the upper half of IDA countries) while at least one criterion <= 2.0",
+ "mean16_ge_3_5": 612,
+ "hidden_zero_country_years": 16,
+ "hidden_zero_examples": [
+  {
+   "country": "Grenada",
+   "year": 2013,
+   "mean16": 3.59,
+   "min16": 2.0,
+   "weakest": "debt policy"
+  },
+  {
+   "country": "Grenada",
+   "year": 2014,
+   "mean16": 3.53,
+   "min16": 2.0,
+   "weakest": "debt policy"
+  },
+  {
+   "country": "Cambodia",
+   "year": 2022,
+   "mean16": 3.5,
+   "min16": 2.0,
+   "weakest": "transparency, accountability, corruption"
+  },
+  {
+   "country": "Cambodia",
+   "year": 2023,
+   "mean16": 3.5,
+   "min16": 2.0,
+   "weakest": "transparency, accountability, corruption"
+  },
+  {
+   "country": "Cambodia",
+   "year": 2024,
+   "mean16": 3.5,
+   "min16": 2.0,
+   "weakest": "transparency, accountability, corruption"
+  },
+  {
+   "country": "Maldives",
+   "year": 2008,
+   "mean16": 3.5,
+   "min16": 2.0,
+   "weakest": "fiscal policy"
+  },
+  {
+   "country": "Pakistan",
+   "year": 2005,
+   "mean16": 3.53,
+   "min16": 2.0,
+   "weakest": "gender equality"
+  },
+  {
+   "country": "Pakistan",
+   "year": 2006,
+   "mean16": 3.5,
+   "min16": 2.0,
+   "weakest": "gender equality"
+  },
+  {
+   "country": "Uganda",
+   "year": 2012,
+   "mean16": 3.62,
+   "min16": 2.0,
+   "weakest": "transparency, accountability, corruption"
+  },
+  {
+   "country": "Uganda",
+   "year": 2013,
+   "mean16": 3.62,
+   "min16": 2.0,
+   "weakest": "transparency, accountability, corruption"
+  },
+  {
+   "country": "Uganda",
+   "year": 2014,
+   "mean16": 3.66,
+   "min16": 2.0,
+   "weakest": "transparency, accountability, corruption"
+  },
+  {
+   "country": "Uganda",
+   "year": 2015,
+   "mean16": 3.66,
+   "min16": 2.0,
+   "weakest": "transparency, accountability, corruption"
+  },
+  {
+   "country": "Uganda",
+   "year": 2016,
+   "mean16": 3.53,
+   "min16": 2.0,
+   "weakest": "transparency, accountability, corruption"
+  },
+  {
+   "country": "Uganda",
+   "year": 2017,
+   "mean16": 3.53,
+   "min16": 2.0,
+   "weakest": "transparency, accountability, corruption"
+  },
+  {
+   "country": "Uzbekistan",
+   "year": 2017,
+   "mean16": 3.53,
+   "min16": 2.0,
+   "weakest": "transparency, accountability, corruption"
+  }
+ ],
+ "weakest_criterion_counts_in_hidden_zeros": {
+  "transparency, accountability, corruption": 10,
+  "debt policy": 2,
+  "gender equality": 2,
+  "fiscal policy": 1,
+  "social protection": 1
+ },
+ "rank_reversals": {
+  "note": "pairs of countries in the same year where the average ranks A above B but the geometric mean ranks B above A",
+  "share_of_pairs": 0.0119,
+  "pairs": 1518
+ },
+ "corr_mean_geo": 0.9988,
+ "corr_mean_min": 0.811,
+ "forward_validation": [
+  {
+   "outcome": "growth5",
+   "added": "min16_z",
+   "n": 1680,
+   "countries": 122,
+   "mean16": {
+    "coef": 0.0311,
+    "p": 0.01576455741813554
+   },
+   "added_term": {
+    "coef": 0.0045,
+    "se": 0.0128,
+    "p": 0.7287430281124873
+   },
+   "r2_average_only": 0.1045,
+   "r2_with_added": 0.1048
+  },
+  {
+   "outcome": "growth5",
+   "added": "gap_z",
+   "n": 1680,
+   "countries": 122,
+   "mean16": {
+    "coef": 0.0359,
+    "p": 8.397978765284054e-05
+   },
+   "added_term": {
+    "coef": 0.0058,
+    "se": 0.0087,
+    "p": 0.5024419781109222
+   },
+   "r2_average_only": 0.1045,
+   "r2_with_added": 0.1058
+  },
+  {
+   "outcome": "u5_change5",
+   "added": "min16_z",
+   "n": 1694,
+   "countries": 123,
+   "mean16": {
+    "coef": -0.0199,
+    "p": 0.21443852972768285
+   },
+   "added_term": {
+    "coef": 0.01,
+    "se": 0.014,
+    "p": 0.4738510339439831
+   },
+   "r2_average_only": 0.1102,
+   "r2_with_added": 0.1123
+  },
+  {
+   "outcome": "u5_change5",
+   "added": "gap_z",
+   "n": 1694,
+   "countries": 123,
+   "mean16": {
+    "coef": -0.0164,
+    "p": 0.0955104929199966
+   },
+   "added_term": {
+    "coef": -0.013,
+    "se": 0.009,
+    "p": 0.15127479133315763
+   },
+   "r2_average_only": 0.1102,
+   "r2_with_added": 0.1175
+  },
+  {
+   "outcome": "battle5",
+   "added": "min16_z",
+   "n": 2234,
+   "countries": 127,
+   "mean16": {
+    "coef": -0.137,
+    "p": 0.0014504376831232745
+   },
+   "added_term": {
+    "coef": 0.107,
+    "se": 0.0384,
+    "p": 0.005386584827820673
+   },
+   "r2_average_only": 0.1167,
+   "r2_with_added": 0.1331
+  },
+  {
+   "outcome": "battle5",
+   "added": "gap_z",
+   "n": 2234,
+   "countries": 127,
+   "mean16": {
+    "coef": -0.0773,
+    "p": 0.024845354705165947
+   },
+   "added_term": {
+    "coef": -0.0957,
+    "se": 0.0261,
+    "p": 0.00024270098867807332
+   },
+   "r2_average_only": 0.1167,
+   "r2_with_added": 0.147
+  }
+ ],
+ "forward_note": "Coefficients per standard deviation. growth5 = 5-year log GDP per person growth (higher better); u5_change5 = 5-year log change in under-5 mortality (lower better); battle5 = any battle deaths in the next 5 years (lower better). MC predicts: holding the average fixed, a higher minimum helps (growth up, mortality and conflict down), and a larger gap hurts. Year fixed effects; standard errors clustered by country.",
+ "plain_comparison": {
+  "hidden_zero": {
+   "n": 16,
+   "growth5": 0.079,
+   "u5_change5": -0.1198,
+   "battle5": 0.1875,
+   "mean16": 3.557
+  },
+  "no_weak_criterion": {
+   "n": 448,
+   "growth5": 0.1309,
+   "u5_change5": -0.1761,
+   "battle5": 0.2812,
+   "mean16": 3.732
+  }
+ }
+}
