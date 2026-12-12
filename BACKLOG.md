@@ -107,6 +107,10 @@ Source: research/UNIT_INVARIANCE_THEOREM.md
 - [x] Regenerated paper1_v2.docx via pandoc — 2026-07-07
 
 ## P1 — HIRM × MC Integration
+- [x] R refit on G7 (17 recordings, 9 people, local): R_obs is clipped at 1.0 in 73.9% of epochs, so "R exponent ~ 0" is a measurement artifact. Permutation entropy lifts aware-vs-non-aware detection from AUC 0.893 to 0.933 (leave-one-person-out, right sign, stable in all 9). Self-comparison measures (self-prediction, self-similarity) are highest in deep sleep. research/HIRM_R_REFIT.md — 2026-12-10
+- [ ] R refit on the full public Sleep-EDF set (153 recordings) on G7
+- [ ] Is permutation entropy self-reference or differentiation? Test its part not explained by Phi and D; look for self-reference at seconds-to-minutes time scales
+- [ ] D_eff takes a negative coefficient whenever Phi is in the model (Phi-D correlation 0.81): investigate
 - [x] Run Paper 4 additive audit on Sleep-EDF data — 94,182 epochs, mult beats add 82.9% vs 80.1% — 2026-07-07 (caveat 2026-11-29: with rank scaling it is 80.04% vs 80.09%; the lead depends on min-max scaling — data/prototypes/results/SLEEP_EDF_AUDIT_RECOMPUTE.md)
 - [x] Identify "hidden zero" epochs — 2,023 found (2.1%), concentrated in N2 light sleep — 2026-07-07
 - [x] R independence analysis: Cohen's d = -0.020 (zero), optimal exponent = 0, Φ-D r=0.822 — 2026-07-07
