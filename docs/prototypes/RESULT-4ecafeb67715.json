@@ -1,0 +1,29 @@
+{
+  "ran": true,
+  "result": "Of 25 properties derived from papers/paper1/paper_v2.tex (2000 random trials each), 22 pass and 3 fail: the theorem, zero-collapse, monotonicity, scale/homogeneity and ordinal statements hold with no counterexample, and harmonic mean/CES rho<0/min() were all refuted as unit-invariant. The 3 failures are in the O-Ring section prose: 'f/x_i is decreasing' is false for alpha_i>1 (counterexample alpha=1.0308, x=1.0446), 'largest marginal at smallest x_i' is false for unequal alphas (x=(0.8196,1.0557), alpha=(1.1651,1.6617); correct form is smallest x_i/alpha_i), and the worked example f(8,7,9,2,6)=5.53 recomputes to 5.7059 (marginals 0.5706/0.1268 vs stated 0.553/0.123; the 4.5x ratio is right).",
+  "data": "Synthetic random inputs (x in [0.01,100], alpha in [-3,3], N<=6, seed 20261203) against the formal statements in papers/paper1/paper_v2.tex; plus the paper's own numeric example. Hypothesis not installed, so a numpy-only seeded harness was used.",
+  "not_run_because": null,
+  "next": [
+    {
+      "task": "Fix the three passages in papers/paper1/paper_v2.tex (restrict the decreasing f/x_i claim to alpha_i<1, say 'smallest x_i/alpha_i', correct 5.53 to 5.71 and the marginals to 0.571/0.127) and rerun mc_property_tests.py with --strict.",
+      "why": "These are concrete errors a reviewer could find, and the rerun confirms 25/25.",
+      "obvious": true,
+      "repo": "duke-of-beans/multiplicative-composition",
+      "needs_david": null
+    },
+    {
+      "task": "Extend the harness to the propositions in papers/paper2/paper2_v1.tex (volume factorization, axiom recovery) and papers/paper3/paper3_v1.tex (Zero-Collapse, O-Ring Inversion).",
+      "why": "Papers 2 and 3 state further formal results that have not been sampled.",
+      "obvious": true,
+      "repo": "duke-of-beans/multiplicative-composition",
+      "needs_david": null
+    },
+    {
+      "task": "Port the generators to Hypothesis for shrinking and wire the suite into .github/workflows/gate.yml.",
+      "why": "Proper shrinking gives minimal counterexamples and CI would catch regressions when the draft is edited.",
+      "obvious": false,
+      "repo": "duke-of-beans/multiplicative-composition",
+      "needs_david": null
+    }
+  ]
+}
