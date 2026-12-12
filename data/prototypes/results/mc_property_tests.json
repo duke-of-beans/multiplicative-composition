@@ -1,0 +1,353 @@
+{
+  "trials": 2000,
+  "seed": 20261203,
+  "passed": 22,
+  "failed": 3,
+  "results": [
+    {
+      "id": "T1a",
+      "ref": "Thm 1, Ax 1",
+      "statement": "k*prod x_i^a_i satisfies unit invariance with phi(lam)=prod lam_i^a_i",
+      "kind": "universal",
+      "status": "PASS",
+      "trials": 2000,
+      "violations": 0,
+      "counterexample": null
+    },
+    {
+      "id": "T1b",
+      "ref": "Thm 1 proof, eq. multcauchyN",
+      "statement": "F(lam*x) = F(lam) F(x) for F = f/f(1) (multiplicative Cauchy equation)",
+      "kind": "universal",
+      "status": "PASS",
+      "trials": 2000,
+      "violations": 0,
+      "counterexample": null
+    },
+    {
+      "id": "T1c",
+      "ref": "Thm 1, Ax 3",
+      "statement": "alpha_i > 0 => f strictly increasing in x_i",
+      "kind": "universal",
+      "status": "PASS",
+      "trials": 2000,
+      "violations": 0,
+      "counterexample": null
+    },
+    {
+      "id": "T1d",
+      "ref": "Thm 1, Ax 3 (converse)",
+      "statement": "alpha_i <= 0 => f is NOT strictly increasing in x_i (so necessity forces alpha_i > 0)",
+      "kind": "universal",
+      "status": "PASS",
+      "trials": 2000,
+      "violations": 0,
+      "counterexample": null
+    },
+    {
+      "id": "A2",
+      "ref": "Ax 2 (continuity on the interior)",
+      "statement": "relative perturbation delta of x moves f by at most (sum|a_i|+1)*2*delta",
+      "kind": "universal",
+      "status": "PASS",
+      "trials": 2000,
+      "violations": 0,
+      "counterexample": null
+    },
+    {
+      "id": "Z1",
+      "ref": "Cor zero-collapse",
+      "statement": "alpha>0: for every eta there is delta with x_i<delta => f<eta (explicit delta from the proof)",
+      "kind": "universal",
+      "status": "PASS",
+      "trials": 2000,
+      "violations": 0,
+      "counterexample": null
+    },
+    {
+      "id": "Z2",
+      "ref": "Cor zero-collapse",
+      "statement": "alpha>0: f along x_i = 10^-k, k=1..12 is strictly decreasing, and f(x_i=1e-12) < f(x_i=1e-1)",
+      "kind": "universal",
+      "status": "PASS",
+      "trials": 2000,
+      "violations": 0,
+      "counterexample": null
+    },
+    {
+      "id": "Z3",
+      "ref": "Sec 2.5 'Without necessity'",
+      "statement": "alpha_i < 0 => f diverges as x_i -> 0 (zero-collapse fails)",
+      "kind": "universal",
+      "status": "PASS",
+      "trials": 2000,
+      "violations": 0,
+      "counterexample": null
+    },
+    {
+      "id": "Z4",
+      "ref": "Sec 2.6 CES list, rho<=0",
+      "statement": "CES with rho<0: f(x_i=eps) <= a_i^(1/rho)*eps -> 0 (zero-collapse), checked at eps=1e-6, 1e-12",
+      "kind": "universal",
+      "status": "PASS",
+      "trials": 2000,
+      "violations": 0,
+      "counterexample": null
+    },
+    {
+      "id": "Z5",
+      "ref": "Sec 2.6 CES list, 0<rho<=1",
+      "statement": "CES with 0<rho<=1: f stays strictly positive with one input at 0 (no zero-collapse)",
+      "kind": "universal",
+      "status": "PASS",
+      "trials": 2000,
+      "violations": 0,
+      "counterexample": null
+    },
+    {
+      "id": "M1",
+      "ref": "Sec 2.5 'Without unit invariance'",
+      "statement": "CES rho<0 is strictly increasing in each input (satisfies the necessity axiom)",
+      "kind": "universal",
+      "status": "PASS",
+      "trials": 2000,
+      "violations": 0,
+      "counterexample": null
+    },
+    {
+      "id": "M2",
+      "ref": "Sec 2.7 ordinal form",
+      "statement": "weighted geometric mean ranking is unchanged by any per-dimension change of units",
+      "kind": "universal",
+      "status": "PASS",
+      "trials": 2000,
+      "violations": 0,
+      "counterexample": null
+    },
+    {
+      "id": "S1",
+      "ref": "Sec 2.4 table row 'Homogeneity of degree alpha'",
+      "statement": "f(c*x) = c^(sum a_i) f(x) for a common scale c",
+      "kind": "universal",
+      "status": "PASS",
+      "trials": 2000,
+      "violations": 0,
+      "counterexample": null
+    },
+    {
+      "id": "S2",
+      "ref": "Thm 1 / Sec 2.4 table row 'Separability derived'",
+      "statement": "contribution of x_i does not depend on x_j: f(xi',xj')f(xi,xj) = f(xi',xj)f(xi,xj')",
+      "kind": "universal",
+      "status": "PASS",
+      "trials": 2000,
+      "violations": 0,
+      "counterexample": null
+    },
+    {
+      "id": "R1",
+      "ref": "Sec 2.4 table row 5",
+      "statement": "harmonic mean violates unit invariance",
+      "kind": "refutation",
+      "status": "PASS",
+      "trials": 2000,
+      "violations": 2000,
+      "counterexample": {
+        "case": {
+          "x": [
+            0.5421,
+            0.8904
+          ],
+          "y": [
+            0.8177,
+            0.6273
+          ],
+          "lam": [
+            0.878,
+            1.1802
+          ]
+        },
+        "detail": "ratio at x=0.972236, at y=1.02679"
+      }
+    },
+    {
+      "id": "R2",
+      "ref": "Sec 2.4 table row 5",
+      "statement": "CES with rho<0 violates unit invariance",
+      "kind": "refutation",
+      "status": "PASS",
+      "trials": 2000,
+      "violations": 2000,
+      "counterexample": {
+        "case": {
+          "x": [
+            1.9002,
+            2.4247
+          ],
+          "y": [
+            0.8889,
+            1.4222
+          ],
+          "lam": [
+            0.9162,
+            1.3578
+          ],
+          "a": [
+            0.3257,
+            0.6743
+          ],
+          "rho": -3.938
+        },
+        "detail": "rho=-3.94 ratio at x=1.02147, at y=0.967602"
+      }
+    },
+    {
+      "id": "R3",
+      "ref": "Sec 2.4 table row 5",
+      "statement": "min() violates unit invariance",
+      "kind": "refutation",
+      "status": "PASS",
+      "trials": 2000,
+      "violations": 1355,
+      "counterexample": {
+        "case": {
+          "x": [
+            0.9161,
+            1.0808
+          ],
+          "y": [
+            2.7776,
+            1.1341
+          ],
+          "lam": [
+            0.7201,
+            0.4546
+          ]
+        },
+        "detail": "ratio at x=0.536269, at y=0.454556"
+      }
+    },
+    {
+      "id": "O1",
+      "ref": "eq. (marginal)",
+      "statement": "df/dx_i = alpha_i f / x_i (central finite difference)",
+      "kind": "universal",
+      "status": "PASS",
+      "trials": 2000,
+      "violations": 0,
+      "counterexample": null
+    },
+    {
+      "id": "O2",
+      "ref": "Sec 1.1 contribution 3",
+      "statement": "ratio of marginals = (a_i/x_i)/(a_j/x_j)",
+      "kind": "universal",
+      "status": "PASS",
+      "trials": 2000,
+      "violations": 0,
+      "counterexample": null
+    },
+    {
+      "id": "O3",
+      "ref": "Sec 5.2, 'f/x_i is a decreasing function of x_i'",
+      "statement": "(as written, for any alpha_i>0 allowed by Thm 1) f/x_i decreasing in x_i",
+      "kind": "universal",
+      "status": "FAIL",
+      "trials": 2000,
+      "violations": 1353,
+      "counterexample": {
+        "case": {
+          "x": [
+            1.0446
+          ],
+          "i": 0,
+          "u": 0.0239,
+          "a": [
+            1.0308
+          ]
+        },
+        "detail": "alpha_i=1.03"
+      }
+    },
+    {
+      "id": "O4",
+      "ref": "Sec 5.2, concavity claim",
+      "statement": "alpha_i < 1 => d2f/dx_i2 < 0 (second finite difference)",
+      "kind": "universal",
+      "status": "PASS",
+      "trials": 2000,
+      "violations": 0,
+      "counterexample": null
+    },
+    {
+      "id": "O5",
+      "ref": "Sec 5.2 'invest in the weakest first' (equal exponents)",
+      "statement": "equal alphas: argmax_i df/dx_i = argmin_i x_i",
+      "kind": "universal",
+      "status": "PASS",
+      "trials": 2000,
+      "violations": 0,
+      "counterexample": null
+    },
+    {
+      "id": "O6",
+      "ref": "Sec 5.6 last sentence / Sec 5.4 'smallest alpha-weighted value'",
+      "statement": "(as written) unequal alphas: argmax_i df/dx_i = argmin_i x_i",
+      "kind": "universal",
+      "status": "FAIL",
+      "trials": 2000,
+      "violations": 469,
+      "counterexample": {
+        "case": {
+          "x": [
+            0.8196,
+            1.0557
+          ],
+          "a": [
+            1.1651,
+            1.6617
+          ]
+        },
+        "detail": "argmax marginal=1 argmin x=0"
+      }
+    },
+    {
+      "id": "O7",
+      "ref": "Sec 1.1 contribution 3 ('weakest relative to its weight')",
+      "statement": "unequal alphas: argmax_i df/dx_i = argmin_i x_i/alpha_i",
+      "kind": "universal",
+      "status": "PASS",
+      "trials": 2000,
+      "violations": 0,
+      "counterexample": null
+    },
+    {
+      "id": "O8",
+      "ref": "Sec 5.5 numeric illustration",
+      "statement": "x=(8,7,9,2,6), a_i=0.2: f=5.53, df/dx_4=0.553, df/dx_3=0.123, ratio 4.5 (single deterministic case)",
+      "kind": "universal",
+      "status": "FAIL",
+      "trials": 1,
+      "violations": 1,
+      "counterexample": {
+        "case": {
+          "x": [
+            8.0,
+            7.0,
+            9.0,
+            2.0,
+            6.0
+          ],
+          "a": [
+            0.2,
+            0.2,
+            0.2,
+            0.2,
+            0.2
+          ]
+        },
+        "detail": "recomputed f=5.7059, df/dx_4=0.5706, df/dx_3=0.1268, ratio=4.500"
+      }
+    }
+  ]
+}

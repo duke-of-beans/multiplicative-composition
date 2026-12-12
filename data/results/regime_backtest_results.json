@@ -1,0 +1,612 @@
+{
+ "generated": "2026-12-10",
+ "source": "V-Dem country-year (vdemdata, data/vdem.RData)",
+ "components": {
+  "v2x_freexp_altinf": "expression",
+  "v2x_frassoc_thick": "association",
+  "v2x_suffr": "suffrage",
+  "v2xel_frefair": "clean elections",
+  "v2x_elecoff": "elected officials"
+ },
+ "floor_0.05": {
+  "windows": 4817,
+  "countries": 201,
+  "years": [
+   1790,
+   2010
+  ],
+  "horse_race": [
+   {
+    "outcome": "growth",
+    "country_fixed_effects": false,
+    "n": 3604,
+    "countries": 172,
+    "dA_z": {
+     "coef": 0.0114,
+     "se": 0.012,
+     "p": 0.340670620372749
+    },
+    "dM_z": {
+     "coef": -0.0026,
+     "se": 0.0123,
+     "p": 0.8312914860831362
+    },
+    "r2_additive_only": 0.2214,
+    "r2_multiplicative_only": 0.2212,
+    "r2_both": 0.2214
+   },
+   {
+    "outcome": "growth",
+    "country_fixed_effects": true,
+    "n": 3604,
+    "countries": 172,
+    "dA_z": {
+     "coef": 0.0046,
+     "se": 0.0141,
+     "p": 0.7440593471750279
+    },
+    "dM_z": {
+     "coef": 0.0079,
+     "se": 0.0148,
+     "p": 0.5922986838075861
+    },
+    "r2_additive_only": 0.3735,
+    "r2_multiplicative_only": 0.3736,
+    "r2_both": 0.3736
+   },
+   {
+    "outcome": "dlife",
+    "country_fixed_effects": false,
+    "n": 3950,
+    "countries": 172,
+    "dA_z": {
+     "coef": 0.2495,
+     "se": 0.2598,
+     "p": 0.3368117893671274
+    },
+    "dM_z": {
+     "coef": -0.2381,
+     "se": 0.2537,
+     "p": 0.34809516267397
+    },
+    "r2_additive_only": 0.2523,
+    "r2_multiplicative_only": 0.2523,
+    "r2_both": 0.2525
+   },
+   {
+    "outcome": "dlife",
+    "country_fixed_effects": true,
+    "n": 3950,
+    "countries": 172,
+    "dA_z": {
+     "coef": 0.1496,
+     "se": 0.2846,
+     "p": 0.5992465436502072
+    },
+    "dM_z": {
+     "coef": -0.1401,
+     "se": 0.284,
+     "p": 0.6218686030931448
+    },
+    "r2_additive_only": 0.3489,
+    "r2_multiplicative_only": 0.3489,
+    "r2_both": 0.349
+   }
+  ],
+  "post_1945": [
+   {
+    "outcome": "growth",
+    "country_fixed_effects": true,
+    "n": 1835,
+    "countries": 172,
+    "dA_z": {
+     "coef": -0.0279,
+     "se": 0.0237,
+     "p": 0.23976098778867005
+    },
+    "dM_z": {
+     "coef": 0.0367,
+     "se": 0.0257,
+     "p": 0.15353725138788746
+    },
+    "r2_additive_only": 0.4461,
+    "r2_multiplicative_only": 0.4467,
+    "r2_both": 0.4474
+   },
+   {
+    "outcome": "dlife",
+    "country_fixed_effects": true,
+    "n": 2179,
+    "countries": 172,
+    "dA_z": {
+     "coef": -0.3278,
+     "se": 0.351,
+     "p": 0.3503759991747021
+    },
+    "dM_z": {
+     "coef": 0.2957,
+     "se": 0.3674,
+     "p": 0.42098049210632005
+    },
+    "r2_additive_only": 0.3936,
+    "r2_multiplicative_only": 0.3935,
+    "r2_both": 0.3942
+   }
+  ]
+ },
+ "level_race": [
+  {
+   "outcome": "growth",
+   "country_fixed_effects": false,
+   "n": 3604,
+   "corr_A_M": 0.978,
+   "mean_gap": 0.062,
+   "A_z": {
+    "coef": -0.0,
+    "se": 0.0282,
+    "p": 0.9993910239300798
+   },
+   "M_z": {
+    "coef": 0.0132,
+    "se": 0.0268,
+    "p": 0.6237901571566045
+   }
+  },
+  {
+   "outcome": "growth",
+   "country_fixed_effects": true,
+   "n": 3604,
+   "corr_A_M": 0.978,
+   "mean_gap": 0.062,
+   "A_z": {
+    "coef": -0.0088,
+    "se": 0.0411,
+    "p": 0.8296631320476626
+   },
+   "M_z": {
+    "coef": 0.0358,
+    "se": 0.0413,
+    "p": 0.386838159050099
+   }
+  },
+  {
+   "outcome": "dlife",
+   "country_fixed_effects": false,
+   "n": 3950,
+   "corr_A_M": 0.979,
+   "mean_gap": 0.061,
+   "A_z": {
+    "coef": 0.3588,
+    "se": 0.4196,
+    "p": 0.39258330484598514
+   },
+   "M_z": {
+    "coef": 0.1214,
+    "se": 0.4025,
+    "p": 0.7628935599795941
+   }
+  },
+  {
+   "outcome": "dlife",
+   "country_fixed_effects": true,
+   "n": 3950,
+   "corr_A_M": 0.979,
+   "mean_gap": 0.061,
+   "A_z": {
+    "coef": -0.0262,
+    "se": 0.604,
+    "p": 0.9654127570822321
+   },
+   "M_z": {
+    "coef": 0.3269,
+    "se": 0.6051,
+    "p": 0.5889821223638994
+   }
+  },
+  {
+   "outcome": "war_onset",
+   "country_fixed_effects": false,
+   "n": 2526,
+   "corr_A_M": 0.974,
+   "mean_gap": 0.072,
+   "A_z": {
+    "coef": -0.155,
+    "se": 0.0589,
+    "p": 0.0084723108154361
+   },
+   "M_z": {
+    "coef": 0.1338,
+    "se": 0.0629,
+    "p": 0.03348094618287198
+   }
+  },
+  {
+   "outcome": "war_onset",
+   "country_fixed_effects": true,
+   "n": 2526,
+   "corr_A_M": 0.974,
+   "mean_gap": 0.072,
+   "A_z": {
+    "coef": -0.1056,
+    "se": 0.0644,
+    "p": 0.10101722861046845
+   },
+   "M_z": {
+    "coef": 0.0861,
+    "se": 0.0688,
+    "p": 0.21088978752635568
+   }
+  }
+ ],
+ "power_check": [
+  {
+   "outcome": "growth",
+   "corr_dA_dM": 0.966,
+   "dA_z_alone": {
+    "coef": 0.0122,
+    "se": 0.0039,
+    "p": 0.0017710817146887666
+   },
+   "dM_z_alone": {
+    "coef": 0.0124,
+    "se": 0.0041,
+    "p": 0.002464278204411613
+   }
+  },
+  {
+   "outcome": "dlife",
+   "corr_dA_dM": 0.966,
+   "dA_z_alone": {
+    "coef": 0.0152,
+    "se": 0.0734,
+    "p": 0.8354159103865276
+   },
+   "dM_z_alone": {
+    "coef": 0.005,
+    "se": 0.0733,
+    "p": 0.9459623403155961
+   }
+  },
+  {
+   "outcome": "war_onset",
+   "corr_dA_dM": 0.97,
+   "dA_z_alone": {
+    "coef": -0.0033,
+    "se": 0.006,
+    "p": 0.5763036097370925
+   },
+   "dM_z_alone": {
+    "coef": -0.0008,
+    "se": 0.0069,
+    "p": 0.9080000461526317
+   }
+  }
+ ],
+ "civil_war_onset_horse_race": {
+  "outcome": "war_onset",
+  "country_fixed_effects": false,
+  "n": 2526,
+  "countries": 163,
+  "dA_z": {
+   "coef": -0.0577,
+   "se": 0.0258,
+   "p": 0.025416430824528935
+  },
+  "dM_z": {
+   "coef": 0.0552,
+   "se": 0.0281,
+   "p": 0.04931872716088013
+  },
+  "r2_additive_only": 0.0488,
+  "r2_multiplicative_only": 0.0486,
+  "r2_both": 0.0512
+ },
+ "plain_comparison": [
+  {
+   "outcome": "growth",
+   "windows_with_gain_ge_0_10": 1070,
+   "weakest_first_windows": 339,
+   "strongest_first_windows": 46,
+   "mean_weakest_first": 0.1782,
+   "mean_strongest_first": 0.1265,
+   "matched_difference": -0.083,
+   "matched_ci95": [
+    -0.2191,
+    0.1186
+   ],
+   "matched_cells": 8
+  },
+  {
+   "outcome": "dlife",
+   "windows_with_gain_ge_0_10": 1150,
+   "weakest_first_windows": 366,
+   "strongest_first_windows": 54,
+   "mean_weakest_first": 3.0595,
+   "mean_strongest_first": 3.9556,
+   "matched_difference": -2.1842,
+   "matched_ci95": [
+    -4.4833,
+    0.7843
+   ],
+   "matched_cells": 7
+  }
+ ],
+ "simulator": {
+  "n": 3749,
+  "countries": 188,
+  "budget_total_component_points": 0.15,
+  "learned_model_out_of_sample_r2": 0.1843,
+  "learned_model_mean_10yr_log_growth": {
+   "even": 0.13054,
+   "strongest": 0.14292,
+   "weakest": 0.14429
+  },
+  "learned_weakest_minus_strongest": 0.00137,
+  "learned_weakest_minus_even": 0.01375,
+  "additive_linear_model_mean_10yr_log_growth": {
+   "even": 0.14361,
+   "strongest": 0.14062,
+   "weakest": 0.14756
+  },
+  "note": "10-year log growth; 0.01 = about 1 percent more GDP per person after 10 years. Predictive model, not causal."
+ },
+ "most_common_weakest_component": {
+  "suffrage": 1795,
+  "clean elections": 1573,
+  "elected officials": 696,
+  "association": 483,
+  "expression": 270
+ },
+ "floor_0.01": {
+  "windows": 4817,
+  "countries": 201,
+  "years": [
+   1790,
+   2010
+  ],
+  "horse_race": [
+   {
+    "outcome": "growth",
+    "country_fixed_effects": false,
+    "n": 3604,
+    "countries": 172,
+    "dA_z": {
+     "coef": 0.0174,
+     "se": 0.0084,
+     "p": 0.03842970367459299
+    },
+    "dM_z": {
+     "coef": -0.009,
+     "se": 0.0086,
+     "p": 0.2944477928710947
+    },
+    "r2_additive_only": 0.2213,
+    "r2_multiplicative_only": 0.2208,
+    "r2_both": 0.2215
+   },
+   {
+    "outcome": "growth",
+    "country_fixed_effects": true,
+    "n": 3604,
+    "countries": 172,
+    "dA_z": {
+     "coef": 0.0121,
+     "se": 0.0097,
+     "p": 0.21198337022568625
+    },
+    "dM_z": {
+     "coef": 0.0003,
+     "se": 0.0103,
+     "p": 0.9784067361787395
+    },
+    "r2_additive_only": 0.3737,
+    "r2_multiplicative_only": 0.3734,
+    "r2_both": 0.3737
+   },
+   {
+    "outcome": "dlife",
+    "country_fixed_effects": false,
+    "n": 3950,
+    "countries": 172,
+    "dA_z": {
+     "coef": 0.2752,
+     "se": 0.181,
+     "p": 0.12841317066659136
+    },
+    "dM_z": {
+     "coef": -0.2684,
+     "se": 0.1715,
+     "p": 0.11750452343512648
+    },
+    "r2_additive_only": 0.252,
+    "r2_multiplicative_only": 0.2519,
+    "r2_both": 0.2525
+   },
+   {
+    "outcome": "dlife",
+    "country_fixed_effects": true,
+    "n": 3950,
+    "countries": 172,
+    "dA_z": {
+     "coef": 0.166,
+     "se": 0.1987,
+     "p": 0.4035696974553098
+    },
+    "dM_z": {
+     "coef": -0.1566,
+     "se": 0.1959,
+     "p": 0.42397328841537596
+    },
+    "r2_additive_only": 0.3487,
+    "r2_multiplicative_only": 0.3486,
+    "r2_both": 0.3488
+   }
+  ],
+  "post_1945": [
+   {
+    "outcome": "growth",
+    "country_fixed_effects": true,
+    "n": 1835,
+    "countries": 172,
+    "dA_z": {
+     "coef": -0.0098,
+     "se": 0.0176,
+     "p": 0.5777218737513179
+    },
+    "dM_z": {
+     "coef": 0.0196,
+     "se": 0.0204,
+     "p": 0.3374375706119176
+    },
+    "r2_additive_only": 0.4451,
+    "r2_multiplicative_only": 0.4456,
+    "r2_both": 0.4458
+   },
+   {
+    "outcome": "dlife",
+    "country_fixed_effects": true,
+    "n": 2179,
+    "countries": 172,
+    "dA_z": {
+     "coef": -0.1814,
+     "se": 0.2274,
+     "p": 0.4249140191523826
+    },
+    "dM_z": {
+     "coef": 0.1525,
+     "se": 0.2525,
+     "p": 0.546014282507997
+    },
+    "r2_additive_only": 0.3935,
+    "r2_multiplicative_only": 0.3934,
+    "r2_both": 0.3938
+   }
+  ]
+ },
+ "floor_0.1": {
+  "windows": 4817,
+  "countries": 201,
+  "years": [
+   1790,
+   2010
+  ],
+  "horse_race": [
+   {
+    "outcome": "growth",
+    "country_fixed_effects": false,
+    "n": 3604,
+    "countries": 172,
+    "dA_z": {
+     "coef": 0.0119,
+     "se": 0.0145,
+     "p": 0.41170420208671
+    },
+    "dM_z": {
+     "coef": -0.0035,
+     "se": 0.0147,
+     "p": 0.8108058760692711
+    },
+    "r2_additive_only": 0.2225,
+    "r2_multiplicative_only": 0.2224,
+    "r2_both": 0.2225
+   },
+   {
+    "outcome": "growth",
+    "country_fixed_effects": true,
+    "n": 3604,
+    "countries": 172,
+    "dA_z": {
+     "coef": 0.0092,
+     "se": 0.0173,
+     "p": 0.5967179103567624
+    },
+    "dM_z": {
+     "coef": 0.0031,
+     "se": 0.0179,
+     "p": 0.8628070407082055
+    },
+    "r2_additive_only": 0.3737,
+    "r2_multiplicative_only": 0.3736,
+    "r2_both": 0.3737
+   },
+   {
+    "outcome": "dlife",
+    "country_fixed_effects": false,
+    "n": 3950,
+    "countries": 172,
+    "dA_z": {
+     "coef": 0.1624,
+     "se": 0.3025,
+     "p": 0.5913397823736484
+    },
+    "dM_z": {
+     "coef": -0.153,
+     "se": 0.3018,
+     "p": 0.6122375097207016
+    },
+    "r2_additive_only": 0.254,
+    "r2_multiplicative_only": 0.254,
+    "r2_both": 0.2541
+   },
+   {
+    "outcome": "dlife",
+    "country_fixed_effects": true,
+    "n": 3950,
+    "countries": 172,
+    "dA_z": {
+     "coef": 0.1169,
+     "se": 0.3334,
+     "p": 0.7257591354310682
+    },
+    "dM_z": {
+     "coef": -0.1088,
+     "se": 0.3387,
+     "p": 0.7480962065730936
+    },
+    "r2_additive_only": 0.3498,
+    "r2_multiplicative_only": 0.3498,
+    "r2_both": 0.3499
+   }
+  ],
+  "post_1945": [
+   {
+    "outcome": "growth",
+    "country_fixed_effects": true,
+    "n": 1835,
+    "countries": 172,
+    "dA_z": {
+     "coef": -0.0183,
+     "se": 0.0281,
+     "p": 0.514905932386562
+    },
+    "dM_z": {
+     "coef": 0.0254,
+     "se": 0.0293,
+     "p": 0.3853702462520989
+    },
+    "r2_additive_only": 0.4467,
+    "r2_multiplicative_only": 0.4469,
+    "r2_both": 0.447
+   },
+   {
+    "outcome": "dlife",
+    "country_fixed_effects": true,
+    "n": 2179,
+    "countries": 172,
+    "dA_z": {
+     "coef": -0.4223,
+     "se": 0.3953,
+     "p": 0.2854330666712672
+    },
+    "dM_z": {
+     "coef": 0.3763,
+     "se": 0.4015,
+     "p": 0.3486296309961946
+    },
+    "r2_additive_only": 0.3943,
+    "r2_multiplicative_only": 0.3942,
+    "r2_both": 0.3948
+   }
+  ]
+ }
+}
