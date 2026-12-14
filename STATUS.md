@@ -1,11 +1,11 @@
 # Multiplicative-Composition — STATUS
-Last Updated: 2026-12-12
-Last Recorded: wo-20261212-a5f05459 — Greg did: Next step: Property-test the MC paper's theorem before you submit
+Last Updated: 2026-12-14
+Last Recorded: wo-20261212-af647c30 — Greg did: Next step: Property-test the MC paper's theorem before you submit
 
 <!-- work-orders:begin (generated from portfolio.orders by the record step; edits inside this block are overwritten) -->
 ## Work orders
 
-_Generated 2026-12-12T10:39:19.218Z from the work-order store. Done means verified and recorded; the live view is GregLite._
+_Generated 2026-12-14T20:01:26.212Z from the work-order store. Done means verified and recorded; the live view is GregLite._
 
 **Project:** multiplicative-composition (Multiplicative Composition, research)
 
@@ -19,7 +19,11 @@ _Generated 2026-12-12T10:39:19.218Z from the work-order store. Done means verifi
 
 | Order | Project | State | Title | Updated |
 |---|---|---|---|---|
-| `wo-20261212-af647c30` | multiplicative-composition | dispatched | Greg did: Next step: Property-test the MC paper's theorem before you submit | 2026-12-12 |
+| `wo-20261214-1c6e5313` | multiplicative-composition | drafted | Greg gets it himself: What label or outcome does the Sleep-EDF additive audit predict, and does the data keep stage labels? | 2026-12-14 |
+| `wo-20261214-f77e5ca9` | multiplicative-composition | drafted | Greg did: Does your Φ-alone result just detect sleep stage? | 2026-12-14 |
+| `wo-20261214-28c5ec14` | multiplicative-composition | drafted | Prototype for a pitch: Fuzz the MC theorem where your audit found exponent zero | 2026-12-14 |
+| `wo-20261213-373337ca` | multiplicative-composition | drafted | Greg did: Run your additive audit on your own fleet's failures | 2026-12-13 |
+| `wo-20261213-189a5bf0` | multiplicative-composition | drafted | Prototype for a pitch: Draft the arXiv endorsement ask with a shortlist of likely endorsers | 2026-12-13 |
 | `wo-20261212-7691c18e` | multiplicative-composition | drafted | Greg did: Next step: Property-test the MC paper's theorem before you submit | 2026-12-12 |
 | `wo-20261212-b56b8242` | multiplicative-composition | drafted | Greg did: Next step: Property-test the MC paper's theorem before you submit | 2026-12-12 |
 | `wo-20261212-17876241` | multiplicative-composition | drafted | Greg did: Next step: Property-test the MC paper's theorem before you submit | 2026-12-12 |
@@ -33,11 +37,6 @@ _Generated 2026-12-12T10:39:19.218Z from the work-order store. Done means verifi
 | `wo-20261209-b08fe576` | multiplicative-composition | drafted | Greg gets it himself: Where the MOIRÉ draft and notes live | 2026-12-09 |
 | `wo-20261209-c0a58898` | multiplicative-composition | drafted | Greg gets it himself: The Sleep-EDF raw files or cached epochs behind the 94K audit | 2026-12-09 |
 | `wo-20261208-02e7b0dc` | multiplicative-composition | drafted | Greg gets it himself: The path to the per-epoch Phi, D and R feature table behind the 94K Sleep-EDF audit | 2026-12-08 |
-| `wo-20261205-cbdd9445` | multiplicative-composition | drafted | Greg did: Prove 'R^0 is inert' in Lean while the paper waits on endorsement | 2026-12-05 |
-| `wo-20261204-a49368d7` | multiplicative-composition | drafted | Prototype for a pitch: Test permutation-entropy replacements for R on one subject first | 2026-12-04 |
-| `wo-20261204-02988127` | multiplicative-composition | drafted | Greg did: Is 'multiplicative beats additive' just Φ squared in disguise? | 2026-12-04 |
-| `wo-20261204-83f09ebe` | multiplicative-composition | drafted | Prototype for a pitch: Don't wait on the endorsement code: get the MC paper a citable home now | 2026-12-04 |
-| `wo-20261204-2e89a659` | multiplicative-composition | drafted | Greg gets it himself: The path to the MOIRÉ cs.CR draft | 2026-12-04 |
 
 ### Receipts
 
@@ -49,6 +48,7 @@ None.
 
 ### Recently recorded (last 30 days)
 
+- 2026-12-14 `wo-20261212-af647c30` **Greg did: Next step: Property-test the MC paper's theorem before you submit** (multiplicative-composition) — [duke-of-beans/multiplicative-composition#28](https://github.com/duke-of-beans/multiplicative-composition/pull/28) · merged, checks green; not watched: the order named no monitors (G8), so real use was not checked
 - 2026-12-12 `wo-20261212-a5f05459` **Greg did: Next step: Property-test the MC paper's theorem before you submit** (multiplicative-composition) — [duke-of-beans/multiplicative-composition#27](https://github.com/duke-of-beans/multiplicative-composition/pull/27) · merged, checks green
 - 2026-12-12 `wo-20261203-13c4c3bd` **Greg gets it himself: The list of formal propositions and equations in the MC paper draft** (multiplicative-composition) — [duke-of-beans/multiplicative-composition#14](https://github.com/duke-of-beans/multiplicative-composition/pull/14) · merged, checks green
 - 2026-12-12 `wo-20261203-71df9744` **Greg did: Property-test the MC paper's theorem before you submit** (multiplicative-composition) — [duke-of-beans/multiplicative-composition#13](https://github.com/duke-of-beans/multiplicative-composition/pull/13) · merged, checks green
@@ -56,7 +56,7 @@ None.
 - 2026-12-12 `wo-20261211-51a26a65` **MC: historical regimes backtest + learned simulator (does fixing the weakest component pay off?)** (multiplicative-composition) — [duke-of-beans/multiplicative-composition#18](https://github.com/duke-of-beans/multiplicative-composition/pull/18) · merged, checks green
 - 2026-12-12 `wo-20261211-ddf91d5b` **MC: machine-check Theorem 1 (unit invariance => power law) in Lean 4** (multiplicative-composition) — [duke-of-beans/multiplicative-composition#17](https://github.com/duke-of-beans/multiplicative-composition/pull/17) · merged, checks green
 
-<!-- work-orders:recorded wo-20261203-13c4c3bd wo-20261203-71df9744 wo-20261204-b3921318 wo-20261211-51a26a65 wo-20261211-ddf91d5b wo-20261212-a5f05459 -->
+<!-- work-orders:recorded wo-20261203-13c4c3bd wo-20261203-71df9744 wo-20261204-b3921318 wo-20261211-51a26a65 wo-20261211-ddf91d5b wo-20261212-a5f05459 wo-20261212-af647c30 -->
 <!-- work-orders:end -->
 
 ## Current State
