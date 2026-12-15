@@ -1,5 +1,10 @@
 # Multiplicative-Composition — CHANGELOG
 
+## 2026-12-15
+- `tools/arxiv_preflight/`: offline arXiv upload preflight (14 checks, 15 tests pass). On `paper_v2.tex`: 13 pass, 1 fail — abstract is 3192 plain characters against arXiv's 1920-character metadata field
+- `research/ARXIV_ENDORSEMENT_ASK.md`: endorsement mechanics, shortlist from the paper's own bibliography, ready-to-send email (nothing sent)
+- `docs/next-steps/2026-12-15-multiplicative-composition.md`: 1665-character candidate for the arXiv abstract field, open with David
+
 ## 2026-06-25
 - MC paper completed: 28 pages, uniqueness proof (Aczél), 10 datasets (127K+ obs), O-Ring inversion
 - MOIRÉ paper hardened: 9p → 22p, 3 theorems (detection bound, convergence, probing-deterrence)
