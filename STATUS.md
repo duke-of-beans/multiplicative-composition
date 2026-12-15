@@ -1,11 +1,11 @@
 # Multiplicative-Composition — STATUS
-Last Updated: 2026-12-14
-Last Recorded: wo-20261212-af647c30 — Greg did: Next step: Property-test the MC paper's theorem before you submit
+Last Updated: 2026-12-15
+Last Recorded: wo-20261212-b6e2a0b4 — Intention: Submit MC paper to arXiv econ.TH (blocked on endorsement code 4EWXUO). Submit MOIRÉ to cs.
 
 <!-- work-orders:begin (generated from portfolio.orders by the record step; edits inside this block are overwritten) -->
 ## Work orders
 
-_Generated 2026-12-14T20:01:26.212Z from the work-order store. Done means verified and recorded; the live view is GregLite._
+_Generated 2026-12-15T13:38:54.914Z from the work-order store. Done means verified and recorded; the live view is GregLite._
 
 **Project:** multiplicative-composition (Multiplicative Composition, research)
 
@@ -19,6 +19,7 @@ _Generated 2026-12-14T20:01:26.212Z from the work-order store. Done means verifi
 
 | Order | Project | State | Title | Updated |
 |---|---|---|---|---|
+| `wo-20261214-f735a1ba` | multiplicative-composition | drafted | Greg did: Formalize the MC theorem's core in Lean before you ask for endorsement | 2026-12-14 |
 | `wo-20261214-1c6e5313` | multiplicative-composition | drafted | Greg gets it himself: What label or outcome does the Sleep-EDF additive audit predict, and does the data keep stage labels? | 2026-12-14 |
 | `wo-20261214-f77e5ca9` | multiplicative-composition | drafted | Greg did: Does your Φ-alone result just detect sleep stage? | 2026-12-14 |
 | `wo-20261214-28c5ec14` | multiplicative-composition | drafted | Prototype for a pitch: Fuzz the MC theorem where your audit found exponent zero | 2026-12-14 |
@@ -27,7 +28,6 @@ _Generated 2026-12-14T20:01:26.212Z from the work-order store. Done means verifi
 | `wo-20261212-7691c18e` | multiplicative-composition | drafted | Greg did: Next step: Property-test the MC paper's theorem before you submit | 2026-12-12 |
 | `wo-20261212-b56b8242` | multiplicative-composition | drafted | Greg did: Next step: Property-test the MC paper's theorem before you submit | 2026-12-12 |
 | `wo-20261212-17876241` | multiplicative-composition | drafted | Greg did: Next step: Property-test the MC paper's theorem before you submit | 2026-12-12 |
-| `wo-20261212-b6e2a0b4` | multiplicative-composition | drafted | Intention: Submit MC paper to arXiv econ.TH (blocked on endorsement code 4EWXUO). Submit MOIRÉ to cs. | 2026-12-12 |
 | `wo-20261212-1f3f5b57` | multiplicative-composition | drafted | Greg did: Next step: Property-test the MC paper's theorem before you submit | 2026-12-12 |
 | `wo-20261211-45c1c011` | multiplicative-composition | drafted | Greg did: Check whether R^0 and Phi-D overlap is just Sleep-EDF | 2026-12-11 |
 | `wo-20261211-aaec035d` | multiplicative-composition | drafted | Greg did: Let Hypothesis test whether your R proxy truly covaries with Phi | 2026-12-11 |
@@ -36,7 +36,6 @@ _Generated 2026-12-14T20:01:26.212Z from the work-order store. Done means verifi
 | `wo-20261210-8d18969c` | multiplicative-composition | drafted | Greg gets it himself: Which language and file hold the multiplicative-composition scoring function, and any existing tests | 2026-12-10 |
 | `wo-20261209-b08fe576` | multiplicative-composition | drafted | Greg gets it himself: Where the MOIRÉ draft and notes live | 2026-12-09 |
 | `wo-20261209-c0a58898` | multiplicative-composition | drafted | Greg gets it himself: The Sleep-EDF raw files or cached epochs behind the 94K audit | 2026-12-09 |
-| `wo-20261208-02e7b0dc` | multiplicative-composition | drafted | Greg gets it himself: The path to the per-epoch Phi, D and R feature table behind the 94K Sleep-EDF audit | 2026-12-08 |
 
 ### Receipts
 
@@ -48,6 +47,7 @@ None.
 
 ### Recently recorded (last 30 days)
 
+- 2026-12-15 `wo-20261212-b6e2a0b4` **Intention: Submit MC paper to arXiv econ.TH (blocked on endorsement code 4EWXUO). Submit MOIRÉ to cs.** (multiplicative-composition) — [duke-of-beans/multiplicative-composition#31](https://github.com/duke-of-beans/multiplicative-composition/pull/31) · merged, checks green; not watched: the order named no monitors (G8), so real use was not checked
 - 2026-12-14 `wo-20261212-af647c30` **Greg did: Next step: Property-test the MC paper's theorem before you submit** (multiplicative-composition) — [duke-of-beans/multiplicative-composition#28](https://github.com/duke-of-beans/multiplicative-composition/pull/28) · merged, checks green; not watched: the order named no monitors (G8), so real use was not checked
 - 2026-12-12 `wo-20261212-a5f05459` **Greg did: Next step: Property-test the MC paper's theorem before you submit** (multiplicative-composition) — [duke-of-beans/multiplicative-composition#27](https://github.com/duke-of-beans/multiplicative-composition/pull/27) · merged, checks green
 - 2026-12-12 `wo-20261203-13c4c3bd` **Greg gets it himself: The list of formal propositions and equations in the MC paper draft** (multiplicative-composition) — [duke-of-beans/multiplicative-composition#14](https://github.com/duke-of-beans/multiplicative-composition/pull/14) · merged, checks green
@@ -56,7 +56,7 @@ None.
 - 2026-12-12 `wo-20261211-51a26a65` **MC: historical regimes backtest + learned simulator (does fixing the weakest component pay off?)** (multiplicative-composition) — [duke-of-beans/multiplicative-composition#18](https://github.com/duke-of-beans/multiplicative-composition/pull/18) · merged, checks green
 - 2026-12-12 `wo-20261211-ddf91d5b` **MC: machine-check Theorem 1 (unit invariance => power law) in Lean 4** (multiplicative-composition) — [duke-of-beans/multiplicative-composition#17](https://github.com/duke-of-beans/multiplicative-composition/pull/17) · merged, checks green
 
-<!-- work-orders:recorded wo-20261203-13c4c3bd wo-20261203-71df9744 wo-20261204-b3921318 wo-20261211-51a26a65 wo-20261211-ddf91d5b wo-20261212-a5f05459 wo-20261212-af647c30 -->
+<!-- work-orders:recorded wo-20261203-13c4c3bd wo-20261203-71df9744 wo-20261204-b3921318 wo-20261211-51a26a65 wo-20261211-ddf91d5b wo-20261212-a5f05459 wo-20261212-af647c30 wo-20261212-b6e2a0b4 -->
 <!-- work-orders:end -->
 
 ## Current State
