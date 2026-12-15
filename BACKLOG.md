@@ -32,6 +32,9 @@ Context: chat of 2026-12-10 on reading the MC scalar as a projection ("shadow") 
 ## P0 — arXiv Submission
 - [ ] Get arXiv endorsement for econ.TH (code 4EWXUO, target Pitz & Ferraz)
   - Pitz: thomas.pitz@hochschule-rhein-waal.de | Ferraz: vinicius@singularity.inc | either alone suffices | hook: coalition feasibility as non-substitutable dimension
+  - 2026-12-15: endorsement mechanics, shortlist and the ready-to-send email written up in research/ARXIV_ENDORSEMENT_ASK.md; sending is David's (draft, nothing sent)
+- [ ] Shorten the arXiv metadata abstract to <= 1920 plain characters (paper abstract is 3192) — 1665-character candidate in docs/next-steps/2026-12-15-multiplicative-composition.md, needs David's approval
+- [ ] Run tools/arxiv_preflight/preflight.py on paper_v2.tex before every upload; wire into CI
 - [ ] Submit Paper 1 v2 (paper_v2.tex) — reframed as law, 9 independent derivations — HOLD until Axiom Revision above lands (2026-11-12)
 - [ ] Submit Paper 2 v1 (paper2_v1.tex) — information geometry, companion paper
 - [ ] Update davidkirsch.me research page with arXiv links
