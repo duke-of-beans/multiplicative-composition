@@ -1,11 +1,11 @@
 # Multiplicative-Composition — STATUS
 Last Updated: 2026-12-18
-Last Recorded: wo-20261218-b46d35fe — Greg gets it himself: Which MC paper claims are theorems or axioms and which are empirical
+Last Recorded: wo-20261218-beb132f5 — Greg gets it himself: Which MC paper claims are formally stated as theorems, and where the source file lives
 
 <!-- work-orders:begin (generated from portfolio.orders by the record step; edits inside this block are overwritten) -->
 ## Work orders
 
-_Generated 2026-12-18T01:06:04.252Z from the work-order store. Done means verified and recorded; the live view is GregLite._
+_Generated 2026-12-18T04:13:13.022Z from the work-order store. Done means verified and recorded; the live view is GregLite._
 
 **Project:** multiplicative-composition (Multiplicative Composition, research)
 
@@ -49,6 +49,7 @@ None.
 
 ### Recently recorded (last 30 days)
 
+- 2026-12-18 `wo-20261218-beb132f5` **Greg gets it himself: Which MC paper claims are formally stated as theorems, and where the source file lives** (multiplicative-composition) — [duke-of-beans/multiplicative-composition#35](https://github.com/duke-of-beans/multiplicative-composition/pull/35) · merged, checks green
 - 2026-12-18 `wo-20261218-b46d35fe` **Greg gets it himself: Which MC paper claims are theorems or axioms and which are empirical** (multiplicative-composition) — [duke-of-beans/multiplicative-composition#33](https://github.com/duke-of-beans/multiplicative-composition/pull/33) · merged, checks green
 - 2026-12-15 `wo-20261212-b6e2a0b4` **Intention: Submit MC paper to arXiv econ.TH (blocked on endorsement code 4EWXUO). Submit MOIRÉ to cs.** (multiplicative-composition) — [duke-of-beans/multiplicative-composition#31](https://github.com/duke-of-beans/multiplicative-composition/pull/31) · merged, checks green; not watched: the order named no monitors (G8), so real use was not checked
 - 2026-12-14 `wo-20261212-af647c30` **Greg did: Next step: Property-test the MC paper's theorem before you submit** (multiplicative-composition) — [duke-of-beans/multiplicative-composition#28](https://github.com/duke-of-beans/multiplicative-composition/pull/28) · merged, checks green; not watched: the order named no monitors (G8), so real use was not checked
@@ -59,7 +60,7 @@ None.
 - 2026-12-12 `wo-20261211-51a26a65` **MC: historical regimes backtest + learned simulator (does fixing the weakest component pay off?)** (multiplicative-composition) — [duke-of-beans/multiplicative-composition#18](https://github.com/duke-of-beans/multiplicative-composition/pull/18) · merged, checks green
 - 2026-12-12 `wo-20261211-ddf91d5b` **MC: machine-check Theorem 1 (unit invariance => power law) in Lean 4** (multiplicative-composition) — [duke-of-beans/multiplicative-composition#17](https://github.com/duke-of-beans/multiplicative-composition/pull/17) · merged, checks green
 
-<!-- work-orders:recorded wo-20261203-13c4c3bd wo-20261203-71df9744 wo-20261204-b3921318 wo-20261211-51a26a65 wo-20261211-ddf91d5b wo-20261212-a5f05459 wo-20261212-af647c30 wo-20261212-b6e2a0b4 wo-20261218-b46d35fe -->
+<!-- work-orders:recorded wo-20261203-13c4c3bd wo-20261203-71df9744 wo-20261204-b3921318 wo-20261211-51a26a65 wo-20261211-ddf91d5b wo-20261212-a5f05459 wo-20261212-af647c30 wo-20261212-b6e2a0b4 wo-20261218-b46d35fe wo-20261218-beb132f5 -->
 <!-- work-orders:end -->
 
 ## Current State
