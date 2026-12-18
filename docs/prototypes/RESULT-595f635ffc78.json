@@ -1,0 +1,11 @@
+{
+  "ran": false,
+  "result": "The MC paper's Theorem 1 is already formalized in lean/MC/Basic.lean (6 results, no sorry, Lean 4.36.0 + Mathlib, compiled 2026-12-10), so no new Lean file was written. Theorem 2 (ordinal form) and Proposition 3 (CES) are the unformalized ones.",
+  "data": "lean/MC/Basic.lean, lean/README.md, lean/lean-toolchain (read and grepped only)",
+  "not_run_because": "lean, lake and elan are not installed in this sandbox and installs are denied, so nothing was compiled and the 4.37.1 pin was not tested.",
+  "next": [
+    {"task": "Bump lean/lean-toolchain to v4.37.1, update Mathlib, run lake build on the fleet Lean machine", "why": "Confirms the existing proof survives the stable pin before any release-candidate talk.", "obvious": true, "repo": "silentampersand/mc", "needs_david": null},
+    {"task": "Formalize Proposition 3 (CES classification) in lean/MC/", "why": "It is the next claim in UNIT_INVARIANCE_THEOREM.md without a machine check.", "obvious": false, "repo": "silentampersand/mc", "needs_david": null},
+    {"task": "Add a CI job running lake build in lean/", "why": "Keeps the paper's formal claims checked on every change.", "obvious": false, "repo": "silentampersand/mc", "needs_david": null}
+  ]
+}
