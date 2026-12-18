@@ -72,6 +72,32 @@ class TestResidual(unittest.TestCase):
         self.assertGreater(pdr.cv_accuracy(X, y, k=5), 0.75)
 
 
+class TestGroupedFolds(unittest.TestCase):
+    def test_groups_never_straddle_train_and_test(self):
+        rng = np.random.default_rng(2)
+        groups = np.repeat(np.arange(20), 40)
+        y = rng.integers(0, 2, 800)
+        X = np.column_stack([y + 0.5 * rng.standard_normal(800), rng.standard_normal(800)])
+        self.assertGreater(pdr.cv_accuracy(X, y, k=5, groups=groups), 0.75)
+        # every epoch is scored exactly once, so accuracy is a multiple of 1/n
+        acc = pdr.cv_accuracy(X, y, k=5, groups=groups)
+        self.assertAlmostEqual(acc * 800, round(acc * 800))
+
+    def test_analyse_epochs_reports_by_recording(self):
+        rng = np.random.default_rng(4)
+        level = np.tile([5, 4, 2, 1, 0], 400)
+        groups = np.repeat(np.arange(20), 100)
+        phi = 6.0 + 3.0 * level + rng.standard_normal(2000)
+        d = 0.45 + 0.035 * level + 0.01 * rng.standard_normal(2000)
+        out = pdr.analyse_epochs(phi, d, level, groups=groups)
+        self.assertEqual(out["n_groups"], 20)
+        self.assertEqual(set(out["cv10_accuracy_pct_by_recording"]), set(out["cv10_accuracy_pct"]))
+
+    def test_too_few_groups_raises(self):
+        with self.assertRaises(ValueError):
+            pdr.cv_accuracy(np.zeros((20, 1)), np.zeros(20, int), k=10, groups=np.repeat(np.arange(4), 5))
+
+
 class TestCsvMode(unittest.TestCase):
     def _write_batch(self, root):
         rng = np.random.default_rng(11)
