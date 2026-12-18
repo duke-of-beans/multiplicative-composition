@@ -20,12 +20,15 @@ repo JSONs).
 
 ## What the data allowed
 
-The per-epoch Sleep-EDF CSVs are **not in this repo**. `glob **/*.csv` returns
-nothing and `git log --all -- '*.csv'` is empty; the existing recompute script
-points at an external `HIRM/Empirical/Results/Sleep_EDF_Batch` directory. So the
-full exponent refit and the 10-fold accuracy were not run here. The numbers
-below come from the published summary outputs (`--from-audit`), not from a
-fresh pass over epochs.
+The per-epoch Sleep-EDF CSVs are **not in this repo**, but the fleet's HIRM
+checkout has them at `Empirical/Results/Sleep_EDF_Batch` (17 files, 94,182
+epochs). The full `--csv-dir` run has now been done on that batch and saved to
+`data/results/phi_d_residual_full.json`. Direct results: 91,082 classified
+epochs; residual-D Cohen's d **-0.606** (raw D +0.968); both exponent fits at
+the grid corner Phi=2.0, D=0.2; 10-fold logistic accuracy **92.05%** for
+Phi+D vs **86.56%** for Phi alone (+5.49 pp), with the linear residual-D model
+identical to the base by construction. The moment decomposition below remains
+the summary-level cross-check.
 
 ## Finding from the published outputs
 
@@ -78,9 +81,10 @@ python3 -m unittest -v test_phi_d_residual.py
 
 ## What I would do next
 
-1. Run `--csv-dir` on the real 94,182-epoch batch and replace the aggregate
-   estimates with the direct epoch-level exponent refit and 10-fold accuracy.
-2. If the direct refit agrees, decide whether HIRM keeps D at all, or allows a
-   signed/conditional D term (the residual association is negative, not zero).
+1. Add a signed/conditional D term behind a flag and re-run the 10-fold
+   accuracy; the direct run shows D helps (+5.49 pp) only when its coefficient
+   is allowed to be negative, which the positive-exponent form forbids.
+2. Repeat the 10-fold comparison with folds grouped by subject/recording, since
+   random epoch folds can overstate D's added value.
 3. Test the same residualisation on a replacement R proxy, since R is pinned at
    its clip and cannot be judged while that normalisation is in place.

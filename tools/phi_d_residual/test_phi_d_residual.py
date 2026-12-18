@@ -1,4 +1,6 @@
+import csv
 import math
+import tempfile
 import unittest
 from pathlib import Path
 
@@ -68,6 +70,52 @@ class TestResidual(unittest.TestCase):
         X = np.column_stack([y + 0.5 * rng.standard_normal(800),
                              y + 0.5 * rng.standard_normal(800)])
         self.assertGreater(pdr.cv_accuracy(X, y, k=5), 0.75)
+
+
+class TestCsvMode(unittest.TestCase):
+    def _write_batch(self, root):
+        rng = np.random.default_rng(11)
+        stages = ["Sleep stage W", "Sleep stage R", "Sleep stage 1",
+                  "Sleep stage 2", "Sleep stage 3", "Sleep stage 4"]
+        levels = [5, 4, 3, 2, 1, 0]
+        with open(Path(root) / "S000_R1.csv", "w", newline="") as fh:
+            writer = csv.writer(fh)
+            writer.writerow(["time", "C", "Phi", "R_obs", "R_theory", "D_eff",
+                             "sigma", "stage", "subject", "recording"])
+            for stage, level in zip(stages, levels):
+                phi = 6.0 + 3.0 * level + rng.standard_normal(150)
+                d = 0.45 + 0.035 * level + 0.01 * rng.standard_normal(150)
+                for i in range(150):
+                    writer.writerow([i, 1.0, phi[i], 1.0, 3.0, d[i], 0.5,
+                                     stage, 0, 1])
+            writer.writerow([0, 1.0, 1.0, 1.0, 3.0, 0.5, 0.5,
+                             "Movement time", 0, 1])
+            writer.writerow([0, 1.0, 1.0, 1.0, 3.0, 0.5, 0.5,
+                             "Sleep stage ?", 0, 1])
+
+    def test_load_epochs_skips_unlabelled_rows(self):
+        with tempfile.TemporaryDirectory() as root:
+            self._write_batch(root)
+            phi, d, level = pdr.load_epochs(root)
+        self.assertEqual(len(phi), 900)
+        self.assertEqual(len(level), 900)
+        self.assertEqual(sorted(set(level.tolist())), [0, 1, 2, 3, 4, 5])
+
+    def test_analyse_epochs_uses_excluded_stage_one(self):
+        with tempfile.TemporaryDirectory() as root:
+            self._write_batch(root)
+            phi, d, level = pdr.load_epochs(root)
+            out = pdr.analyse_epochs(phi, d, level)
+        self.assertEqual(out["n_epochs"], 900)
+        self.assertEqual(out["n_classified"], 750)
+        self.assertAlmostEqual(out["phi_d_pearson_residual_linear"], 0.0, places=10)
+        self.assertIn("base_Phi_D", out["exponent_fit"])
+        self.assertEqual(set(out["cv10_accuracy_pct"]),
+                         {"multiplicative_base", "multiplicative_residual_log",
+                          "additive_base", "additive_residual_linear", "phi_only"})
+        for acc in out["cv10_accuracy_pct"].values():
+            self.assertGreaterEqual(acc, 0.0)
+            self.assertLessEqual(acc, 100.0)
 
 
 class TestFromAudit(unittest.TestCase):

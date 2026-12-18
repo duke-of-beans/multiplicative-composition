@@ -1,0 +1,35 @@
+{
+  "n_epochs": 94182,
+  "n_classified": 91082,
+  "n_conscious": 71002,
+  "n_unconscious": 20080,
+  "phi_d_pearson_all": 0.8220018509456483,
+  "phi_d_pearson_labelled": 0.8285444539952975,
+  "d_on_phi_linear_slope": 0.009379878952073267,
+  "phi_d_pearson_residual_linear": -5.762721116870321e-15,
+  "phi_logd_pearson_residual_log": -5.06466174671549e-15,
+  "cohens_d": {
+    "Phi": 1.876972492227606,
+    "D_eff": 0.9677925205254271,
+    "D_eff_residual_linear": -0.6061484880487052
+  },
+  "exponent_fit": {
+    "base_Phi_D": {
+      "phi_exponent": 2.0,
+      "d_exponent": 0.2,
+      "spearman_vs_stage": 0.6842115194744267
+    },
+    "residual_Phi_D": {
+      "phi_exponent": 2.0,
+      "d_exponent": 0.2,
+      "spearman_vs_stage": 0.6840379071040092
+    }
+  },
+  "cv10_accuracy_pct": {
+    "multiplicative_base": 92.05441250741092,
+    "multiplicative_residual_log": 92.05221668386729,
+    "additive_base": 91.88094244746492,
+    "additive_residual_linear": 91.88643200632397,
+    "phi_only": 86.55826617772996
+  }
+}

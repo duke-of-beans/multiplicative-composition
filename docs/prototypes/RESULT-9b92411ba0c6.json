@@ -1,0 +1,29 @@
+{
+  "ran": true,
+  "result": "Direct run on all 94,182 Sleep-EDF epochs (91,082 classified; 17 recordings): the residual-D exponent refit still lands on the audit grid corner Phi=2.0, D=0.2, and residualising D on Phi flips its conscious-vs-unconscious Cohen's d from +0.968 to -0.606. 10-fold logistic accuracy is 92.05% for Phi+D versus 86.56% for Phi alone (+5.49 pp), while the residual-D model is 92.05% (identical by construction), so D carries real information but only with a signed coefficient, not a positive exponent.",
+  "data": "HIRM Sleep_EDF_Batch CSVs (S000_R1..S008_R1, 17 files, 94,182 epochs) at duke-of-beans/HIRM-Hierarchical-Information-Reality-Model-/Empirical/Results/Sleep_EDF_Batch; full JSON output saved to data/results/phi_d_residual_full.json",
+  "not_run_because": null,
+  "next": [
+    {
+      "task": "Add a signed/conditional D term behind a flag and re-run the 10-fold accuracy.",
+      "why": "The direct run shows D improves accuracy by 5.49 pp only when its coefficient is allowed to be negative.",
+      "obvious": true,
+      "repo": "duke-of-beans/multiplicative-composition",
+      "needs_david": null
+    },
+    {
+      "task": "Repeat the 10-fold comparison with folds grouped by subject/recording rather than by epoch.",
+      "why": "Random epoch folds can overstate D's added value because epochs from the same recording are correlated.",
+      "obvious": true,
+      "repo": "duke-of-beans/multiplicative-composition",
+      "needs_david": null
+    },
+    {
+      "task": "Test a replacement R proxy measured away from the 1.0 ceiling.",
+      "why": "R_obs is clipped at 1.0 in 70.4% of epochs, so its factor cannot be judged while that normalisation stands.",
+      "obvious": false,
+      "repo": "duke-of-beans/multiplicative-composition",
+      "needs_david": null
+    }
+  ]
+}
