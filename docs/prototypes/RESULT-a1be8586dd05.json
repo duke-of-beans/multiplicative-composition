@@ -1,0 +1,15 @@
+{
+  "ran": false,
+  "result": null,
+  "data": "lean/ project (lean/lean-toolchain pins leanprover/lean4:v4.36.0; target pin v4.37.1 untested)",
+  "not_run_because": "lean, lake and elan are not on PATH in this sandbox and installs are denied, so nothing was compiled and the 4.37.1 pin was not tested.",
+  "next": [
+    {
+      "task": "Bump lean/lean-toolchain to leanprover/lean4:v4.37.1, update the mathlib rev in lean/lakefile, and run `lake build` on a machine with elan installed.",
+      "why": "This is the only way to know whether the real lean/ project compiles on the new releases.",
+      "obvious": true,
+      "repo": "duke-of-beans/multiplicative-composition",
+      "needs_david": "Needs a machine or CI runner with elan/lean/lake installed; the sandbox cannot install them."
+    }
+  ]
+}
