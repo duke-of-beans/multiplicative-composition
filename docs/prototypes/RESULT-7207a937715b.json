@@ -1,0 +1,29 @@
+{
+  "ran": true,
+  "result": "From the published Sleep-EDF audit outputs (n=94,182), the Phi-D r=0.822 is mostly within-stage (implied within-stage r=0.849; 72.1% of D's variance is shared with Phi). After partialling Phi, D's conscious-vs-unconscious effect reverses from Cohen's d +0.968 to -0.626 (standardised residual d -1.185; still -0.575 at the most favourable within-r of 0.822), so D retains no positive independent effect and the audit's positive-exponent grid keeps D at its 0.2 floor, i.e. C collapses to Phi^2. Per-epoch CSVs are not in this repo, so this is a moment decomposition of the summary outputs, not a direct epoch-level exponent or 10-fold refit.",
+  "data": "data/prototypes/results/sleep_edf_audit_faithful_recompute.json (n=94,182; Phi-D r=0.8220; Cohen's d Phi=1.877, D=0.968), data/results/hirm_r_refit_results.json (per-stage Phi/D means, 37,677-epoch R-refit subset), and data/prototypes/reported_sleep_edf_audit.json (audit exponents Phi=2.0, D=0.2). No per-epoch CSVs exist in the repo.",
+  "not_run_because": null,
+  "next": [
+    {
+      "task": "Run tools/phi_d_residual/phi_d_residual.py --csv-dir on the real Sleep_EDF_Batch (94,182 epochs) and replace the aggregate estimates with the direct residual-D exponent refit and 10-fold accuracy.",
+      "why": "The per-epoch CSVs are not in this repo, so the exponent and 10-fold numbers are still estimated rather than measured.",
+      "obvious": true,
+      "repo": "duke-of-beans/multiplicative-composition",
+      "needs_david": null
+    },
+    {
+      "task": "Decide whether HIRM should keep D as a separate factor or allow a signed/conditional D term, given that the post-Phi association is negative rather than zero.",
+      "why": "The residual effect is not zero but negative, so simply dropping D would discard a real reverse signal.",
+      "obvious": false,
+      "repo": "duke-of-beans/multiplicative-composition",
+      "needs_david": null
+    },
+    {
+      "task": "Test the same residualisation with a replacement R proxy measured away from the 1.0 ceiling.",
+      "why": "R_obs is clipped at 1.0 in more than 70% of epochs, so R cannot be judged while that normalisation stands.",
+      "obvious": false,
+      "repo": "duke-of-beans/multiplicative-composition",
+      "needs_david": null
+    }
+  ]
+}
