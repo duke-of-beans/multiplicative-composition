@@ -59,8 +59,9 @@ def ols_residual(y, x):
     return resid, coef
 
 
-def load_epochs(csv_dir):
-    phi, d, stage = [], [], []
+def load_epochs(csv_dir, return_groups=False):
+    """return_groups adds a 4th array: the source file (recording) of each epoch."""
+    phi, d, stage, grp = [], [], [], []
     files = sorted(Path(csv_dir).glob("S[0-9]*_R*.csv"))
     if not files:
         raise SystemExit("no S[0-9]*_R*.csv under %s" % csv_dir)
@@ -72,7 +73,9 @@ def load_epochs(csv_dir):
                 phi.append(float(row["Phi"]))
                 d.append(float(row["D_eff"]))
                 stage.append(LEVEL[row["stage"]])
-    return np.asarray(phi, float), np.asarray(d, float), np.asarray(stage, int)
+                grp.append(f.name)
+    out = np.asarray(phi, float), np.asarray(d, float), np.asarray(stage, int)
+    return out + (np.asarray(grp),) if return_groups else out
 
 
 def _standardise(X):
@@ -101,11 +104,17 @@ def _logistic(X, y, l2=1.0, iters=40):
     return w
 
 
-def cv_accuracy(X, y, k=10, seed=0):
+def cv_accuracy(X, y, k=10, seed=0, groups=None):
+    """k-fold accuracy. With groups, whole groups (recordings) share a fold."""
     n = len(y)
     rng = np.random.default_rng(seed)
-    idx = rng.permutation(n)
-    folds = np.array_split(idx, k)
+    if groups is None:
+        folds = np.array_split(rng.permutation(n), k)
+    else:
+        ids = rng.permutation(np.unique(groups))
+        if len(ids) < k:
+            raise ValueError("need at least k=%d groups, got %d" % (k, len(ids)))
+        folds = [np.flatnonzero(np.isin(groups, g)) for g in np.array_split(ids, k)]
     correct = 0
     for i in range(k):
         test = folds[i]
@@ -137,12 +146,13 @@ def exponent_fit(phi, d, level):
     return best
 
 
-def analyse_epochs(phi, d, level):
+def analyse_epochs(phi, d, level, groups=None):
     con = np.isin(level, [5, 4])
     unc = np.isin(level, [2, 1, 0])
     keep = con | unc
     y = con[keep].astype(int)
     p, dk, lk = phi[keep], d[keep], level[keep]
+    g = None if groups is None else np.asarray(groups)[keep]
 
     d_lin, coef_lin = ols_residual(dk, p)
     logd, _ = ols_residual(np.log(np.maximum(dk, 1e-12)), np.log(np.maximum(p, 1e-12)))
@@ -181,14 +191,19 @@ def analyse_epochs(phi, d, level):
             "base_Phi_D": exponent_fit(p, dk, lk),
             "residual_Phi_D": exponent_fit(p, np.maximum(d_log, 1e-12), lk),
         },
-        "cv10_accuracy_pct": {
-            "multiplicative_base": 100 * cv_accuracy(np.log(np.maximum(base, 1e-12)), y),
-            "multiplicative_residual_log": 100 * cv_accuracy(np.log(np.maximum(resid_log, 1e-12)), y),
-            "additive_base": 100 * cv_accuracy(base, y),
-            "additive_residual_linear": 100 * cv_accuracy(resid_lin, y),
-            "phi_only": 100 * cv_accuracy(phi_only, y),
-        },
     }
+    designs = {
+        "multiplicative_base": np.log(np.maximum(base, 1e-12)),
+        "multiplicative_residual_log": np.log(np.maximum(resid_log, 1e-12)),
+        "additive_base": base,
+        "additive_residual_linear": resid_lin,
+        "phi_only": phi_only,
+    }
+    out["cv10_accuracy_pct"] = {k: 100 * cv_accuracy(X, y) for k, X in designs.items()}
+    if g is not None:
+        out["n_groups"] = int(len(np.unique(g)))
+        out["cv10_accuracy_pct_by_recording"] = {
+            k: 100 * cv_accuracy(X, y, groups=g) for k, X in designs.items()}
     return out
 
 
@@ -332,8 +347,8 @@ def main():
     if args.from_audit:
         out = from_audit(args.audit_json, args.refit_json, args.reported_json)
     elif args.csv_dir:
-        phi, d, level = load_epochs(args.csv_dir)
-        out = analyse_epochs(phi, d, level)
+        phi, d, level, grp = load_epochs(args.csv_dir, return_groups=True)
+        out = analyse_epochs(phi, d, level, groups=grp)
     else:
         raise SystemExit("pass --csv-dir DIR or --from-audit")
 

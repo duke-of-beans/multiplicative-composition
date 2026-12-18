@@ -1,0 +1,15 @@
+{
+  "ran": false,
+  "result": "Built the by-recording comparison: cv_accuracy(groups=...) keeps whole recordings in one fold, and --csv-dir now reports cv10_accuracy_pct_by_recording next to the epoch-fold numbers. The 10 unit tests pass (4 on synthetic data). I did not get real accuracy numbers.",
+  "data": "Synthetic data in unit tests only. The Sleep-EDF per-epoch S*_R*.csv batch files are not in the repo or worktree.",
+  "not_run_because": "No Sleep-EDF per-epoch CSVs (S[0-9]*_R*.csv) are available in the worktree.",
+  "next": [
+    {
+      "task": "Run python3 tools/phi_d_residual/phi_d_residual.py --csv-dir <Sleep-EDF batch dir> and compare cv10_accuracy_pct with cv10_accuracy_pct_by_recording for multiplicative_base vs phi_only.",
+      "why": "This answers the question: if the D gain over Phi-only shrinks under recording folds, the epoch-fold gain was inflated.",
+      "obvious": true,
+      "repo": "duke-of-beans/portfolio",
+      "needs_david": null
+    }
+  ]
+}
