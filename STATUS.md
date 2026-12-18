@@ -1,11 +1,11 @@
 # Multiplicative-Composition — STATUS
 Last Updated: 2026-12-18
-Last Recorded: wo-20261218-c30583fa — Greg did: Next step: Test whether Phi-D collinearity, not R, is what's sinking HIRM
+Last Recorded: wo-20261218-a970bec5 — Greg did: Next step: Test whether Phi-D collinearity, not R, is what's sinking HIRM
 
 <!-- work-orders:begin (generated from portfolio.orders by the record step; edits inside this block are overwritten) -->
 ## Work orders
 
-_Generated 2026-12-18T20:39:06.227Z from the work-order store. Done means verified and recorded; the live view is GregLite._
+_Generated 2026-12-18T22:03:42.147Z from the work-order store. Done means verified and recorded; the live view is GregLite._
 
 **Project:** multiplicative-composition (Multiplicative Composition, research)
 
@@ -14,6 +14,7 @@ _Generated 2026-12-18T20:39:06.227Z from the work-order store. Done means verifi
 - `wo-20261211-998b565e` **HIRM: refit R from raw Sleep-EDF on G7 (local, free); test whether R carries independent weight** (multiplicative-composition) — kicked up: "duke-of-beans/multiplicative-composition#23 clean-context review asks for changes: The PR adds files (hirm_dimensions_full.py, its results, and research notes)…"
 - `wo-20261211-dbdeb9cb` **Additive audit in money-steering fields (World Bank aid allocation CPIA, CMS hospital stars) + open audit tool** (multiplicative-composition) — kicked up: "duke-of-beans/multiplicative-composition#25 clean-context review asks for changes: PR does not include the in-scope files (tools/additive_audit/, data/tests/cp…"
 - `wo-20261211-ef0e857b` **MC: note the shadow-gap (parallax) statistic and the Paper 2 unit-free check in the backlog** (multiplicative-composition) — kicked up: "duke-of-beans/multiplicative-composition#16 clean-context review asks for changes: The PR adds an unrelated note about nested form (substitutes vs non-substitu…"
+- `wo-20261218-e7a95422` **Greg did: Run a partial-correlation test: does R add anything beyond Phi and D?** (multiplicative-composition) — kicked up: "duke-of-beans/multiplicative-composition#45 clean-context review asks for changes: The partial-correlation test was not run; the PR only records that it could …"
 
 ### In flight
 
@@ -49,6 +50,7 @@ None.
 
 ### Recently recorded (last 30 days)
 
+- 2026-12-18 `wo-20261218-a970bec5` **Greg did: Next step: Test whether Phi-D collinearity, not R, is what's sinking HIRM** (multiplicative-composition) — [duke-of-beans/multiplicative-composition#46](https://github.com/duke-of-beans/multiplicative-composition/pull/46) · merged, checks green; not watched: the order named no monitors (G8), so real use was not checked
 - 2026-12-18 `wo-20261218-c30583fa` **Greg did: Next step: Test whether Phi-D collinearity, not R, is what's sinking HIRM** (multiplicative-composition) — [duke-of-beans/multiplicative-composition#43](https://github.com/duke-of-beans/multiplicative-composition/pull/43) · merged, checks green
 - 2026-12-18 `wo-20261218-a898eedd` **Greg did: Test whether Phi-D collinearity, not R, is what's sinking HIRM** (multiplicative-composition) — [duke-of-beans/multiplicative-composition#41](https://github.com/duke-of-beans/multiplicative-composition/pull/41) · merged, checks green
 - 2026-12-18 `wo-20261218-47e8fe24` **Greg did: Run it: Lean 4 and mathlib both cut new releases this week** (multiplicative-composition) — [duke-of-beans/multiplicative-composition#39](https://github.com/duke-of-beans/multiplicative-composition/pull/39) · merged, checks green
@@ -64,7 +66,7 @@ None.
 - 2026-12-12 `wo-20261211-51a26a65` **MC: historical regimes backtest + learned simulator (does fixing the weakest component pay off?)** (multiplicative-composition) — [duke-of-beans/multiplicative-composition#18](https://github.com/duke-of-beans/multiplicative-composition/pull/18) · merged, checks green
 - 2026-12-12 `wo-20261211-ddf91d5b` **MC: machine-check Theorem 1 (unit invariance => power law) in Lean 4** (multiplicative-composition) — [duke-of-beans/multiplicative-composition#17](https://github.com/duke-of-beans/multiplicative-composition/pull/17) · merged, checks green
 
-<!-- work-orders:recorded wo-20261203-13c4c3bd wo-20261203-71df9744 wo-20261204-b3921318 wo-20261211-51a26a65 wo-20261211-ddf91d5b wo-20261212-a5f05459 wo-20261212-af647c30 wo-20261212-b6e2a0b4 wo-20261218-0714e0c6 wo-20261218-47e8fe24 wo-20261218-a898eedd wo-20261218-b46d35fe wo-20261218-beb132f5 wo-20261218-c30583fa -->
+<!-- work-orders:recorded wo-20261203-13c4c3bd wo-20261203-71df9744 wo-20261204-b3921318 wo-20261211-51a26a65 wo-20261211-ddf91d5b wo-20261212-a5f05459 wo-20261212-af647c30 wo-20261212-b6e2a0b4 wo-20261218-0714e0c6 wo-20261218-47e8fe24 wo-20261218-a898eedd wo-20261218-a970bec5 wo-20261218-b46d35fe wo-20261218-beb132f5 wo-20261218-c30583fa -->
 <!-- work-orders:end -->
 
 ## Current State
