@@ -1,0 +1,65 @@
+{
+  "mode": "from_repo",
+  "data": {
+    "r_refit": "/home/david/ganglion-repos/_work/claude-1797781402279-v9ozdp/data/results/hirm_r_refit_results.json",
+    "dimensions": "/home/david/ganglion-repos/_work/claude-1797781402279-v9ozdp/data/results/hirm_dimensions_full_summary.json"
+  },
+  "pe_orders_available": [
+    4
+  ],
+  "not_computed": [
+    "permutation entropy orders 3, 5, 6",
+    "recurrence determinism"
+  ],
+  "sleep_edf_9_subject": {
+    "n_epochs": 37677,
+    "n_subjects": 9,
+    "n_recordings": 17,
+    "r_pe_spearman_with_phi": 0.787,
+    "r_pe_spearman_with_d_eff": 0.481,
+    "r_obs_spearman_with_phi": 0.235,
+    "r_obs_spearman_with_d_eff": 0.486,
+    "pe_alone_auc": 0.9255,
+    "phi_d_baseline_auc": 0.8926,
+    "pe_added_auc": 0.9332,
+    "pe_delta_auc_vs_phi_d": 0.0406,
+    "pe_mean_by_stage": {
+      "W": 0.9368,
+      "R": 0.8971,
+      "1": 0.9112,
+      "2": 0.8513,
+      "3": 0.7963,
+      "4": 0.7838
+    }
+  },
+  "sleep_edf_full": {
+    "n_epochs": 195767,
+    "n_people": 78,
+    "n_nights": 153,
+    "pe_spearman_with_phi_lzc": 0.822,
+    "pe_alone_auc": 0.9006,
+    "phi_lzc_alone_auc": 0.8944,
+    "pe_mean_by_stage": {
+      "W": 0.9503,
+      "R": 0.9031,
+      "N1": 0.9107,
+      "N2": 0.8684,
+      "N3": 0.822,
+      "N4": 0.7996
+    }
+  },
+  "fail_threshold_abs_r": 0.8,
+  "threshold_checks": [
+    {
+      "comparison": "9-subject PE order 4 vs Phi",
+      "abs_spearman": 0.787,
+      "trips_fail_threshold": false
+    },
+    {
+      "comparison": "full-set PE order 4 vs Phi (LZC)",
+      "abs_spearman": 0.822,
+      "trips_fail_threshold": true
+    }
+  ],
+  "verdict": "Order-4 permutation entropy is available on real Sleep-EDF. On the 9-subject audit it correlates 0.787 with Phi and 0.481 with D_eff; on the full 78-person set it correlates 0.822 with Phi (LZC). Orders 3,5,6 and recurrence determinism need the raw per-epoch EEG, which is not in this repo."
+}

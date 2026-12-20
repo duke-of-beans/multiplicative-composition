@@ -1,0 +1,37 @@
+{
+  "ran": true,
+  "result": "On the real 9-subject Sleep-EDF audit (37,677 epochs, 17 recordings) permutation entropy order 4 has Spearman r=0.787 with the Phi proxy and 0.481 with D_eff, and alone separates aware vs non-aware at AUC 0.9255 (Phi+D baseline 0.8926; +0.0406 when added). On the full 78-person Sleep-EDF set (195,767 epochs) the PE-vs-Phi (LZC) Spearman is 0.822, so order-4 PE sits just below the 0.8 failure line on the 9 subjects and just above it on the larger set. Orders 3, 5, 6 and recurrence determinism were not computed because the raw per-epoch EEG is absent from this repo/sandbox.",
+  "data": "Real Sleep-EDF audit aggregates already in the repo: data/results/hirm_r_refit_results.json (9 subjects, 17 recordings, 37,677 epochs; PE order 4) and data/results/hirm_dimensions_full_summary.json (78 people, 195,767 epochs; PE order 4 vs LZC). Raw per-epoch EEG, needed for orders 3/5/6 and recurrence determinism, is not in the repo.",
+  "not_run_because": null,
+  "next": [
+    {
+      "task": "Run tools/entropy_vs_phi/entropy_vs_phi.py in --edf-dir/--batch-csv-dir mode on the raw Sleep-EDF recordings to fill in PE orders 3-6 and recurrence determinism.",
+      "why": "Order-4 PE is borderline (0.787 on 9 subjects, 0.822 on the full set); the other orders and RD decide whether the replacement R fails for the same reason as R_obs.",
+      "obvious": true,
+      "repo": "duke-of-beans/multiplicative-composition",
+      "needs_david": null
+    },
+    {
+      "task": "Residualise PE (and later RD) on Phi and re-test the aware-vs-non-aware AUC gain.",
+      "why": "PE correlates 0.787 with Phi, so much of its +0.041 AUC over Phi+D may be Phi's stage signal rather than an independent dimension.",
+      "obvious": true,
+      "repo": "duke-of-beans/multiplicative-composition",
+      "needs_david": null
+    },
+    {
+      "task": "If recurrence determinism is the non-collinear candidate, swap it in as R behind a flag and compare multiplicative vs additive across the 9 subjects.",
+      "why": "The point is to pick R by independence from Phi, not by alone-AUC, which is what made R_obs look usable.",
+      "obvious": false,
+      "repo": "duke-of-beans/multiplicative-composition",
+      "needs_david": null
+    }
+  ],
+  "needs": {
+    "python": [
+      "numpy==2.3.5"
+    ],
+    "npm": [],
+    "gpu": false,
+    "command": "python3 tools/entropy_vs_phi/entropy_vs_phi.py --edf-dir ../HIRM-Hierarchical-Information-Reality-Model- --batch-csv-dir ../HIRM-Hierarchical-Information-Reality-Model-/Empirical/Results/Sleep_EDF_Batch --jobs 8 --json-out data/results/entropy_vs_phi_full.json"
+  }
+}
