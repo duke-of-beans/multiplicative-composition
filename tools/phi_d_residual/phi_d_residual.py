@@ -199,6 +199,12 @@ def analyse_epochs(phi, d, level, groups=None):
         "additive_residual_linear": resid_lin,
         "phi_only": phi_only,
     }
+    # Reverse direction: Phi residualised on D, D kept raw (does Phi survive?).
+    p_lin, _ = ols_residual(p, dk)
+    p_logr, _ = ols_residual(np.log(np.maximum(p, 1e-12)), np.log(np.maximum(dk, 1e-12)))
+    designs["additive_phi_resid_on_D"] = np.column_stack([p_lin, dk])
+    designs["multiplicative_phi_resid_on_D"] = np.column_stack([p_logr, np.log(np.maximum(dk, 1e-12))])
+    designs["d_only"] = dk[:, None]
     out["cv10_accuracy_pct"] = {k: 100 * cv_accuracy(X, y) for k, X in designs.items()}
     if g is not None:
         out["n_groups"] = int(len(np.unique(g)))

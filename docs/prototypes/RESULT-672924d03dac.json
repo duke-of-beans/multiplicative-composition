@@ -1,0 +1,21 @@
+{
+  "ran": true,
+  "result": "On the saved full run (91,082 classified epochs, 17 recordings, epoch-level 10-fold) the multiplicative edge over additive is only 0.17 pp (92.05% vs 91.88%) and does not change after residualising D on Phi (92.05% vs 91.89%), so the gap is tiny and not driven by Phi-D collinearity (r=0.829 labelled); Phi alone is 86.56%. The new Phi-residualised-on-D refit and the subject-grouped folds are built and unit-tested but were NOT run, since the raw CSVs are not in this sandbox.",
+  "data": "Saved output data/results/phi_d_residual_full.json from the HIRM Sleep_EDF_Batch CSVs (94,182 epochs). The 82.9% vs 80.1% figures from the audit use a different metric and were not reproduced.",
+  "not_run_because": null,
+  "next": [
+    {
+      "task": "Run python3 tools/phi_d_residual/phi_d_residual.py --csv-dir <Sleep_EDF_Batch> and read cv10_accuracy_pct_by_recording for multiplicative_base vs additive_base, and the *_phi_resid_on_D rows.",
+      "why": "This gives the subject-grouped and Phi-on-D numbers the task asked for.",
+      "obvious": true,
+      "repo": "duke-of-beans/portfolio",
+      "needs_david": null
+    }
+  ],
+  "needs": {
+    "python": ["numpy"],
+    "npm": [],
+    "gpu": false,
+    "command": "python3 tools/phi_d_residual/phi_d_residual.py --csv-dir ../HIRM-Hierarchical-Information-Reality-Model-/Empirical/Results/Sleep_EDF_Batch --json-out data/results/phi_d_residual_full.json"
+  }
+}

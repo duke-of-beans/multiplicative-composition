@@ -92,6 +92,8 @@ class TestGroupedFolds(unittest.TestCase):
         out = pdr.analyse_epochs(phi, d, level, groups=groups)
         self.assertEqual(out["n_groups"], 20)
         self.assertEqual(set(out["cv10_accuracy_pct_by_recording"]), set(out["cv10_accuracy_pct"]))
+        self.assertIn("multiplicative_phi_resid_on_D", out["cv10_accuracy_pct_by_recording"])
+        self.assertIn("additive_phi_resid_on_D", out["cv10_accuracy_pct_by_recording"])
 
     def test_too_few_groups_raises(self):
         with self.assertRaises(ValueError):
@@ -138,7 +140,8 @@ class TestCsvMode(unittest.TestCase):
         self.assertIn("base_Phi_D", out["exponent_fit"])
         self.assertEqual(set(out["cv10_accuracy_pct"]),
                          {"multiplicative_base", "multiplicative_residual_log",
-                          "additive_base", "additive_residual_linear", "phi_only"})
+                          "additive_base", "additive_residual_linear", "phi_only",
+                      "additive_phi_resid_on_D", "multiplicative_phi_resid_on_D", "d_only"})
         for acc in out["cv10_accuracy_pct"].values():
             self.assertGreaterEqual(acc, 0.0)
             self.assertLessEqual(acc, 100.0)
