@@ -1,44 +1,23 @@
 # Multiplicative-Composition — STATUS
-Last Updated: 2026-12-18
-Last Recorded: wo-20261218-a970bec5 — Greg did: Next step: Test whether Phi-D collinearity, not R, is what's sinking HIRM
+Last Updated: 2026-12-21
+Last Recorded: wo-20261220-dbbf0e7c — Intention: HIRM additive audit COMPLETE. 94,182 epochs: multiplicative beats additive 82.9% vs 80.1%.
 
 <!-- work-orders:begin (generated from portfolio.orders by the record step; edits inside this block are overwritten) -->
 ## Work orders
 
-_Generated 2026-12-18T22:03:42.147Z from the work-order store. Done means verified and recorded; the live view is GregLite._
+_Generated 2026-12-21T01:20:38.096Z from the work-order store. Done means verified and recorded; the live view is GregLite._
 
 **Project:** multiplicative-composition (Multiplicative Composition, research)
 
 ### Waiting on David
 
-- `wo-20261211-998b565e` **HIRM: refit R from raw Sleep-EDF on G7 (local, free); test whether R carries independent weight** (multiplicative-composition) — kicked up: "duke-of-beans/multiplicative-composition#23 clean-context review asks for changes: The PR adds files (hirm_dimensions_full.py, its results, and research notes)…"
-- `wo-20261211-dbdeb9cb` **Additive audit in money-steering fields (World Bank aid allocation CPIA, CMS hospital stars) + open audit tool** (multiplicative-composition) — kicked up: "duke-of-beans/multiplicative-composition#25 clean-context review asks for changes: PR does not include the in-scope files (tools/additive_audit/, data/tests/cp…"
-- `wo-20261211-ef0e857b` **MC: note the shadow-gap (parallax) statistic and the Paper 2 unit-free check in the backlog** (multiplicative-composition) — kicked up: "duke-of-beans/multiplicative-composition#16 clean-context review asks for changes: The PR adds an unrelated note about nested form (substitutes vs non-substitu…"
-- `wo-20261218-e7a95422` **Greg did: Run a partial-correlation test: does R add anything beyond Phi and D?** (multiplicative-composition) — kicked up: "duke-of-beans/multiplicative-composition#45 clean-context review asks for changes: The partial-correlation test was not run; the PR only records that it could …"
+- `wo-20261220-63df3a20` **Greg did: Run permutation entropy and recurrence determinism against Φ before choosing R** (multiplicative-composition) — kicked up: "duke-of-beans/multiplicative-composition#48 clean-context review asks for changes: Recurrence determinism was not run against Φ; the work order asked to test b…"
 
 ### In flight
 
 | Order | Project | State | Title | Updated |
 |---|---|---|---|---|
-| `wo-20261216-57f6eb23` | multiplicative-composition | drafted | Greg did: R may look inert only because you pooled nine subjects | 2026-12-16 |
-| `wo-20261216-9dda0639` | multiplicative-composition | drafted | Greg gets it himself: The HIRM audit's per-epoch output (Φ, D, R, stage label, subject) | 2026-12-16 |
-| `wo-20261216-6ce410f9` | multiplicative-composition | drafted | Greg did: Your R may only matter near the threshold, not on average | 2026-12-16 |
-| `wo-20261216-2eb88ee1` | multiplicative-composition | drafted | Greg gets it himself: Where the MOIRÉ cs.CR draft lives and what threat model it covers | 2026-12-16 |
-| `wo-20261216-a103d5fb` | multiplicative-composition | drafted | Greg gets it himself: The MC paper's bibliography file and any author contact notes | 2026-12-16 |
-| `wo-20261216-a113f619` | multiplicative-composition | drafted | Prototype for a pitch: Draft the arXiv endorsement ask, aimed at authors you already cite | 2026-12-16 |
-| `wo-20261215-818e3b0d` | multiplicative-composition | drafted | Intention: Submit MC paper to arXiv econ.TH (blocked on endorsement code 4EWXUO). Submit MOIRÉ to cs. | 2026-12-15 |
-| `wo-20261214-f735a1ba` | multiplicative-composition | drafted | Greg did: Formalize the MC theorem's core in Lean before you ask for endorsement | 2026-12-14 |
-| `wo-20261214-1c6e5313` | multiplicative-composition | drafted | Greg gets it himself: What label or outcome does the Sleep-EDF additive audit predict, and does the data keep stage labels? | 2026-12-14 |
-| `wo-20261214-f77e5ca9` | multiplicative-composition | drafted | Greg did: Does your Φ-alone result just detect sleep stage? | 2026-12-14 |
-| `wo-20261214-28c5ec14` | multiplicative-composition | drafted | Prototype for a pitch: Fuzz the MC theorem where your audit found exponent zero | 2026-12-14 |
-| `wo-20261213-373337ca` | multiplicative-composition | drafted | Greg did: Run your additive audit on your own fleet's failures | 2026-12-13 |
-| `wo-20261213-189a5bf0` | multiplicative-composition | drafted | Prototype for a pitch: Draft the arXiv endorsement ask with a shortlist of likely endorsers | 2026-12-13 |
-| `wo-20261212-7691c18e` | multiplicative-composition | drafted | Greg did: Next step: Property-test the MC paper's theorem before you submit | 2026-12-12 |
-| `wo-20261212-b56b8242` | multiplicative-composition | drafted | Greg did: Next step: Property-test the MC paper's theorem before you submit | 2026-12-12 |
-| `wo-20261212-17876241` | multiplicative-composition | drafted | Greg did: Next step: Property-test the MC paper's theorem before you submit | 2026-12-12 |
-| `wo-20261212-1f3f5b57` | multiplicative-composition | drafted | Greg did: Next step: Property-test the MC paper's theorem before you submit | 2026-12-12 |
-| `wo-20261211-45c1c011` | multiplicative-composition | drafted | Greg did: Check whether R^0 and Phi-D overlap is just Sleep-EDF | 2026-12-11 |
-| `wo-20261211-aaec035d` | multiplicative-composition | drafted | Greg did: Let Hypothesis test whether your R proxy truly covaries with Phi | 2026-12-11 |
+| `wo-20261220-005b0e3a` | multiplicative-composition | drafted | Intention: Submit MC paper to arXiv econ.TH (blocked on endorsement code 4EWXUO). Submit MOIRÉ to cs. | 2026-12-20 |
 
 ### Receipts
 
@@ -50,6 +29,7 @@ None.
 
 ### Recently recorded (last 30 days)
 
+- 2026-12-21 `wo-20261220-dbbf0e7c` **Intention: HIRM additive audit COMPLETE. 94,182 epochs: multiplicative beats additive 82.9% vs 80.1%.** (multiplicative-composition) — [duke-of-beans/multiplicative-composition#49](https://github.com/duke-of-beans/multiplicative-composition/pull/49) · merged, checks green
 - 2026-12-18 `wo-20261218-a970bec5` **Greg did: Next step: Test whether Phi-D collinearity, not R, is what's sinking HIRM** (multiplicative-composition) — [duke-of-beans/multiplicative-composition#46](https://github.com/duke-of-beans/multiplicative-composition/pull/46) · merged, checks green; not watched: the order named no monitors (G8), so real use was not checked
 - 2026-12-18 `wo-20261218-c30583fa` **Greg did: Next step: Test whether Phi-D collinearity, not R, is what's sinking HIRM** (multiplicative-composition) — [duke-of-beans/multiplicative-composition#43](https://github.com/duke-of-beans/multiplicative-composition/pull/43) · merged, checks green
 - 2026-12-18 `wo-20261218-a898eedd` **Greg did: Test whether Phi-D collinearity, not R, is what's sinking HIRM** (multiplicative-composition) — [duke-of-beans/multiplicative-composition#41](https://github.com/duke-of-beans/multiplicative-composition/pull/41) · merged, checks green
@@ -65,8 +45,12 @@ None.
 - 2026-12-12 `wo-20261204-b3921318` **Intention: Submit MC paper to arXiv econ.TH (blocked on endorsement code 4EWXUO). Submit MOIRÉ to cs.** (multiplicative-composition) — [duke-of-beans/multiplicative-composition#15](https://github.com/duke-of-beans/multiplicative-composition/pull/15) · merged, checks green
 - 2026-12-12 `wo-20261211-51a26a65` **MC: historical regimes backtest + learned simulator (does fixing the weakest component pay off?)** (multiplicative-composition) — [duke-of-beans/multiplicative-composition#18](https://github.com/duke-of-beans/multiplicative-composition/pull/18) · merged, checks green
 - 2026-12-12 `wo-20261211-ddf91d5b` **MC: machine-check Theorem 1 (unit invariance => power law) in Lean 4** (multiplicative-composition) — [duke-of-beans/multiplicative-composition#17](https://github.com/duke-of-beans/multiplicative-composition/pull/17) · merged, checks green
+- 2026-11-29 `wo-20261128-98216eec` **Intention: Submit MC paper to arXiv econ.TH (blocked on endorsement code 4EWXUO). Submit MOIRÉ to cs.** (multiplicative-composition) — [duke-of-beans/multiplicative-composition#11](https://github.com/duke-of-beans/multiplicative-composition/pull/11) · merged, checks green
+- 2026-11-29 `wo-20261129-30606b64` **Add scaling caveat to Sleep-EDF mult vs add audit report** (multiplicative-composition) — [duke-of-beans/multiplicative-composition#9](https://github.com/duke-of-beans/multiplicative-composition/pull/9) · merged, checks green
+- 2026-11-29 `wo-20261129-da824e85` **Run Sleep-EDF audit recompute on real per-epoch data** (multiplicative-composition) — [duke-of-beans/multiplicative-composition#7](https://github.com/duke-of-beans/multiplicative-composition/pull/7) · merged, checks green
+- 2026-11-28 `wo-20261128-15d15b7b` **Prototype for a pitch: Check your agent-run audits against the Claude Code sabotage study** (multiplicative-composition) — [duke-of-beans/multiplicative-composition#5](https://github.com/duke-of-beans/multiplicative-composition/pull/5) · merged, checks green
 
-<!-- work-orders:recorded wo-20261203-13c4c3bd wo-20261203-71df9744 wo-20261204-b3921318 wo-20261211-51a26a65 wo-20261211-ddf91d5b wo-20261212-a5f05459 wo-20261212-af647c30 wo-20261212-b6e2a0b4 wo-20261218-0714e0c6 wo-20261218-47e8fe24 wo-20261218-a898eedd wo-20261218-a970bec5 wo-20261218-b46d35fe wo-20261218-beb132f5 wo-20261218-c30583fa -->
+<!-- work-orders:recorded wo-20261128-15d15b7b wo-20261128-98216eec wo-20261129-30606b64 wo-20261129-da824e85 wo-20261203-13c4c3bd wo-20261203-71df9744 wo-20261204-b3921318 wo-20261211-51a26a65 wo-20261211-ddf91d5b wo-20261212-a5f05459 wo-20261212-af647c30 wo-20261212-b6e2a0b4 wo-20261218-0714e0c6 wo-20261218-47e8fe24 wo-20261218-a898eedd wo-20261218-a970bec5 wo-20261218-b46d35fe wo-20261218-beb132f5 wo-20261218-c30583fa wo-20261220-dbbf0e7c -->
 <!-- work-orders:end -->
 
 ## Current State
