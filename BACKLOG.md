@@ -111,6 +111,8 @@ Context: chat of 2026-12-10 on reading the MC scalar as a projection ("shadow") 
 - [x] V-Dem outcome validation — 91.1% of hidden zeros stayed autocratic at 5yr, 1.6% agreement-dem breakdown — 2026-07-07
 - [x] Paper 4 v1 DRAFTED — paper4_v1.tex, 337 lines, 7 sections, 6 tables, 9 references — 2026-07-07
 - [ ] Credit score analysis (Lending Club public dataset)
+  - [x] Pre-registration + audit tool + tests: research/LENDING_CLUB_CREDIT_PREREG.md, tools/lending_club_audit/ (25 tests) — 2026-12-20
+  - [ ] Place `data/lending_club/loan.csv` and run the pre-registered audit — needs David (no network in agent sandbox)
 - [ ] ESG composite analysis
 - [ ] V-Dem × ACLED external outcome validation
 - [ ] David review → iterate
