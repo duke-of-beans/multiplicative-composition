@@ -1,0 +1,11 @@
+{
+  "ran": false,
+  "result": null,
+  "data": "Synthetic data only (2 pytest cases pass). The real Sleep-EDF CSVs (17 files, 94,182 epochs, 9 subjects) are in the sibling HIRM checkout, outside this worktree.",
+  "not_run_because": "The Sleep-EDF per-epoch CSVs are outside the worktree and this run may not read paths outside it.",
+  "next": [
+    {"task": "Run data/prototypes/bootstrap_r_exponent.py on the HIRM Sleep_EDF_Batch CSVs and report the b CI and whether 0 is inside.", "why": "It is the requested finding and the code is ready.", "obvious": true, "repo": "duke-of-beans/HIRM-Hierarchical-Information-Reality-Model-", "needs_david": null},
+    {"task": "Repeat the bootstrap with rank scaling instead of min-max.", "why": "The audit showed the composite comparison flips with the scaling choice.", "obvious": true, "repo": "duke-of-beans/HIRM-Hierarchical-Information-Reality-Model-", "needs_david": null}
+  ],
+  "needs": {"python": ["numpy"], "npm": [], "gpu": false, "command": "python data/prototypes/bootstrap_r_exponent.py --input ../HIRM-Hierarchical-Information-Reality-Model-/Empirical/Results/Sleep_EDF_Batch --n-boot 200 --json-out docs/prototypes/r_boot_output.json"}
+}
