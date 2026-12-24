@@ -1,0 +1,16 @@
+{
+  "ran": false,
+  "result": null,
+  "data": "synthetic additive/multiplicative/CES datasets (n=30..1000, three noise levels); not generated here",
+  "not_run_because": "pandas is not installed in the sandbox and cannot be installed; additive_audit.py imports pandas",
+  "needs": {
+    "python": ["numpy==2.3.5", "pandas==2.3.3", "pytest==8.4.2"],
+    "npm": [],
+    "gpu": false,
+    "command": "python tools/additive_audit/planted_form_check.py --reps 200 --out docs/prototypes/planted_form_report.json"
+  },
+  "next": [
+    {"task": "Run planted_form_check.py in the lab runner and write the recovery rates into a research note", "why": "The 82.9% vs 80.1% result can't be judged until we know whether the audit recovers planted forms.", "obvious": true, "repo": "duke-of-beans/gregore", "needs_david": null},
+    {"task": "Add a CES candidate score to the audit so CES can be picked as its own form", "why": "With only additive and multiplicative scores, CES truth can only be read as leaning one way.", "obvious": false, "repo": "duke-of-beans/gregore", "needs_david": null}
+  ]
+}
